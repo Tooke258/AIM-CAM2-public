@@ -1,0 +1,163 @@
+{
+  "source": "sealed v0.3.0 handoff; app-v030-repeat formal window",
+  "frames": 35994,
+  "first_frame_id": 2739,
+  "last_frame_id": 38733,
+  "duration_s": 600.0075836,
+  "application_sequence_gaps": 1,
+  "stages": {
+    "LOCAL": 35957,
+    "ASYNC_YOLO_HINT": 2,
+    "CORRIDOR": 35
+  },
+  "timestamp_origin": "camera.read return; not exposure",
+  "cross_clock": "midpoint of software offset bounds; not calibrated one-way truth",
+  "read_to_detection_ms": {
+    "n": 35994,
+    "mean": 5.297227403928432,
+    "std_population": 0.7420376739322666,
+    "p50": 5.180736,
+    "p95": 6.355023599999998,
+    "p99": 8.081323309999998,
+    "min": 4.042537,
+    "max": 22.706778,
+    "over_16_667_ms": 35,
+    "over_33_333_ms": 0
+  },
+  "read_to_pc_position_midpoint_ms": {
+    "n": 35994,
+    "mean": 9.222561215369227,
+    "std_population": 1.7407158597611818,
+    "p50": 9.653405249999999,
+    "p95": 11.307689625,
+    "p99": 12.811340305,
+    "min": 5.848133,
+    "max": 43.3579425,
+    "over_16_667_ms": 54,
+    "over_33_333_ms": 1
+  },
+  "read_to_pc_velocity_midpoint_ms": {
+    "n": 35994,
+    "mean": 9.27329399583264,
+    "std_population": 1.7417298844814593,
+    "p50": 9.703267,
+    "p95": 11.366013074999998,
+    "p99": 12.862985684999998,
+    "min": 5.908133,
+    "max": 43.4099425,
+    "over_16_667_ms": 54,
+    "over_33_333_ms": 1
+  },
+  "read_to_pc_velocity_lower_ms": {
+    "n": 35994,
+    "mean": 6.815102561176864,
+    "std_population": 0.8182636104811962,
+    "p50": 6.683164,
+    "p95": 7.910529899999999,
+    "p99": 9.71775143,
+    "min": 5.394049,
+    "max": 39.618041,
+    "over_16_667_ms": 43,
+    "over_33_333_ms": 1
+  },
+  "read_to_pc_velocity_upper_ms": {
+    "n": 35994,
+    "mean": 11.731485430488414,
+    "std_population": 3.1709284510435283,
+    "p50": 12.7027845,
+    "p95": 15.5062941,
+    "p99": 16.79739359,
+    "min": 6.185005,
+    "max": 47.201844,
+    "over_16_667_ms": 408,
+    "over_33_333_ms": 1
+  },
+  "clock_interval_width_ms": {
+    "n": 35994,
+    "mean": 4.916382869311552,
+    "std_population": 3.0519163150006055,
+    "p50": 5.9952939999999995,
+    "p95": 8.520952000000001,
+    "p99": 8.76261,
+    "min": 0.5537439999999991,
+    "max": 9.044778,
+    "over_16_667_ms": 0,
+    "over_33_333_ms": 0
+  },
+  "read_interval_ms": {
+    "n": 35993,
+    "mean": 16.670865632484094,
+    "std_population": 0.990401189553832,
+    "p50": 16.669275,
+    "p95": 17.911667,
+    "p99": 19.188398120000006,
+    "min": 9.273028,
+    "max": 47.419698,
+    "over_16_667_ms": 18081,
+    "over_33_333_ms": 3
+  },
+  "pc_result_interval_ms": {
+    "n": 35993,
+    "mean": 16.66965398549718,
+    "std_population": 1.1506091965965708,
+    "p50": 16.6626,
+    "p95": 17.8038,
+    "p99": 19.933872000000004,
+    "min": 1.5611,
+    "max": 50.0378,
+    "over_16_667_ms": 17871,
+    "over_33_333_ms": 7
+  },
+  "detection_by_stage": {
+    "ASYNC_YOLO_HINT": {
+      "n": 2,
+      "mean": 10.647460500000001,
+      "std_population": 0.3027515000000003,
+      "p50": 10.647460500000001,
+      "p95": 10.919936850000001,
+      "p99": 10.94415697,
+      "min": 10.344709,
+      "max": 10.950212,
+      "over_16_667_ms": 0,
+      "over_33_333_ms": 0
+    },
+    "CORRIDOR": {
+      "n": 35,
+      "mean": 20.248851657142858,
+      "std_population": 0.8652821087405272,
+      "p50": 20.092252,
+      "p95": 21.961394999999996,
+      "p99": 22.666912319999998,
+      "min": 18.806848,
+      "max": 22.706778,
+      "over_16_667_ms": 35,
+      "over_33_333_ms": 0
+    },
+    "LOCAL": {
+      "n": 35957,
+      "mean": 5.282376128375558,
+      "std_population": 0.5753595821988848,
+      "p50": 5.180375,
+      "p95": 6.3313692,
+      "p99": 7.988592960000001,
+      "min": 4.042537,
+      "max": 14.722808,
+      "over_16_667_ms": 0,
+      "over_33_333_ms": 0
+    }
+  },
+  "absolute_position_accuracy_qualified": false,
+  "original_experiment_success": false,
+  "park_stop_verified": false,
+  "shutdown_confirmed": true,
+  "largest_pc_result_interval": {
+    "previous_frame": 5675,
+    "frame": 5676,
+    "elapsed_read_s": 48.984149231,
+    "result_interval_ms": 50.0378,
+    "read_interval_ms": 17.407467,
+    "stage": "LOCAL",
+    "read_to_detection_ms": 5.048509,
+    "read_to_pc_velocity_midpoint_ms": 43.4099425
+  }
+}

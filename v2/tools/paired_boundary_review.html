@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伪圆与真实外缘配对标定</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101820;color:#e5edf5;font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}header{padding:15px 22px;border-bottom:1px solid #3a4c60}h1{font-size:23px;margin:0}p{margin:7px 0}button,select,input,textarea{font:inherit;background:#203041;color:inherit;border:1px solid #576e84;border-radius:5px;padding:7px}button{cursor:pointer}button:hover{background:#354c62}.layout{display:flex}nav{width:225px;flex-shrink:0;padding:14px;position:sticky;top:0;height:100vh;overflow:auto}nav button{width:100%;margin:4px 0;text-align:left}.selected{border-color:#61d7ef;background:#24536b}main{flex:1;min-width:0;padding:18px}.row{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start}.left{width:min(650px,100%)}.right{flex:1;min-width:300px;max-width:650px}canvas{display:block;width:100%;height:auto;border:1px solid #60788d;cursor:crosshair;background:#000}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.toolbar label{margin:0}.muted{color:#a8bacd}.warn{color:#ffc681}label{display:block;margin:10px 0}select{width:100%}textarea{width:100%;height:70px}.neighbors{display:flex;gap:8px}.neighbors>div{width:50%}img{display:block;width:100%;height:auto}details{margin:12px 0;padding:10px;border:1px solid #425a70}summary{cursor:pointer}#status{color:#8fe2d4;min-height:25px}#counts{font-size:13px}#angle{white-space:pre-line;font-size:14px;color:#b9d9f2}.primary{background:#1d6378}.tag{padding:3px 7px;border:1px solid #526b83;border-radius:4px}@media(max-width:900px){nav{width:160px;padding:8px}main{padding:10px}}
+</style>
+<header><h1>伪圆／真实外缘 · 配对标定</h1><p>黄色点：本次伪圆；青色点：本次重标外缘。两类边界独立记录，无法确认就选“未知”，不要把检测框当成伪圆。</p><p class="warn">先做固定安装条件下的图像参考。当前内参及角度仍是候选；13cm指机身前部到球心的估计，不是光心距离，距离相关项尚未标定。</p></header>
+<div class="layout"><nav><label>样本分组<select id="filter"><option value="all">全部</option><option value="calibration_review">建表：视频2、3</option><option value="evaluation_review">检查：视频4、5</option></select></label><div id="counts"></div><div id="list"></div></nav><main>
+<div class="toolbar"><input id="reviewer" aria-label="审核人" placeholder="实际审核人"><button id="export">导出标注JSON</button><button id="import">导入标注JSON</button><input id="file" type="file" accept=".json" hidden></div><div id="status"></div><h2 id="title"></h2><p id="meta" class="muted"></p>
+<div class="row"><section class="left"><label>当前点选对象<select id="mode"><option value="pseudo">伪圆边界</option><option value="outer">真实外缘（仅本次重标时）</option></select></label>
+<canvas id="canvas" width="720" height="720" aria-label="伪圆和真实外缘点选区"></canvas>
+<p>左键加点，右键撤销。沿对应边界分散点至少8点，建议12点覆盖各方向；轮廓不清楚时不要猜。</p>
+<div class="toolbar"><button id="undo">撤销当前对象一点</button><button id="clear">清空当前对象</button><label><input id="smooth" type="checkbox"> 平滑放大</label><label><input id="reference" type="checkbox"> 显示既有人工外缘</label></div><div id="pointCount" class="muted"></div>
+<div class="neighbors"><div>前两帧，同一裁切<img id="before" alt="前邻帧原图"></div><div>后两帧，同一裁切<img id="after" alt="后邻帧原图"></div></div>
+</section><section class="right"><p><strong>外缘处理</strong></p><select id="outerMode"><option value="reuse">复用此前人工外缘（无需再点）</option><option value="manual">本次重新点外缘</option><option value="uncertain">外缘无法确认</option></select><p id="outerProvenance" class="muted"></p>
+<label>伪圆可判定程度<select id="visibility"><option value="uncertain">未知／尚未判定</option><option value="clear">清楚，可以拟合完整伪圆</option><option value="partial">只见部分圆弧</option><option value="none">本帧看不到伪圆</option><option value="multiple">多条竞争边界，无法唯一指定</option></select></label>
+<label>本次所指伪圆类型<select id="kind"><option value="uncertain">未知／无法分辨</option><option value="internal_reflection">球内反射边界</option><option value="shadow">球外阴影或偏心灰环</option><option value="mixed">反射／阴影混合边界</option><option value="other">其他可重复边界（请备注）</option></select></label>
+<p class="muted">“伪圆”是你实际看见的边界，不是YOLO框。不能确定是否同一种边界时保留未知；不同类型后续不默认混合拟合。</p>
+<details><summary>查看候选离轴参数与来源</summary><div id="angle"></div><p class="warn">伪圆角度在导出后用同一K/D计算；外缘角是图像椭圆中心射线的参考角，不是已验收的三维球心方向。</p></details>
+<details id="detector"><summary>独立点选后，查看YOLO粗框位置</summary><p>橙色粗框和十字只提供算法对照，不作为伪圆或外缘真值。</p><label><input id="yolo" type="checkbox"> 在原图显示YOLO粗框</label></details>
+<label>备注<textarea id="notes" placeholder="例如：此处伪圆位于球内左下；与前一张不是同一条边"></textarea></label>
+<details><summary>完整场景</summary><p class="muted">黄框只表示点选区，不是检测框。</p><img id="context" alt="全景与点选区"></details>
+<div class="toolbar"><button id="previous">上一张</button><button id="save" class="primary">记录并下一张</button><button id="next">下一张</button></div><p id="reviewState"></p><p class="warn">浏览器草稿只保存在本机。完成后请导出JSON；关闭页面不等于已将标注交给拟合程序。</p>
+</section></div></main></div>
+<script>
+"use strict";
+const PACK=__PACK_JSON__;
+const el=id=>document.getElementById(id), key=PACK.pack_id+":paired-v1";
+const fresh=()=>({format_version:1,pack_id:PACK.pack_id,camera_model_fingerprint:PACK.camera_model_fingerprint,coordinate_convention:PACK.coordinate_convention,reviewer:"",samples:PACK.samples.map(s=>({id:s.id,reviewed:false,outer_mode:s.existing_outer_reference?"reuse":"manual",pseudo_visibility:"uncertain",pseudo_kind:"uncertain",outer_points_full_px:[],pseudo_points_full_px:[],notes:""}))});
+const kinds=["internal_reflection","shadow","mixed","other","uncertain"], visibilities=["clear","partial","none","multiple","uncertain"];
+function validate(data){
+ if(data.format_version!==1||data.pack_id!==PACK.pack_id||data.camera_model_fingerprint!==PACK.camera_model_fingerprint||!Array.isArray(data.samples)||data.samples.length!==PACK.samples.length)throw Error("样本包／相机模型不匹配");
+ const result=fresh(),seen=new Set();result.reviewer=typeof data.reviewer==="string"?data.reviewer:"";
+ for(const r of data.samples){const s=PACK.samples.find(s=>s.id===r.id);if(!s||seen.has(r.id)||typeof r.reviewed!=="boolean"||!["reuse","manual","uncertain"].includes(r.outer_mode)||!visibilities.includes(r.pseudo_visibility)||!kinds.includes(r.pseudo_kind))throw Error("标注字段无效或重复");seen.add(r.id);
+  if(r.outer_mode==="reuse"&&!s.existing_outer_reference)throw Error("本帧没有可复用外缘");
+  for(const name of ["outer_points_full_px","pseudo_points_full_px"]){if(!Array.isArray(r[name]))throw Error("缺少点集");for(const p of r[name])if(!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite)||p.some((v,d)=>v<s.crop.origin[d]||v>=s.crop.origin[d]+s.crop.size[d]))throw Error("点坐标超出原图裁切");}
+  const target=result.samples.find(x=>x.id===r.id);for(const name of ["reviewed","outer_mode","pseudo_visibility","pseudo_kind","outer_points_full_px","pseudo_points_full_px"])target[name]=r[name];
+  target.notes=typeof r.notes==="string"?r.notes:"";if(typeof r.reviewer==="string")target.reviewer=r.reviewer;if(typeof r.reviewed_at==="string")target.reviewed_at=r.reviewed_at;target.algorithm_overlay_seen=r.algorithm_overlay_seen===true;
+ }return result;
+}
+let state=fresh(),current=0,image=new Image(),ready=false,loadToken=0;
+try{const raw=localStorage.getItem(key);if(raw)state=validate(JSON.parse(raw));}catch(e){el("status").textContent="旧草稿未载入："+e.message;}
+const record=()=>state.samples.find(r=>r.id===PACK.samples[current].id);
+function persist(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){el("status").textContent="草稿保存失败，请及时导出JSON。";}}
+function ids(){return PACK.samples.map((s,i)=>({s,i})).filter(({s})=>el("filter").value==="all"||s.role===el("filter").value).map(x=>x.i);}
+function list(){el("list").replaceChildren();for(const i of ids()){const s=PACK.samples[i],b=document.createElement("button");b.textContent=(state.samples.find(r=>r.id===s.id).reviewed?"✓ ":"○ ")+s.id;b.className=i===current?"selected":"";b.onclick=()=>show(i);el("list").append(b);}el("counts").textContent=`已记录 ${state.samples.filter(r=>r.reviewed).length}/${PACK.samples.length}，本机草稿`;}
+function activePoints(){return record()[el("mode").value==="pseudo"?"pseudo_points_full_px":"outer_points_full_px"];}
+function draw(){const c=el("canvas"),ctx=c.getContext("2d");ctx.clearRect(0,0,c.width,c.height);if(!ready)return;ctx.imageSmoothingEnabled=el("smooth").checked;ctx.drawImage(image,0,0,c.width,c.height);const s=PACK.samples[current],r=record(),scale=c.width/s.crop.size[0],origin=s.crop.origin;
+ const point=(p,color)=>{ctx.fillStyle=color;ctx.beginPath();ctx.arc((p[0]-origin[0])*scale,(p[1]-origin[1])*scale,4,0,2*Math.PI);ctx.fill();};
+ for(const p of r.pseudo_points_full_px)point(p,"#ffca66");for(const p of r.outer_points_full_px)point(p,"#60d9ff");
+ if(el("reference").checked&&s.existing_outer_reference){const e=s.existing_outer_reference.ellipse;ctx.strokeStyle="#60d9ff";ctx.lineWidth=1;ctx.beginPath();ctx.ellipse((e.center[0]-origin[0])*scale,(e.center[1]-origin[1])*scale,e.diameters[0]*scale/2,e.diameters[1]*scale/2,e.angle_deg*Math.PI/180,0,2*Math.PI);ctx.stroke();}
+ if(el("yolo").checked&&s.yolo){const b=s.yolo.box;ctx.strokeStyle="#f0b850";ctx.lineWidth=1;ctx.strokeRect((b[0]-origin[0])*scale,(b[1]-origin[1])*scale,(b[2]-b[0])*scale,(b[3]-b[1])*scale);const x=(s.yolo.center[0]-origin[0])*scale,y=(s.yolo.center[1]-origin[1])*scale;ctx.beginPath();ctx.moveTo(x-8,y);ctx.lineTo(x+8,y);ctx.moveTo(x,y-8);ctx.lineTo(x,y+8);ctx.stroke();}
+ el("pointCount").textContent=`伪圆 ${r.pseudo_points_full_px.length}点；本次外缘 ${r.outer_points_full_px.length}点；原图裁切起点 (${origin.join(", ")})`;
+}
+function update(){list();el("reviewState").textContent=record().reviewed?"此样本已记录；修改后需重新记录。":"尚未记录，当前只是草稿。";draw();}
+function changed(){const r=record();r.reviewed=false;r.outer_mode=el("outerMode").value;r.pseudo_visibility=el("visibility").value;r.pseudo_kind=el("kind").value;r.notes=el("notes").value;persist();update();}
+function angleText(f){return f&&f.available?`αx ${(f.alpha_x_rad*180/Math.PI).toFixed(4)}°；βy ${(f.beta_y_rad*180/Math.PI).toFixed(4)}°；总离轴 ${(f.offaxis_rad*180/Math.PI).toFixed(4)}°`:"无可用参考";}
+function show(i){current=i;const s=PACK.samples[i],r=record();el("title").textContent=`${s.id} · ${s.role==="calibration_review"?"建表组":"检查组"}`;el("meta").textContent=`源帧 ${s.frame} / PTS ${s.pts}×${s.time_base[0]}/${s.time_base[1]} / ${s.time_s.toFixed(3)}s`;
+ el("outerMode").querySelector('option[value="reuse"]').disabled=!s.existing_outer_reference;el("outerMode").value=r.outer_mode;el("visibility").value=r.pseudo_visibility;el("kind").value=r.pseudo_kind;el("notes").value=r.notes;el("mode").value="pseudo";
+ el("outerProvenance").textContent=s.existing_outer_reference?`已有人工外缘：${s.existing_outer_reference.provenance.id}；可选择显示核对或本次重标。`:"本帧没有既有人工外缘，需本次点选或明确标记无法确认。";
+ el("angle").textContent=`YOLO中心：${angleText(s.yolo_features)}\n已有外缘：${angleText(s.existing_outer_features)}\n内参状态：候选；光心距离：未知；机身前部至球心：用户估计约13cm。`;
+ el("reference").checked=false;el("yolo").checked=false;el("detector").open=false;for(const n of ["before","after","context"])el(n).src=s.assets[n];ready=false;const token=++loadToken;image=new Image();image.onload=()=>{if(token===loadToken){ready=true;draw();}};image.onerror=()=>{if(token===loadToken)el("status").textContent="原图加载失败，请保持review.html与samples文件夹位置不变。";};image.src=s.assets.raw;update();}
+function move(step){const options=ids(),at=options.indexOf(current);if(options.length)show(options[(Math.max(0,at)+step+options.length)%options.length]);}
+el("canvas").onclick=e=>{if(!ready)return;if(el("mode").value==="outer"&&record().outer_mode!=="manual"){el("status").textContent="请先选择“本次重新点外缘”，再点外缘。";return;}
+ const c=el("canvas"),box=c.getBoundingClientRect(),style=getComputedStyle(c),left=parseFloat(style.borderLeftWidth)||0,right=parseFloat(style.borderRightWidth)||0,top=parseFloat(style.borderTopWidth)||0,bottom=parseFloat(style.borderBottomWidth)||0,s=PACK.samples[current];
+ const x=(e.clientX-box.left-left)/(box.width-left-right)*s.crop.size[0],y=(e.clientY-box.top-top)/(box.height-top-bottom)*s.crop.size[1];if(x<0||y<0||x>=s.crop.size[0]||y>=s.crop.size[1])return;
+ activePoints().push([+(s.crop.origin[0]+x).toFixed(3),+(s.crop.origin[1]+y).toFixed(3)]);changed();};
+el("undo").onclick=()=>{activePoints().pop();changed();};el("clear").onclick=()=>{activePoints().length=0;changed();};el("canvas").oncontextmenu=e=>{e.preventDefault();el("undo").click();};
+for(const id of ["outerMode","visibility","kind","notes"])el(id).oninput=changed;for(const id of ["mode","smooth","reference"])el(id).onchange=draw;
+el("yolo").onchange=()=>{if(el("yolo").checked){record().algorithm_overlay_seen=true;persist();}draw();};el("reviewer").value=state.reviewer;el("reviewer").oninput=()=>{state.reviewer=el("reviewer").value;persist();};
+el("save").onclick=()=>{const r=record();if(!state.reviewer.trim()){el("status").textContent="请填写实际审核人。";return;}if(r.outer_mode==="manual"&&r.outer_points_full_px.length<8){el("status").textContent="外缘重标至少需要8点；无法确认可明确选择未知。";return;}if(r.pseudo_visibility==="clear"&&(r.pseudo_points_full_px.length<8||r.pseudo_kind==="uncertain")){el("status").textContent="清楚的伪圆需要至少8点及边界类型；无法确定时保留未知。";return;}r.reviewed=true;r.reviewer=state.reviewer.trim();r.reviewed_at=new Date().toISOString();persist();el("status").textContent=`已记录 ${r.id}，完成后请导出JSON。`;move(1);};
+el("previous").onclick=()=>move(-1);el("next").onclick=()=>move(1);el("filter").onchange=()=>{const options=ids();if(options.length)show(options.includes(current)?current:options[0]);};
+el("export").onclick=()=>{const data=validate(state);data.exported_at=new Date().toISOString();const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"})),a=document.createElement("a");a.href=url;a.download=PACK.pack_id+"-annotations.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);el("status").textContent="JSON已导出；它才是交给后续拟合程序的标注文件。";};
+el("import").onclick=()=>el("file").click();el("file").onchange=async()=>{try{const f=el("file").files[0];if(!f)return;state=validate(JSON.parse(await f.text()));el("reviewer").value=state.reviewer;persist();show(current);el("status").textContent="已导入同一标定包。";}catch(e){el("status").textContent="导入失败："+e.message;}};
+globalThis.PAIR_REVIEW_QA={validate,fresh,getState:()=>state,getCurrent:()=>current};show(0);
+</script></html>

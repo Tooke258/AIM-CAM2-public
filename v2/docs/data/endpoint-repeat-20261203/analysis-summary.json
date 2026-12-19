@@ -1,0 +1,322 @@
+{
+  "groups": [
+    {
+      "round": 1,
+      "endpoint": "far",
+      "frames": 150,
+      "current_glint_frames": 150,
+      "coverage": 1.0,
+      "static_feedback": {
+        "stage": "slow_to_horizontal",
+        "target_rad": -0.037,
+        "host_ticks": 3377951516641,
+        "angle_rad": -0.037,
+        "speed_rpm": 0.0,
+        "current_a": 0.267,
+        "enabled": true,
+        "drive_enabled": true,
+        "explicitly_disabled": false,
+        "feedback_ok": true,
+        "zero_set": true,
+        "angle_mode": true,
+        "fault": 0,
+        "bus_off": 0.0,
+        "lower_rad": -0.36,
+        "upper_rad": 0.36
+      },
+      "beta_rad": 1.5707963267948966,
+      "states": {
+        "ACQUIRING": 2,
+        "TRACKING": 148
+      },
+      "stages": {
+        "CORRIDOR": 1,
+        "LOCAL": 149
+      },
+      "u_px": {
+        "n": 150,
+        "mean": 469.7238338387412,
+        "std": 0.020535478041143546,
+        "minimum": 469.66153846153844,
+        "maximum": 469.7871148459384,
+        "span": 0.1255763843999489
+      },
+      "v_px": {
+        "n": 150,
+        "mean": 569.2244959160099,
+        "std": 0.015678124008790692,
+        "minimum": 569.1772639691715,
+        "maximum": 569.2801120448179,
+        "span": 0.10284807564642051
+      },
+      "alpha_deg": {
+        "n": 150,
+        "mean": -22.651916693684594,
+        "std": 0.000941912488040582,
+        "minimum": -22.654772534040315,
+        "maximum": -22.649010533959302,
+        "span": 0.005762000081013241
+      },
+      "position_mm": {
+        "n": 150,
+        "mean": 7.898313141685081,
+        "std": 0.0042137618114571436,
+        "minimum": 7.885536994397646,
+        "maximum": 7.911313914977986,
+        "span": 0.025776920580339535
+      },
+      "nominal_CAD_reference_mm": 7.0,
+      "metric_valid": false,
+      "ball_center_valid": false,
+      "correction_applied": false,
+      "method": "PC saved-image glint replay, frozen prior, no YOLO or latency benchmark",
+      "mean_residual_to_CAD_mm": 0.8983131416850814
+    },
+    {
+      "round": 1,
+      "endpoint": "near",
+      "frames": 151,
+      "current_glint_frames": 151,
+      "coverage": 1.0,
+      "static_feedback": {
+        "stage": "return_horizontal_after_raise",
+        "target_rad": -0.037,
+        "host_ticks": 3378550021770,
+        "angle_rad": -0.037,
+        "speed_rpm": 0.0,
+        "current_a": 0.19,
+        "enabled": true,
+        "drive_enabled": true,
+        "explicitly_disabled": false,
+        "feedback_ok": true,
+        "zero_set": true,
+        "angle_mode": true,
+        "fault": 0,
+        "bus_off": 0.0,
+        "lower_rad": -0.36,
+        "upper_rad": 0.36
+      },
+      "beta_rad": 1.5707963267948966,
+      "states": {
+        "ACQUIRING": 2,
+        "TRACKING": 149
+      },
+      "stages": {
+        "CORRIDOR": 1,
+        "LOCAL": 150
+      },
+      "u_px": {
+        "n": 151,
+        "mean": 1463.3277175378096,
+        "std": 0.028992599870503066,
+        "minimum": 1463.2641242937852,
+        "maximum": 1463.4073806078147,
+        "span": 0.14325631402948602
+      },
+      "v_px": {
+        "n": 151,
+        "mean": 572.6450392545239,
+        "std": 0.12350633210414481,
+        "minimum": 572.3103192279139,
+        "maximum": 572.8308457711443,
+        "span": 0.5205265432304031
+      },
+      "alpha_deg": {
+        "n": 151,
+        "mean": 22.63463752109187,
+        "std": 0.0013366341954641706,
+        "minimum": 22.631736219033183,
+        "maximum": 22.638288157842027,
+        "span": 0.006551938808843971
+      },
+      "position_mm": {
+        "n": 151,
+        "mean": 190.02439636691645,
+        "std": 0.0059780982023295995,
+        "minimum": 190.01142055969572,
+        "maximum": 190.04072415199062,
+        "span": 0.029303592294894543
+      },
+      "nominal_CAD_reference_mm": 193.0,
+      "metric_valid": false,
+      "ball_center_valid": false,
+      "correction_applied": false,
+      "method": "PC saved-image glint replay, frozen prior, no YOLO or latency benchmark",
+      "mean_residual_to_CAD_mm": -2.9756036330835514
+    },
+    {
+      "round": 2,
+      "endpoint": "far",
+      "frames": 150,
+      "current_glint_frames": 150,
+      "coverage": 1.0,
+      "static_feedback": {
+        "stage": "slow_to_horizontal",
+        "target_rad": -0.037,
+        "host_ticks": 3379478893359,
+        "angle_rad": -0.037,
+        "speed_rpm": 0.0,
+        "current_a": 0.268,
+        "enabled": true,
+        "drive_enabled": true,
+        "explicitly_disabled": false,
+        "feedback_ok": true,
+        "zero_set": true,
+        "angle_mode": true,
+        "fault": 0,
+        "bus_off": 0.0,
+        "lower_rad": -0.36,
+        "upper_rad": 0.36
+      },
+      "beta_rad": 1.5707963267948966,
+      "states": {
+        "ACQUIRING": 2,
+        "TRACKING": 148
+      },
+      "stages": {
+        "CORRIDOR": 1,
+        "LOCAL": 149
+      },
+      "u_px": {
+        "n": 150,
+        "mean": 470.01285304216077,
+        "std": 0.04336017906078733,
+        "minimum": 469.9335664335664,
+        "maximum": 470.1254295532646,
+        "span": 0.1918631196982119
+      },
+      "v_px": {
+        "n": 150,
+        "mean": 569.1245018349814,
+        "std": 0.020806589856802882,
+        "minimum": 569.0760683760684,
+        "maximum": 569.1803852889667,
+        "span": 0.10431691289829814
+      },
+      "alpha_deg": {
+        "n": 150,
+        "mean": -22.638764568807265,
+        "std": 0.001977709520016742,
+        "minimum": -22.64238359185792,
+        "maximum": -22.633628913234418,
+        "span": 0.008754678623503764
+      },
+      "position_mm": {
+        "n": 150,
+        "mean": 7.957144860289379,
+        "std": 0.008845755311569612,
+        "minimum": 7.940957571086843,
+        "maximum": 7.980114639236619,
+        "span": 0.03915706814977593
+      },
+      "nominal_CAD_reference_mm": 7.0,
+      "metric_valid": false,
+      "ball_center_valid": false,
+      "correction_applied": false,
+      "method": "PC saved-image glint replay, frozen prior, no YOLO or latency benchmark",
+      "mean_residual_to_CAD_mm": 0.9571448602893788
+    },
+    {
+      "round": 2,
+      "endpoint": "near",
+      "frames": 150,
+      "current_glint_frames": 150,
+      "coverage": 1.0,
+      "static_feedback": {
+        "stage": "return_horizontal_after_raise",
+        "target_rad": -0.037,
+        "host_ticks": 3380076123107,
+        "angle_rad": -0.037,
+        "speed_rpm": 0.0,
+        "current_a": 0.191,
+        "enabled": true,
+        "drive_enabled": true,
+        "explicitly_disabled": false,
+        "feedback_ok": true,
+        "zero_set": true,
+        "angle_mode": true,
+        "fault": 0,
+        "bus_off": 0.0,
+        "lower_rad": -0.36,
+        "upper_rad": 0.36
+      },
+      "beta_rad": 1.5707963267948966,
+      "states": {
+        "ACQUIRING": 2,
+        "TRACKING": 148
+      },
+      "stages": {
+        "CORRIDOR": 1,
+        "LOCAL": 149
+      },
+      "u_px": {
+        "n": 150,
+        "mean": 1463.324208833271,
+        "std": 0.03922539904419979,
+        "minimum": 1463.2035886818496,
+        "maximum": 1463.4031117397453,
+        "span": 0.19952305789570346
+      },
+      "v_px": {
+        "n": 150,
+        "mean": 572.5522538461266,
+        "std": 0.15459289700099746,
+        "minimum": 572.3215061549602,
+        "maximum": 572.8222374742622,
+        "span": 0.5007313193020764
+      },
+      "alpha_deg": {
+        "n": 150,
+        "mean": 22.634506243304642,
+        "std": 0.0018009643584375472,
+        "minimum": 22.628966596242215,
+        "maximum": 22.638137488427464,
+        "span": 0.009170892185249357
+      },
+      "position_mm": {
+        "n": 150,
+        "mean": 190.02380927727089,
+        "std": 0.008054702566581112,
+        "minimum": 189.9990342425517,
+        "maximum": 190.04005025058183,
+        "span": 0.04101600803014094
+      },
+      "nominal_CAD_reference_mm": 193.0,
+      "metric_valid": false,
+      "ball_center_valid": false,
+      "correction_applied": false,
+      "method": "PC saved-image glint replay, frozen prior, no YOLO or latency benchmark",
+      "mean_residual_to_CAD_mm": -2.9761907227291147
+    }
+  ],
+  "comparison": {
+    "far": {
+      "baseline_mean_mm": 7.884523035858315,
+      "new_round_means_mm": [
+        7.898313141685081,
+        7.957144860289379
+      ],
+      "new_round_mean_span_mm": 0.05883171860429748,
+      "all_three_mean_span_mm": 0.07262182443106369,
+      "new_mean_offsets_from_baseline_mm": [
+        0.013790105826766208,
+        0.07262182443106369
+      ]
+    },
+    "near": {
+      "baseline_mean_mm": 190.0052107166083,
+      "new_round_means_mm": [
+        190.02439636691645,
+        190.02380927727089
+      ],
+      "new_round_mean_span_mm": 0.0005870896455633101,
+      "all_three_mean_span_mm": 0.01918565030814534,
+      "new_mean_offsets_from_baseline_mm": [
+        0.01918565030814534,
+        0.01859856066258203
+      ]
+    }
+  },
+  "complete": true,
+  "full_travel_accuracy_qualified": false
+}

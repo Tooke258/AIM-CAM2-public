@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "source": "user_supplied_optical_lens_specification_image",
+  "reported_on": "2026-10-31",
+  "camera_module": "OV2640",
+  "effective_focal_length_mm": 4.6,
+  "back_focal_length_mm": 1.3,
+  "fov_degrees": 60.0,
+  "fov_axis": "diagonal_assumed_by_user",
+  "fov_axis_verified_from_specification": false,
+  "aspect_ratio_landscape": "4:3",
+  "f_number": 2.8,
+  "tv_distortion_percent_upper_bound_exclusive": 1.0,
+  "relative_illumination_percent": 54.34,
+  "lens_construction": "4P",
+  "ir_cut_nm_at_50_percent": 650.0,
+  "ir_cut_tolerance_nm": 10.0,
+  "calibrated_intrinsics_available": false,
+  "notes": "Lens specification reference only. TV distortion is not an OpenCV distortion coefficient; BFL is not object working distance."
+}

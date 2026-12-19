@@ -1,0 +1,67 @@
+{
+  "near_axis_deg_per_horizontal_pixel": 0.04561996260764442,
+  "same_video_all_points_pose": {
+    "ray_separation": {
+      "rms_deg": 0.04158205954171927,
+      "p95_deg": 0.08018634323838673,
+      "max_deg": 0.11935125751571347,
+      "corners": 140
+    },
+    "horizontal_alpha_x": {
+      "rms_deg": 0.03385683827678807,
+      "p95_deg": 0.06959786299642771,
+      "max_deg": 0.10631582791264751,
+      "corners": 140
+    }
+  },
+  "same_video_withheld_corner_pose": {
+    "ray_separation": {
+      "rms_deg": 0.046491318020476805,
+      "p95_deg": 0.09252973033000461,
+      "max_deg": 0.14539307008265054,
+      "corners": 140
+    },
+    "horizontal_alpha_x": {
+      "rms_deg": 0.037632492990900296,
+      "p95_deg": 0.08071874657635206,
+      "max_deg": 0.12409072593499518,
+      "corners": 140
+    }
+  },
+  "principal_pixel_leave_marker_out_sensitivity": [
+    {
+      "omitted_id": 12,
+      "alpha_x_change_deg": 0.03193776031100274,
+      "ray_separation_deg": 0.03953360369320959
+    },
+    {
+      "omitted_id": 13,
+      "alpha_x_change_deg": -0.07223316248866092,
+      "ray_separation_deg": 0.12704612964168582
+    },
+    {
+      "omitted_id": 14,
+      "alpha_x_change_deg": -0.43362608731703506,
+      "ray_separation_deg": 0.4401325214513251
+    },
+    {
+      "omitted_id": 15,
+      "alpha_x_change_deg": -0.04527983093061418,
+      "ray_separation_deg": 0.06901934642425363
+    },
+    {
+      "omitted_id": 16,
+      "alpha_x_change_deg": -0.23265182680004323,
+      "ray_separation_deg": 0.2684789891338379
+    },
+    {
+      "omitted_id": 17,
+      "alpha_x_change_deg": 0.5068903843910733,
+      "ray_separation_deg": 0.6205768579633235
+    }
+  ],
+  "max_horizontal_alpha_change_deg": 0.5068903843910733,
+  "max_ray_separation_change_deg": 0.6205768579633235,
+  "angle_accuracy_qualified": false,
+  "note": "Model-domain reprojection residual and model perturbation, not independent absolute angle ground truth, ball-center accuracy, or guaranteed bounds"
+}

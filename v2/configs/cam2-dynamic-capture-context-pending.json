@@ -1,0 +1,7 @@
+{
+  "image_size": [1920, 1080],
+  "coordinate_space": "delivered_raw_pixels",
+  "optics_state_id": null,
+  "geometry_id": null,
+  "sensor_roi_px": null
+}

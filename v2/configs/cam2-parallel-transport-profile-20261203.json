@@ -1,0 +1,45 @@
+{
+  "kind": "transport scheduling candidate; not a complete deployable App configuration",
+  "date": "2026-12-03",
+  "approved_installed_app": false,
+  "default_configuration_changed": false,
+  "recommended_flags": [
+    "--producer-nice",
+    "-10",
+    "--capture-nice",
+    "-10",
+    "--result-nice",
+    "-10",
+    "--warmup-frames",
+    "8",
+    "--warmup-state",
+    "preserve",
+    "--result-wakeup",
+    "socket",
+    "--result-handoff-ms",
+    "0"
+  ],
+  "measured_camera_mode": {
+    "source_size": [
+      1920,
+      1080
+    ],
+    "source_fps": 60,
+    "reads_per_observation": 2,
+    "observation_fps": 30,
+    "roi_xywh": [
+      300,
+      500,
+      1450,
+      160
+    ],
+    "exposure_request_us": 3000,
+    "exposure_readback_us": 2962,
+    "gain_request": 1024
+  },
+  "fixture_scope": "The archived lane applies only to the fixed disabled lower pose; do not reuse as a moving/horizontal rail mask.",
+  "preview": false,
+  "raw_recording": false,
+  "motor_actuation": false,
+  "report": "../docs/CAM2_TRANSPORT_WAKEUP_20261203.md"
+}

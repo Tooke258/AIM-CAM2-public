@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "kind": "operator_reported_installation_reference",
+  "date": "2026-12-02",
+  "camera": "MaixCAM2 / SC850SL",
+  "camera_front_to_trough_bottom_m": 0.21,
+  "distance_reference": "lens front surface to trough bottom, approximately reported by operator",
+  "distance_uncertainty_m": null,
+  "optical_center_to_ball_center_m": null,
+  "distance_calibrated": false,
+  "nominal_ball_diameter_m": 0.01,
+  "roi_candidate": {"width": 1300, "height": 100, "origin_xy": null, "full_travel_coverage": "operator reports sufficient in current installation"},
+  "body_light_blocked_by_camera_mount": false,
+  "latest_capture_lighting_operator_confirmed": {
+    "body_light_reaches_ball": true,
+    "desk_lamp_on": false,
+    "sessions": ["20261202T102359Z-74618243", "20261202T102430Z-3c312a84"]
+  },
+  "runtime_override_enabled": false,
+  "notes": "Current assembled installation reference. Earlier ~13cm/14cm estimates describe older setups and are not current installation depths. Do not substitute this lens-front-to-bottom distance for calibrated optical-center-to-ball depth, infer a current focal setting, or enable glint-to-center/angle qualification from this estimate."
+}

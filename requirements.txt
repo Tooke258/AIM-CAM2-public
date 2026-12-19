@@ -1,0 +1,7 @@
+# PC replay/test environment observed at the reviewed baseline.
+# CUDA/PyTorch/Ultralytics training and board SDK are separate environments.
+numpy==2.5.1
+opencv-python==5.0.0.93
+av==18.0.0
+Pillow==12.3.0
+imageio-ffmpeg==0.6.0

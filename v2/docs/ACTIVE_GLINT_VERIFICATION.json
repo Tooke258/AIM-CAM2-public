@@ -1,0 +1,65 @@
+{
+  "execution": "PASS",
+  "native_cases": 96,
+  "frames": 11520,
+  "python_cases": 96,
+  "ctest_passed": 7,
+  "geometry_reference": "PASS",
+  "executable_sha256": "4dbad78b94b00d93ea8179448e97f21d2be07da85c9c19e2156964483eeec635",
+  "maximum_reference_center_difference_m": 2.6780228590261856e-09,
+  "maximum_reference_pixel_difference": 0.0,
+  "accuracy_promoted": false,
+  "latency_qualification": "One PC clip, 110 frames after first 10; no real capture or Orin acceptance",
+  "timing_ms": {
+    "process_ms": {
+      "p50": 0.32925000000000004,
+      "p95": 0.5218349999999998,
+      "max": 0.975
+    },
+    "gpu_ms": {
+      "p50": 0.31079999999999997,
+      "p95": 0.5044349999999999,
+      "max": 0.9551
+    },
+    "solve_ms": {
+      "p50": 0.01485,
+      "p95": 0.025879999999999997,
+      "max": 0.0925
+    },
+    "decode_ms": {
+      "p50": 0.65065,
+      "p95": 0.94105,
+      "max": 1.3521
+    }
+  },
+  "negative_and_timestamp": {
+    "execution": "PASS",
+    "negative_cases": [
+      {
+        "name": "blank",
+        "frames": 120,
+        "hidden_frames": 120,
+        "accepted_without_two_real_glints": 0,
+        "first_recovery_frame": null
+      },
+      {
+        "name": "one-glint-short",
+        "frames": 120,
+        "hidden_frames": 8,
+        "accepted_without_two_real_glints": 0,
+        "first_recovery_frame": 38
+      },
+      {
+        "name": "one-glint-long",
+        "frames": 120,
+        "hidden_frames": 30,
+        "accepted_without_two_real_glints": 0,
+        "first_recovery_frame": null
+      }
+    ],
+    "high_timestamp_check": "PASS",
+    "maximum_timestamp_position_difference_m": 0.0,
+    "executable_sha256": "4dbad78b94b00d93ea8179448e97f21d2be07da85c9c19e2156964483eeec635",
+    "qualification": "Synthetic lossless dark/one-highlight masking controls; negative false accepts are reported, not hidden by execution PASS."
+  }
+}

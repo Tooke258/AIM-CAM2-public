@@ -1,0 +1,22 @@
+{
+  "schema": "aim-cboard-user-horizontal-reference-v1",
+  "date": "2026-12-03",
+  "status": "user_declared_physical_horizontal_not_instrument_calibrated",
+  "source": "C-board status Angle yaw, rad",
+  "reference_reported_angle_rad": -0.037,
+  "samples": 10,
+  "sample_min_rad": -0.037,
+  "sample_max_rad": -0.037,
+  "equation": "theta = signed_scale * (reported_angle - reference_reported_angle_rad); beta = theta + pi/2",
+  "signed_scale": -1,
+  "sign_evidence": "2026-12-03 phone/CAM2 +/-3 degree trial: increasing reported q drives rolling toward image right. With ball held at the left end, sign +1 yields 9.408 mm candidate span; sign -1 yields 0.489 mm. Consistent with earlier quasi-fixed-ball +/-0.25 degree test (1.069 vs 0.150 mm spans). Direction identified from motion/constraint consistency, not a precision inclinometer calibration.",
+  "sign_equation": "theta = -(reported_angle - reference_reported_angle_rad)",
+  "historical_plus_sign_example": "theta = reported_angle + 0.037 rad was the previous provisional assumption; superseded by sign -1. Historical observations remain unchanged.",
+  "scope": "Subsequent observations after the user-declared horizontal reference in the current post-reset controller epoch. A controller reset or mechanical zero change requires revalidation.",
+  "historical_capture_policy": "Do not apply this offset to the pre-reset static or motion captures without independent reference continuity evidence.",
+  "motor_enabled_at_observation": false,
+  "motor_commands_sent": false,
+  "controller_zero_rewritten": false,
+  "pitch_reference_instrument_calibrated": false,
+  "evidence": "/workspace/project/outputs/cboard-horizontal-reference-20261203/status-at-user-horizontal.json"
+}

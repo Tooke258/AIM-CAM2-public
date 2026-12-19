@@ -1,0 +1,13 @@
+{
+  "execution": "PASS",
+  "ctest_passed": 6,
+  "matrix_probes": 27,
+  "matrix_replays": 81,
+  "audit_cases": 38,
+  "exe_sha256": "2a80c1b85137d9842a74024e1f90b6cd87ef4ba52814e45436fc840dd953bc8d",
+  "identical_decoded_matrix_inputs": true,
+  "bounded_candidates_checked": true,
+  "default_mode": "legacy",
+  "candidate_promoted": false,
+  "qualification": "Checks verify reproducibility and bounds; documented steel accuracy and identity failures remain."
+}

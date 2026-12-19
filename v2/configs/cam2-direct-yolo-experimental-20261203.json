@@ -1,0 +1,12 @@
+{
+  "status": "experimental; keep full_search as default baseline",
+  "recovery_policy": "direct_yolo",
+  "maximum_async_age_s": 0.1,
+  "maximum_async_frame_lag": 2,
+  "minimum_yolo_confidence": 0.35,
+  "local_half_width": 48,
+  "local_half_height": 24,
+  "coarse_output": "typed local JSON; no AIMO v1 pixel",
+  "report": "../docs/CAM2_DIRECT_YOLO_TRIAL_20261203.md",
+  "installed_app_updated": false
+}

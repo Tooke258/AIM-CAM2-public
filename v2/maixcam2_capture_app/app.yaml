@@ -1,0 +1,24 @@
+id: aim_material_capture
+name: AIM Material Capture
+name[zh]: AIM 素材采集
+version: 0.2.0
+icon: assets/icon.png
+author: AIM-CAM2
+desc: Bounded RAM-first raw NV21 ROI acquisition with frame timestamps
+desc[zh]: 独立原始素材采集，ROI放大预览、手动补光、RAM连续采样与采后保存
+files:
+  - main.py
+  - capture_core.py
+  - capture_camera.py
+  - capture_ui.py
+  - preview_core.py
+  - preview_ui.py
+  - glint_settings.py
+  - glint_panel_view.py
+  - roi_geometry.py
+  - camera_controls.py
+  - camera_light.py
+  - borrowed_nv21.py
+  - preview_geometry.py
+  - assets
+  - manifest.json

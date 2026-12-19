@@ -1,0 +1,22 @@
+{
+  "functional_tools": "PASS",
+  "ctest_cases": 5,
+  "additional_checks": [
+    "steel-legacy non-timing equality after parser/metadata change",
+    "steel-local non-timing equality after parser/metadata change",
+    "edge-mode requires",
+    "edge-polarity requires",
+    "local edges use both contrast signs",
+    "last explicit mode/polarity value wins",
+    "Blender vs FFmpeg EXR float RGB agrees at 3 probe pixels",
+    "legacy trace unchanged from pre-local-mode baseline",
+    "7 legacy held-out metric sets unchanged"
+  ],
+  "candidate_decision": "REJECTED_FOR_PROMOTION: metal precision, empty-noise false observations and seed tolerance fail",
+  "audit_cases": 38,
+  "legacy_7_case_max_metric_difference": 0,
+  "exr_max_probe_channel_difference": 0,
+  "audit_executable_sha256": "d008f65f9513f72fe10bcbebb3a827b8ad8ffc4e1c3bccdb9d7e2f2a26e42695",
+  "final_executable_sha256": "178e0e651abbfe1ff11ff19ba3f974fced19e1d6e6e836928241fb2f27d6e0d5",
+  "cohort_note": "Final build only clarifies repeated CLI flags and records run options; both steel modes have identical non-timing traces to audited build."
+}

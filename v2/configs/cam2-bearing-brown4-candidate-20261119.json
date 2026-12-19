@@ -1,0 +1,77 @@
+{
+  "format_version": 1,
+  "synthetic_only": false,
+  "geometry_id": null,
+  "camera": {
+    "image_size": [
+      1920,
+      1080
+    ],
+    "matrix": [
+      [
+        1211.6965259067385,
+        0.0,
+        956.1051783348477
+      ],
+      [
+        0.0,
+        1214.7117548366316,
+        605.5748036082493
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion_model": "brown_conrady",
+    "distortion": [
+      -0.2966134555384701,
+      0.11079110870762124,
+      -0.0010298158379841089,
+      0.00030159003217433564,
+      0.0
+    ]
+  },
+  "rail": {
+    "pivot_camera_m": null,
+    "axis_at_zero_camera": null,
+    "pitch_axis_camera": null,
+    "ball_center_offset_at_zero_camera_m": null,
+    "s_limits_m": null,
+    "pitch_source": "samples",
+    "fixed_pitch_rad": null
+  },
+  "qualification": {
+    "intrinsics_calibrated": false,
+    "installation_calibrated": false,
+    "center_projection_qualified": false,
+    "pitch_reference_calibrated": false,
+    "frame_pitch_timing_calibrated": false
+  },
+  "gates": {
+    "min_ray_line_sin": 0.1,
+    "max_ray_line_distance_m": 0.002,
+    "max_reprojection_error_px": 2.0,
+    "max_pitch_age_ns": 20000000
+  },
+  "notes": "Provisional K/D from manual images. Raw full-frame pixels only; not a verified angle or metric observation. Installation, center identity and exposure timing remain unqualified.",
+  "candidate_only": true,
+  "purpose": "offline_candidate_bearing_only",
+  "candidate_calibration": {
+    "model": "brown4",
+    "image_size": [
+      1920,
+      1080
+    ],
+    "held_out_corner_reprojection": {
+      "rms_px": 1.5562738180160522,
+      "median_px": 1.1272504329681396,
+      "p95_px": 2.790281295776367
+    },
+    "independent_metric_truth": false,
+    "continuous_domain_validation_available": false,
+    "center_projection_qualified": false,
+    "source_report_sha256": "1ccdb237201fbcade8a50f8bec5bc177fdc052fa68a722e32db16c5ab0bc98c0"
+  }
+}

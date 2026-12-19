@@ -1,0 +1,4232 @@
+{
+  "backend": "cuda",
+  "cases": [
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V01_np_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 96,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0013652333977107257,
+        "p95": 0.0021285996770942796,
+        "max": 0.0026401983029333913
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0013533549981813867,
+        "p95": 0.0020942303601481707,
+        "max": 0.0026009466419621985
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.1595384388232415,
+        "p95": 0.25469365865628274,
+        "max": 0.2980880131370161
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.202655598021117,
+        "p95": 0.3071985791133056,
+        "max": 0.5589217704021375
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "024aa8ab06ef86c8458bb181cb4a93a422b1e55772561aaad0e2fcc8537814d6",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V01_np_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 98,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0013697203532054547,
+        "p95": 0.002206731515343157,
+        "max": 0.0026600767853799147
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0013566637098344357,
+        "p95": 0.0021659847603806167,
+        "max": 0.0026206396512975516
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.16182008053144592,
+        "p95": 0.25916144048065637,
+        "max": 0.30456926744711826
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.20466205246502794,
+        "p95": 0.31769339655589046,
+        "max": 0.563418506730938
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "f17d8c8fe4f2ad8f736eb5f2be06f0d561d32249bc1d077b16fec521bab72cca",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V02_lp_000_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.000756195390983079,
+        "p95": 0.0013093845599365592,
+        "max": 0.002255044827572777
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007514284877704831,
+        "p95": 0.001305689085082527,
+        "max": 0.002253241629357694
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.10845128529618268,
+        "p95": 0.17334318448723854,
+        "max": 0.22932533016847378
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.13242394523472392,
+        "p95": 0.19150805264813325,
+        "max": 0.512517112526659
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "52e922f55a9e04a64ec4fa3d4c25b3a6521b9f4291dee0e3fa7698511512acec",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V02_lp_000_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007691935014747968,
+        "p95": 0.001263630440818175,
+        "max": 0.002264196792393
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007637587215593516,
+        "p95": 0.0012624528244328706,
+        "max": 0.0022624594698277267
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.10782788473047654,
+        "p95": 0.17006023922340008,
+        "max": 0.22950537566673346
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.13126352781185677,
+        "p95": 0.18887854391587425,
+        "max": 0.513762119584696
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "f55a35f017498669efedd23d20f3b490a70cb61cdb81be37e7aaf7598a837cea",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V03_lp_045_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 120,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007336280464818008,
+        "p95": 0.0013014989575852538,
+        "max": 0.0018743129610487943
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007288067143762578,
+        "p95": 0.001297953759482541,
+        "max": 0.0018716547258126326
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.10784352158746789,
+        "p95": 0.16787732246445808,
+        "max": 0.27628049029872015
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.12952505569142517,
+        "p95": 0.18887510459053233,
+        "max": 0.5068063329321366
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "92c518bf51fba57ab16a6d5729775363d74a9c5294723df223d936d052079f95",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V03_lp_045_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007415231815762557,
+        "p95": 0.0012706778177078318,
+        "max": 0.0022867217823460354
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007361001060883732,
+        "p95": 0.0012680730941291001,
+        "max": 0.002284942837608661
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.109078991673601,
+        "p95": 0.16999033018033538,
+        "max": 0.23719415355584894
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.13149220994725275,
+        "p95": 0.1943328723013732,
+        "max": 0.520965825486215
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "1de8840c7c88f4d7be211f551fe075e0dfec686c197de98217f470b81c24210f",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V04_lp_090_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 120,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007564303251727284,
+        "p95": 0.0013638231960804395,
+        "max": 0.0018952165408525816
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007507888155731056,
+        "p95": 0.00134310881048086,
+        "max": 0.001892444064808485
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.11075598686782305,
+        "p95": 0.17833055890663455,
+        "max": 0.28334838110475674
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.13246001046702222,
+        "p95": 0.1942078714072565,
+        "max": 0.5192105769531834
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "e66f0e116b2a0c4fdfd00c7dfbc1757afe68b49ecde032101fad5d9aa60f6fed",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V04_lp_090_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007977058133949402,
+        "p95": 0.0013251222923067994,
+        "max": 0.0023880153306754773
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.000791977014555805,
+        "p95": 0.0013207077408866799,
+        "max": 0.0023861942314647444
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.10809191641643329,
+        "p95": 0.18065891495088196,
+        "max": 0.2367314310435127
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.13231611566024834,
+        "p95": 0.18790810047862663,
+        "max": 0.5270016516083347
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "aeab00524cf27174d5499c3772feddf227bdf61a880d36a0d7d98fc0be3208a6",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V05_lp_135_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007659584219869396,
+        "p95": 0.0013465102758930113,
+        "max": 0.0022638240715470524
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007607495568078503,
+        "p95": 0.0013404844196091001,
+        "max": 0.0022620124070965586
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.10743077319973775,
+        "p95": 0.16866743160870462,
+        "max": 0.2353933037478975
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.131572779972165,
+        "p95": 0.18945516562117945,
+        "max": 0.5222757832675012
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "634771c13bb8090dbcce3a7093ed4ee89317945e399b90d0a5a4e15d8c459a29",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V05_lp_135_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 120,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007777771616172042,
+        "p95": 0.0013207812318311088,
+        "max": 0.0018350165061275273
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007721408153606453,
+        "p95": 0.001313581070055797,
+        "max": 0.001834778740078924
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.11104701787648381,
+        "p95": 0.1782401047681282,
+        "max": 0.2746744174326129
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.13472102764242463,
+        "p95": 0.19579150048953398,
+        "max": 0.5051917400082496
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "e93c1264ec8824730f2eda83470eea0af6406d856d3339231c791857dbde620f",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V06_cp_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007442064911130075,
+        "p95": 0.0013060570647660343,
+        "max": 0.0022883707545556004
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007392675920167051,
+        "p95": 0.001302216817206056,
+        "max": 0.0022865785221413137
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.10995862786971512,
+        "p95": 0.18112341595333115,
+        "max": 0.23429525935516912
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.13216938388378022,
+        "p95": 0.18557058561248124,
+        "max": 0.5195650806888583
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "0c4ff094bd334fa2295c0c1c68808579e8b4bc0f586d0a5bffe4501990012945",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day",
+      "video": "V06_cp_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0007296151301107982,
+        "p95": 0.0013077582873643743,
+        "max": 0.002168681696377512
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0007242176832689588,
+        "p95": 0.0013046776613398507,
+        "max": 0.0021667595952591934
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.1089398677120489,
+        "p95": 0.18015782113215123,
+        "max": 0.23619700207728486
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.13090993620373004,
+        "p95": 0.1880247397039677,
+        "max": 0.5103991940295559
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "37655cc3c9e0bd2db36679b7f2bd7a578d59d13465b74d9524838dd349b63081",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V01_np_clean.mp4",
+      "frames": 120,
+      "accepted": 107,
+      "accurate_frames_2mm": 105,
+      "position_error_m": {
+        "count": 107,
+        "rmse": 0.001147464378304148,
+        "p95": 0.0018511777623860803,
+        "max": 0.0024627044058702476
+      },
+      "depth_error_m": {
+        "count": 107,
+        "rmse": 0.0011237105121771464,
+        "p95": 0.0018199926706563617,
+        "max": 0.002462703783819409
+      },
+      "midpoint_error_px": {
+        "count": 107,
+        "rmse": 0.12189612108486197,
+        "p95": 0.2052430367331077,
+        "max": 0.22872832865472434
+      },
+      "point_model_glint_error_px": {
+        "count": 214,
+        "rmse": 0.15979792940219525,
+        "p95": 0.2621282498562019,
+        "max": 0.448165045353881
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "2b67c3cf31d24eb95d3b89a321f8c8750946447c4dfe1d85756381b999bcd126",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V01_np_noise.mp4",
+      "frames": 120,
+      "accepted": 107,
+      "accurate_frames_2mm": 102,
+      "position_error_m": {
+        "count": 107,
+        "rmse": 0.0011470027254627208,
+        "p95": 0.00194082141885803,
+        "max": 0.0028553245988342064
+      },
+      "depth_error_m": {
+        "count": 107,
+        "rmse": 0.0011216827913862794,
+        "p95": 0.0019029939688505713,
+        "max": 0.0028199075076594804
+      },
+      "midpoint_error_px": {
+        "count": 107,
+        "rmse": 0.12092625736718046,
+        "p95": 0.22142097935563926,
+        "max": 0.2585354218206022
+      },
+      "point_model_glint_error_px": {
+        "count": 214,
+        "rmse": 0.1580819023383044,
+        "p95": 0.27009947435985976,
+        "max": 0.4382668474318803
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "b0336ce7b0dfa1d25f8ccab53590e34812fc25c219b7841570df4fde471611f9",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V02_lp_000_clean.mp4",
+      "frames": 120,
+      "accepted": 3,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 3,
+        "rmse": 0.04524903523742314,
+        "p95": 0.05274503865153348,
+        "max": 0.05368049831703737
+      },
+      "depth_error_m": {
+        "count": 3,
+        "rmse": 0.032052474293668434,
+        "p95": 0.04146548378461389,
+        "max": 0.0424663823953198
+      },
+      "midpoint_error_px": {
+        "count": 3,
+        "rmse": 100.24753344623635,
+        "p95": 155.24386717254,
+        "max": 168.73575187880286
+      },
+      "point_model_glint_error_px": {
+        "count": 6,
+        "rmse": 100.31122276143793,
+        "p95": 168.82728210103696,
+        "max": 168.90888974924084
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "630051e18bba9c724908c338534db27185dd3c05355b749a4490533682a52b78",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V02_lp_000_noise.mp4",
+      "frames": 120,
+      "accepted": 2,
+      "accurate_frames_2mm": 1,
+      "position_error_m": {
+        "count": 2,
+        "rmse": 0.03822948299062254,
+        "p95": 0.05139462385884875,
+        "max": 0.05405920388321762
+      },
+      "depth_error_m": {
+        "count": 2,
+        "rmse": 0.011437853364026081,
+        "p95": 0.01538776614030532,
+        "max": 0.016158139009652156
+      },
+      "midpoint_error_px": {
+        "count": 2,
+        "rmse": 118.9121391881786,
+        "p95": 159.76053333340863,
+        "max": 168.16715639166517
+      },
+      "point_model_glint_error_px": {
+        "count": 4,
+        "rmse": 118.92126879032978,
+        "p95": 168.80710167908543,
+        "max": 169.07686631592432
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "e006c0f6df5ac9ec7a4465bf0d8db43f93a82c63b28e5b4a5410a7119d32a4cb",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V03_lp_045_clean.mp4",
+      "frames": 120,
+      "accepted": 3,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 3,
+        "rmse": 0.031179590564736313,
+        "p95": 0.04839848533860642,
+        "max": 0.05254973631984704
+      },
+      "depth_error_m": {
+        "count": 3,
+        "rmse": 0.007555034409301588,
+        "p95": 0.011488686302473494,
+        "max": 0.012347080470504423
+      },
+      "midpoint_error_px": {
+        "count": 3,
+        "rmse": 99.99220981052255,
+        "p95": 155.25489828388902,
+        "max": 168.7625845605311
+      },
+      "point_model_glint_error_px": {
+        "count": 6,
+        "rmse": 99.99912227131264,
+        "p95": 169.00039768444591,
+        "max": 169.23123223764097
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "d8f38a5b4b684f74c7f382df91390ac058a56e124d965caa073c679954193092",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V03_lp_045_noise.mp4",
+      "frames": 120,
+      "accepted": 4,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 4,
+        "rmse": 0.03261087132322606,
+        "p95": 0.038966407054672865,
+        "max": 0.03912947603481625
+      },
+      "depth_error_m": {
+        "count": 4,
+        "rmse": 0.026923463400361173,
+        "p95": 0.03656875441246393,
+        "max": 0.038415032183734626
+      },
+      "midpoint_error_px": {
+        "count": 4,
+        "rmse": 57.24771682216617,
+        "p95": 94.4415148421549,
+        "max": 106.43644858102137
+      },
+      "point_model_glint_error_px": {
+        "count": 8,
+        "rmse": 57.3196454799202,
+        "p95": 106.66841206323426,
+        "max": 107.16754654416836
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "11aaae3c8dcff23c76e2a9142f34e957e8587204ad814f76ebe8cb369c946a48",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V04_lp_090_clean.mp4",
+      "frames": 120,
+      "accepted": 4,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 4,
+        "rmse": 0.022540962747641172,
+        "p95": 0.03194990712358888,
+        "max": 0.03402554064736866
+      },
+      "depth_error_m": {
+        "count": 4,
+        "rmse": 0.015138515675777809,
+        "p95": 0.020783815515248428,
+        "max": 0.021228821187215086
+      },
+      "midpoint_error_px": {
+        "count": 4,
+        "rmse": 66.89060017382938,
+        "p95": 99.19069003975258,
+        "max": 106.9341215372667
+      },
+      "point_model_glint_error_px": {
+        "count": 8,
+        "rmse": 66.90187394214468,
+        "p95": 107.13066616598968,
+        "max": 107.56916061730898
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "d24f0f8b5f50a323939bbe459a731dd5a7d5af3e1320c4c8a006637fb758154b",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V04_lp_090_noise.mp4",
+      "frames": 120,
+      "accepted": 3,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 3,
+        "rmse": 0.02209053119514204,
+        "p95": 0.02594007949037795,
+        "max": 0.02650294627428276
+      },
+      "depth_error_m": {
+        "count": 3,
+        "rmse": 0.012417836808909653,
+        "p95": 0.018768817085947402,
+        "max": 0.02021319230185456
+      },
+      "midpoint_error_px": {
+        "count": 3,
+        "rmse": 58.85301320043587,
+        "p95": 71.66057643164287,
+        "max": 73.53002052236594
+      },
+      "point_model_glint_error_px": {
+        "count": 6,
+        "rmse": 58.8718158302884,
+        "p95": 74.04232787417372,
+        "max": 74.55463303730575
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "5aae55bf9bb95542f1813f87a7725524f6c3de6c5f7fe38221131b16f63155df",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V05_lp_135_clean.mp4",
+      "frames": 120,
+      "accepted": 4,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 4,
+        "rmse": 0.03879348925866392,
+        "p95": 0.04766471878942534,
+        "max": 0.048672449923272604
+      },
+      "depth_error_m": {
+        "count": 4,
+        "rmse": 0.03140065168808268,
+        "p95": 0.04449330596890907,
+        "max": 0.04602157336560406
+      },
+      "midpoint_error_px": {
+        "count": 4,
+        "rmse": 61.09422033713876,
+        "p95": 84.30832600929,
+        "max": 87.09105095311405
+      },
+      "point_model_glint_error_px": {
+        "count": 8,
+        "rmse": 61.19690859583553,
+        "p95": 87.27062525910674,
+        "max": 87.67127918585271
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "ad25f6047ab1894bd57417a7948891a0ecc6347a747d57393a14f73bd6ef730a",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V05_lp_135_noise.mp4",
+      "frames": 120,
+      "accepted": 3,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 3,
+        "rmse": 0.041081124655816786,
+        "p95": 0.05034079779680069,
+        "max": 0.05136789154343356
+      },
+      "depth_error_m": {
+        "count": 3,
+        "rmse": 0.027701998563705556,
+        "p95": 0.03905143404556357,
+        "max": 0.04079178696481228
+      },
+      "midpoint_error_px": {
+        "count": 3,
+        "rmse": 99.58700806961556,
+        "p95": 154.81008412055863,
+        "max": 168.35320117147592
+      },
+      "point_model_glint_error_px": {
+        "count": 6,
+        "rmse": 99.6335224025601,
+        "p95": 168.63102005075208,
+        "max": 168.90418528464977
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "92bc632216d3781c17d37f2e2ef40d0e931a09459ae1cdd68143bafd6717a225",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V06_cp_clean.mp4",
+      "frames": 120,
+      "accepted": 4,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 4,
+        "rmse": 0.03898407131398216,
+        "p95": 0.04819190613992695,
+        "max": 0.049307301151757285
+      },
+      "depth_error_m": {
+        "count": 4,
+        "rmse": 0.03162320980526101,
+        "p95": 0.04502727585709234,
+        "max": 0.04666509069573299
+      },
+      "midpoint_error_px": {
+        "count": 4,
+        "rmse": 61.08453028058685,
+        "p95": 84.30130329886059,
+        "max": 87.08165891461489
+      },
+      "point_model_glint_error_px": {
+        "count": 8,
+        "rmse": 61.1887265995104,
+        "p95": 87.25753228912755,
+        "max": 87.64929074815016
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "1ca4448970f8257d8ff570a0205391ee5f8b6be1d890a4a238961c3999aac555",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_full",
+      "video": "V06_cp_noise.mp4",
+      "frames": 120,
+      "accepted": 3,
+      "accurate_frames_2mm": 0,
+      "position_error_m": {
+        "count": 3,
+        "rmse": 0.026861251961367353,
+        "p95": 0.034417154740613354,
+        "max": 0.03559990432062162
+      },
+      "depth_error_m": {
+        "count": 3,
+        "rmse": 0.01586034194900419,
+        "p95": 0.023009884378882555,
+        "max": 0.024470608118739356
+      },
+      "midpoint_error_px": {
+        "count": 3,
+        "rmse": 85.72731076418717,
+        "p95": 104.39517809554452,
+        "max": 106.71821018144537
+      },
+      "point_model_glint_error_px": {
+        "count": 6,
+        "rmse": 85.73730503502706,
+        "p95": 106.945200888182,
+        "max": 107.16002319283781
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "be5dc506225cbf2826b9dec2dc0c670950ac7b9554fbb1258bb1c7363ba3faec",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V01_np_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0012632081368762755,
+        "p95": 0.00196415470022062,
+        "max": 0.0024285119458980643
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.001251281703267871,
+        "p95": 0.0019382062232684058,
+        "max": 0.002392049337487545
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.14371846990643664,
+        "p95": 0.2205146991786626,
+        "max": 0.25873074342101865
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.18437949766472858,
+        "p95": 0.27399073262632995,
+        "max": 0.5330587701064214
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "3830b493f51ae7f94e56093bcac5fc99374bc5dbe8e39cd0d452ea716f3cc7d2",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V01_np_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 118,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0012433043050055304,
+        "p95": 0.0019265283800506915,
+        "max": 0.002195861723706359
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0012318932396452099,
+        "p95": 0.0018982962781909445,
+        "max": 0.0021939571320084283
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.14518010396352185,
+        "p95": 0.21309375880555817,
+        "max": 0.2505078031213635
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.18485864163231888,
+        "p95": 0.27089185728220017,
+        "max": 0.5352896456966062
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "09652ced82075796ce5fa87785c3204d6bf286f303bdc05a738cc0c488e8e059",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V02_lp_000_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0004900616463807131,
+        "p95": 0.0008984167984255182,
+        "max": 0.0023431364240704545
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.00048725393111768804,
+        "p95": 0.0008971727709136872,
+        "max": 0.0023404238636250407
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08910528066746594,
+        "p95": 0.14698936850040367,
+        "max": 0.27275298955269944
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.10175115765710747,
+        "p95": 0.14904824007213932,
+        "max": 0.5105021820371789
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "167e85c3aa6e9a3eaf7a8d8ccef3ffd2cdb79c03ec3004fb98fea9453e61d804",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V02_lp_000_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0005002532059992822,
+        "p95": 0.0007668137094366669,
+        "max": 0.003002980503107513
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0004973994394965383,
+        "p95": 0.0007660672583938404,
+        "max": 0.0030016455253986107
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08458517978489538,
+        "p95": 0.13678056485532966,
+        "max": 0.20362021296941724
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.10133429066406603,
+        "p95": 0.1485001344469143,
+        "max": 0.5195845224473044
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "316374851058cca364ff3f08a634cbacda193b93a5c2cf14d90b7cd53c13d72b",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V03_lp_045_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0005353538148478712,
+        "p95": 0.000934043779528715,
+        "max": 0.003019121490815787
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0005325501282502747,
+        "p95": 0.0009337620542499258,
+        "max": 0.003016921162760866
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08730137584908053,
+        "p95": 0.13901761737994398,
+        "max": 0.22395065196438238
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.10356987297878748,
+        "p95": 0.14420791300285046,
+        "max": 0.5120156788367478
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "bd829ab6f22d75ce21e3337f9c7bec9a02b19b381fe179d90dbfeb96b0635560",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V03_lp_045_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 120,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0005184814723541452,
+        "p95": 0.0009658681112586457,
+        "max": 0.001990687315396595
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0005149531885960572,
+        "p95": 0.0009648829407820664,
+        "max": 0.0019880621253982045
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08590027841414292,
+        "p95": 0.13655556226155094,
+        "max": 0.27552847213555504
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.1040876716805741,
+        "p95": 0.15419516882650677,
+        "max": 0.5106477604796762
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "204dee7755e477a51c37e561a98e628a1719edebecae52ac454b6e948551e3e7",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V04_lp_090_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0005307880833648821,
+        "p95": 0.0009499134722718456,
+        "max": 0.00274229593394912
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0005278258551558822,
+        "p95": 0.0009485886120224579,
+        "max": 0.0027405247037479152
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08628408286822362,
+        "p95": 0.13912542083922716,
+        "max": 0.21876526264623325
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.10165478859246074,
+        "p95": 0.14367076884305618,
+        "max": 0.5207366277661994
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "2b275cdb2d36649f2a65eca652ff9416f1adb175202e67bfbd0d0bb169431ff3",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V04_lp_090_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0005460306781192447,
+        "p95": 0.0009307388850371888,
+        "max": 0.0026622362847776434
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0005423810999406909,
+        "p95": 0.0009163074699617661,
+        "max": 0.002660456270174083
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08536193550795687,
+        "p95": 0.13516277213994946,
+        "max": 0.21174852386259604
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.10269426920379043,
+        "p95": 0.1469897976691049,
+        "max": 0.5098335380053244
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "e4cbcb6376872daa22c9f839abf2654ccea0905dfb5fe85049f48948eeb5e669",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V05_lp_135_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0005226680035648448,
+        "p95": 0.0007916529532294914,
+        "max": 0.0030691944208491506
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0005196563922635687,
+        "p95": 0.0007893315113891713,
+        "max": 0.0030678571599786486
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08421966806919629,
+        "p95": 0.13152300146798465,
+        "max": 0.18252221497862178
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.10149821008169375,
+        "p95": 0.15175114244623358,
+        "max": 0.526058255527496
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "96df3429d79238e8e2cfbbeeff0355676ab2b0c236291e154761c10512ae94a6",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V05_lp_135_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 120,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0005096596237159068,
+        "p95": 0.000984770855394309,
+        "max": 0.0019879637535996854
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0005061595170715982,
+        "p95": 0.0009687557537717133,
+        "max": 0.0019854023341480675
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08768073093829648,
+        "p95": 0.1428888442247851,
+        "max": 0.2676137480210628
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.10304790492085099,
+        "p95": 0.1505097799192929,
+        "max": 0.5030797284176025
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "7d40766e349bb69d2566c0a6843176504c5d4bb24943871993c1fe55d8f2da85",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V06_cp_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0005233595537725303,
+        "p95": 0.0009281767147451087,
+        "max": 0.002629358029188982
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.00052008918364701,
+        "p95": 0.0009244529694163088,
+        "max": 0.0026275677033912315
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08512371899130346,
+        "p95": 0.1349358481207151,
+        "max": 0.2176351762854884
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.10154918664116834,
+        "p95": 0.1494367100746105,
+        "max": 0.5133126151283994
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "534ac38187a6d61366890b6f801431f668e1fc8d66de4e73115b855c4088bc46",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_long",
+      "video": "V06_cp_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 120,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.00048383026773858064,
+        "p95": 0.0009449843548163632,
+        "max": 0.0014072800252473063
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.00048018312619305944,
+        "p95": 0.000943673853865462,
+        "max": 0.0014052286997088825
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.08513949736627345,
+        "p95": 0.13139578723015327,
+        "max": 0.21203025362472627
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.09866277310243758,
+        "p95": 0.1426207027129854,
+        "max": 0.3907431837087305
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "15fd8bdf74a8f70120891fb6cd3f65dea99be4dde6acf07297c9969d14c5ffb8",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V01_np_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 114,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0011303609639925045,
+        "p95": 0.0018840591697181135,
+        "max": 0.002493230937978216
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.001096570008170476,
+        "p95": 0.0018478093592210448,
+        "max": 0.002482253983406013
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.10973393490449411,
+        "p95": 0.20791655347566002,
+        "max": 0.24936076451208206
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.14542951540399585,
+        "p95": 0.2469907884353671,
+        "max": 0.304607910856224
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "898764240b41d6afdfc282ad749a65e31c4322e1d9df03a95c5bedad7e756df1",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V01_np_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 110,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0012123086427415445,
+        "p95": 0.0020616807146125737,
+        "max": 0.0024852499696185076
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0011721101428298364,
+        "p95": 0.001954363988970209,
+        "max": 0.002474248640905896
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.11397235939080502,
+        "p95": 0.20804636578917723,
+        "max": 0.24676058253482303
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.15264701964445057,
+        "p95": 0.2516008860005453,
+        "max": 0.2984510440778989
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "637418784a25d6af1afd1252fbe0fb92b51779f50c3329089e351b5321438046",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V02_lp_000_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0008346937984613968,
+        "p95": 0.001762895193198107,
+        "max": 0.0026457186564793683
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008090070104811977,
+        "p95": 0.0017249426294045744,
+        "max": 0.0026360729664913762
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.08711603156062982,
+        "p95": 0.15939374950298413,
+        "max": 0.19144603366782031
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11260267893483593,
+        "p95": 0.18724573380006046,
+        "max": 0.2816912358791857
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "ccd02f17f2423260b47da9a0e91a5fc17f2cfb5ada492f302ea8fee11ec7cc03",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V02_lp_000_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 115,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0008799351478714308,
+        "p95": 0.0018261089464339509,
+        "max": 0.0021966192481745464
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008474183646722655,
+        "p95": 0.0017084412254039002,
+        "max": 0.002118199349675942
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.08957539985378664,
+        "p95": 0.1591729591810799,
+        "max": 0.19500200499581333
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11615076670101805,
+        "p95": 0.1830639701119533,
+        "max": 0.2827357289764622
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "aab27586fe43e36b2cd0979439d4c18d08393f1ddf6c5946377fecc23095941a",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V03_lp_045_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0008648193753859989,
+        "p95": 0.0018421720091201443,
+        "max": 0.00266951778959029
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008342727497907088,
+        "p95": 0.0017306925058412134,
+        "max": 0.0026599329375896485
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.0894612393931783,
+        "p95": 0.1619788298565572,
+        "max": 0.23300675551224984
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11571923334030763,
+        "p95": 0.19547312135593592,
+        "max": 0.28723042416346545
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "551b7982d66e94ae0d4ff994ac7c52bbdc99440a0d6e6ddedf30bda7577cdfc3",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V03_lp_045_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0008817596995660202,
+        "p95": 0.0018631098323672118,
+        "max": 0.002192901501644245
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.000850352994027204,
+        "p95": 0.0017420888191152562,
+        "max": 0.0021840973667842656
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.08729865876797611,
+        "p95": 0.15228991865379507,
+        "max": 0.19774288411352814
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11459778300828748,
+        "p95": 0.18063958809648709,
+        "max": 0.2904821189655206
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "b4017ce40167ad1e61730dd463935cfb3e8e36a2ada8d9c6def88ed13cd0d0da",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V04_lp_090_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.000845226185978776,
+        "p95": 0.0017795095897224608,
+        "max": 0.002644702417435821
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008168953470987669,
+        "p95": 0.0017043030897019135,
+        "max": 0.002634926431954343
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.08649083830010051,
+        "p95": 0.15275292397695148,
+        "max": 0.19149949185268794
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11339909543065911,
+        "p95": 0.18649839267363325,
+        "max": 0.2891439592316641
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "7f59c5ed2bdfe55825766bc8b7c73eb0d76b8107be644b72c39b89a6519be047",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V04_lp_090_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0008951819702184867,
+        "p95": 0.0018306662008143204,
+        "max": 0.0022050247867847405
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008631154646739946,
+        "p95": 0.0017445065031173488,
+        "max": 0.002159989901250603
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.08854492634470736,
+        "p95": 0.1560895046583598,
+        "max": 0.19138925031002116
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11663252900867237,
+        "p95": 0.18870018243535697,
+        "max": 0.2859631426928585
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "ba8945ad6e340159ec15d5682d7c046e240fb05ec14d940b8fd2cc83252181b4",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V05_lp_135_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0009072229829576673,
+        "p95": 0.001839420594852692,
+        "max": 0.0026662504300113527
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008735865903209503,
+        "p95": 0.0017144554185785082,
+        "max": 0.0026565310536196263
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.08975781959501457,
+        "p95": 0.15491116348245226,
+        "max": 0.19018520892817664
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.1171754750323135,
+        "p95": 0.19478544593187416,
+        "max": 0.2971619122849459
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "3ee2be34e80c6aa3898746dd763791b44c7efd6a0196602a1ba43e15bc90c4e3",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V05_lp_135_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 115,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.000896567410894396,
+        "p95": 0.0017802630910368764,
+        "max": 0.0022874549085804595
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008640924484731869,
+        "p95": 0.001654171036191931,
+        "max": 0.002204911780389174
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.09019153888961304,
+        "p95": 0.16469998895975757,
+        "max": 0.21350900706189285
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11745205708680466,
+        "p95": 0.18831958304608615,
+        "max": 0.2818636544492631
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "31e7c82f5852e87c3985c2361ca7bed2aa23be73b4ac0fd600b61be52738a9a1",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V06_cp_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0008314591720845288,
+        "p95": 0.0017319316822332574,
+        "max": 0.002691631820031134
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008019836933371555,
+        "p95": 0.0016882276863761701,
+        "max": 0.0026817543699625968
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.0884205488612333,
+        "p95": 0.16119166942620833,
+        "max": 0.21512086044932272
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11327123969566955,
+        "p95": 0.19112001491348649,
+        "max": 0.2939945792832801
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "cd811f2d00e907fc07ae1f38e6cc08805d46ca4743f2b88c69c536a1faa971fa",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch10",
+      "video": "V06_cp_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 116,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0008638913468711591,
+        "p95": 0.0017011032427169455,
+        "max": 0.002153641567770753
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0008342211813896018,
+        "p95": 0.001651895313861662,
+        "max": 0.0021457376322259747
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.08633176974838871,
+        "p95": 0.15920439088401267,
+        "max": 0.1937703598962172
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.11385005879044376,
+        "p95": 0.18606584536724877,
+        "max": 0.2924968195758958
+      },
+      "first_seed": [
+        [
+          53.0,
+          314.0
+        ],
+        [
+          53.0,
+          285.0
+        ]
+      ],
+      "input_sha256": "b7fb148840f6cd68c8017b500612a1be5776bd9dec84138ce17a17a98fef18e7",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V01_np_clean.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 28,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.0011325317995050169,
+        "p95": 0.002284382179126805,
+        "max": 0.002371121492954147
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0011189382894427307,
+        "p95": 0.0022298472169798413,
+        "max": 0.0023632741847622873
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.20453309954494586,
+        "p95": 0.4811638869597866,
+        "max": 0.5475708505369279
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.35023314989357074,
+        "p95": 0.8784890865534272,
+        "max": 1.1327060765563994
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "4e52b07c1ad90c27e0bb740b639424f4085434dde9832160e0982c906c5a2863",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V01_np_noise.mp4",
+      "frames": 120,
+      "accepted": 33,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 33,
+        "rmse": 0.0020091249132422597,
+        "p95": 0.002378393635873372,
+        "max": 0.009582336452134832
+      },
+      "depth_error_m": {
+        "count": 33,
+        "rmse": 0.0015315136795169496,
+        "p95": 0.0023172526104946575,
+        "max": 0.006083469001116559
+      },
+      "midpoint_error_px": {
+        "count": 33,
+        "rmse": 4.397006002640013,
+        "p95": 0.5146044839240618,
+        "max": 25.23298215413688
+      },
+      "point_model_glint_error_px": {
+        "count": 66,
+        "rmse": 4.408259167458391,
+        "p95": 1.0661616497125315,
+        "max": 25.778974331541058
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "ea0a5578cd60be4b79d6c17be6f60aea6bff05188000140dbdb9ef939a350be3",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V02_lp_000_clean.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.001171007537631,
+        "p95": 0.0023041809218029103,
+        "max": 0.0025335075569388886
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0011550225351769274,
+        "p95": 0.0022990501940089738,
+        "max": 0.0024272782485494915
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.20813167579541203,
+        "p95": 0.45240490721981974,
+        "max": 0.5148207354422097
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.3632871427498121,
+        "p95": 0.8460158870095948,
+        "max": 1.284297540597035
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "0e452b679c72d34dd0b3531f11fa6385c9bec904810c57b98cc520b51a7a814c",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V02_lp_000_noise.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.0012356497370878093,
+        "p95": 0.0024971288734934303,
+        "max": 0.00276108663214267
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0012202792928470802,
+        "p95": 0.0024422689467393137,
+        "max": 0.002754638214204186
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.20722682012274188,
+        "p95": 0.4488539366023208,
+        "max": 0.5059606350863274
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.3597230353081183,
+        "p95": 0.8092055527581709,
+        "max": 1.2727620515116562
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "ac905fa576702c06c860d2439d492cfccdf0fedaf70870308415c69bc27968fd",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V03_lp_045_clean.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.00128642217309946,
+        "p95": 0.0025505266506717326,
+        "max": 0.003214426769565447
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0012710576830241903,
+        "p95": 0.00249548721432894,
+        "max": 0.003207273730432142
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.21312879705868626,
+        "p95": 0.4533032055258031,
+        "max": 0.5528993293362455
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.36483770448185493,
+        "p95": 0.8276413936243938,
+        "max": 1.2221039584104552
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "3a355d3c74603dc20cf9b49d06b311a420a9aba1c842f3a1da322142951a614a",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V03_lp_045_noise.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.0012320514666255761,
+        "p95": 0.0023990458448645683,
+        "max": 0.0027710160766604634
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0012158861295613079,
+        "p95": 0.002348858521487652,
+        "max": 0.002764537393953187
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.20632559523100466,
+        "p95": 0.45193919055378207,
+        "max": 0.5005014675494028
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.3617978237947938,
+        "p95": 0.810006229907164,
+        "max": 1.2822951854688336
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "6190b4b24141f956ae870b1512dbf16d83224169ab1769d3c9cc64fb884a1804",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V04_lp_090_clean.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.0012272660079144311,
+        "p95": 0.0023512617414881646,
+        "max": 0.0031159630297893323
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0012120487018340666,
+        "p95": 0.0023017347233910855,
+        "max": 0.003108812482319756
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.20980067677068717,
+        "p95": 0.4498752115185533,
+        "max": 0.5460186655806296
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.36699777721468135,
+        "p95": 0.8511221814411721,
+        "max": 1.2801582479221372
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "33e144172d7f4ab17fb34986b47b62836871ded814656ba6276be081acf05222",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V04_lp_090_noise.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.0011798094801778027,
+        "p95": 0.0023134098904880017,
+        "max": 0.0024807575573283207
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.001164034866394601,
+        "p95": 0.0023082412379381275,
+        "max": 0.002376570078584328
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.21153398588095426,
+        "p95": 0.4560743473146141,
+        "max": 0.5136082377596131
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.36143116552136373,
+        "p95": 0.7918129180615233,
+        "max": 1.2762677936218438
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "9f7837d4586e3cddfe084150cbbaedf3cd68d3b3e439241ac41fa55b83a79399",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V05_lp_135_clean.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.001222034765566635,
+        "p95": 0.002278198402024176,
+        "max": 0.0025555425199545274
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0012065307784570635,
+        "p95": 0.0022730407614333357,
+        "max": 0.002448760501168573
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.2068577905269775,
+        "p95": 0.4566883893772796,
+        "max": 0.5103185867709754
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.3604335857121818,
+        "p95": 0.8017462194063391,
+        "max": 1.2900034695890352
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "e0fe6f2fedfea442138cd40fe041cd4df508fb0578e256a0eda635dde44230af",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V05_lp_135_noise.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.001189685251197785,
+        "p95": 0.0022905453600870823,
+        "max": 0.0025085089866171526
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0011737202951016376,
+        "p95": 0.0022854304722438367,
+        "max": 0.0024031026964616564
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.20786729065938167,
+        "p95": 0.4504810863209799,
+        "max": 0.5075890011358642
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.36062093882226126,
+        "p95": 0.8033670696392176,
+        "max": 1.2864961631459706
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "65b4f941fcab7670843db568efbbaae70a0a9da8a05384f9c2643e4e178a2acf",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V06_cp_clean.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.0011902797583627249,
+        "p95": 0.002276844275407226,
+        "max": 0.0025395888628334186
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.0011741200871747933,
+        "p95": 0.0022717767527104596,
+        "max": 0.002432939276974133
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.2070566458697494,
+        "p95": 0.4567690645124814,
+        "max": 0.5055065704446714
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.36015878365562726,
+        "p95": 0.8006699954803036,
+        "max": 1.2767050020952164
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "d23e46a0211f7364511581e4725b3d95f20b997bb0749326fb510b873bff6651",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_pitch45",
+      "video": "V06_cp_noise.mp4",
+      "frames": 120,
+      "accepted": 32,
+      "accurate_frames_2mm": 29,
+      "position_error_m": {
+        "count": 32,
+        "rmse": 0.0011515435397755546,
+        "p95": 0.0022155294187905434,
+        "max": 0.002495185309601261
+      },
+      "depth_error_m": {
+        "count": 32,
+        "rmse": 0.001135404495734867,
+        "p95": 0.0022101363152683892,
+        "max": 0.002390167956660111
+      },
+      "midpoint_error_px": {
+        "count": 32,
+        "rmse": 0.20942892253304904,
+        "p95": 0.45293174672539255,
+        "max": 0.5167992285794168
+      },
+      "point_model_glint_error_px": {
+        "count": 64,
+        "rmse": 0.3622004900712554,
+        "p95": 0.841135997880793,
+        "max": 1.2670257307678139
+      },
+      "first_seed": [
+        [
+          85.0,
+          322.0
+        ],
+        [
+          85.0,
+          277.0
+        ]
+      ],
+      "input_sha256": "605b6fbb15f3d199a41ba7f35f227a7258f196d23cbe110b9c1e6d70ae109ee3",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V01_np_clean.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 73,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.004674684521538243,
+        "p95": 0.009243028834388696,
+        "max": 0.010780746656474084
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.004417353006538242,
+        "p95": 0.008710895355421388,
+        "max": 0.010320199154945697
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.3941925460311728,
+        "p95": 0.8117531925218167,
+        "max": 0.8713786087580042
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.5629646550326152,
+        "p95": 1.3823490822905782,
+        "max": 1.660278997104068
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "85787ac41d116f335bb5626a361788bb3a9bbd2928457afa7c06015275e6f720",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V01_np_noise.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 73,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.004714389637309535,
+        "p95": 0.009336265967461791,
+        "max": 0.010181670324684838
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.00445286870153141,
+        "p95": 0.0088021592754158,
+        "max": 0.009652855014564754
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.3919773389825468,
+        "p95": 0.7387187817498831,
+        "max": 0.8958518070128748
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.5625562681805492,
+        "p95": 1.403393759762739,
+        "max": 1.661300743019812
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "4596d89de12ed8bfe8f841259d0ad5e4c04f1e1b86ea1fe258388fb6c408718e",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V02_lp_000_clean.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 72,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.007101344166092207,
+        "p95": 0.022881516171691072,
+        "max": 0.02491196469010304
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.006780762160444445,
+        "p95": 0.02197721561026903,
+        "max": 0.023925966629330164
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.5757785938058947,
+        "p95": 1.9201272927302364,
+        "max": 2.005749031589003
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.83263933594803,
+        "p95": 1.3003380737616228,
+        "max": 4.112064135150454
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "c1662ceb1910a8a192ca291e7c9e226dbf8cb27a56e536ccc25922694dd1fb53",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V02_lp_000_noise.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 73,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.007109174227381513,
+        "p95": 0.023002826852161862,
+        "max": 0.024958854374359577
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.006788834217670454,
+        "p95": 0.022060850562436913,
+        "max": 0.023939119669799835
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.5798527324293666,
+        "p95": 1.9463179038548468,
+        "max": 2.0148606152813544
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.8363085839353925,
+        "p95": 1.3136068939413368,
+        "max": 4.123606548489774
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "abfd68be166b0d382aceea0b288fd5fb77e565fb0bd233b1641568409b701723",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V03_lp_045_clean.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 72,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.007102727397342357,
+        "p95": 0.022850821858495,
+        "max": 0.024970136029303692
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.0067815650140389035,
+        "p95": 0.021932843436838156,
+        "max": 0.023995117119083698
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.5763615824046618,
+        "p95": 1.8982532306716926,
+        "max": 2.0139351082673507
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.8338510862528166,
+        "p95": 1.308751724321114,
+        "max": 4.123709766438995
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "56b8355d367e2f770ea570295fe8ef3456e33fd97121511c822245c5ad1850ba",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V03_lp_045_noise.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 72,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.007079767870539973,
+        "p95": 0.02281037205510602,
+        "max": 0.02497555876393028
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.0067599107059370354,
+        "p95": 0.021908979294765884,
+        "max": 0.023948532572629466
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.5798632672493609,
+        "p95": 1.9170886217196403,
+        "max": 2.009390720805414
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.8340689925500215,
+        "p95": 1.292948311209016,
+        "max": 4.1142498227466335
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "1bfd9c278805a7d63c65ded4052deb34339380d96f8cd393580cab3594387462",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V04_lp_090_clean.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 78,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.004022043980248721,
+        "p95": 0.007942617907151305,
+        "max": 0.008679719109526684
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.0037909369803968466,
+        "p95": 0.007500200432759519,
+        "max": 0.008105910497566704
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.32758955600321743,
+        "p95": 0.6807485343701111,
+        "max": 0.7501260347232546
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.4694969254265514,
+        "p95": 1.25531767923226,
+        "max": 1.5051208258047024
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "b81803c3b8c4cda652e100404ad2f5694d528e2151ced71ca3097369831126fd",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V04_lp_090_noise.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 72,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.0071153076910677035,
+        "p95": 0.022809356020386792,
+        "max": 0.025386369491587603
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.006792439579978361,
+        "p95": 0.02193125412544774,
+        "max": 0.02431879084051175
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.5826737584048071,
+        "p95": 1.9109395118897203,
+        "max": 2.024953942842406
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.8370021103959112,
+        "p95": 1.329361766724265,
+        "max": 4.125351234439102
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "dd8af4df61cb702a16c96bcf22324c4271080bb066cac9f914013698960b7c0d",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V05_lp_135_clean.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 72,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.007071769582095202,
+        "p95": 0.022776486430299923,
+        "max": 0.024969677130363375
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.006751822661687384,
+        "p95": 0.021928495878228458,
+        "max": 0.02399494677365993
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.5759072545446965,
+        "p95": 1.9007117961371331,
+        "max": 2.012096229585002
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.8316572274269262,
+        "p95": 1.2937604164772734,
+        "max": 4.1208310576359395
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "8c55980d38e45958fdf269609f87bde8b5db4ecc0d883a980309da8b36ebd33e",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V05_lp_135_noise.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 72,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.007056908207839828,
+        "p95": 0.02275769907698378,
+        "max": 0.024866064793234426
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.006738355065560716,
+        "p95": 0.021858927720123954,
+        "max": 0.02386707586187703
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.5772232228352862,
+        "p95": 1.914889176603243,
+        "max": 2.0193317978831837
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.831291533893273,
+        "p95": 1.304875210753748,
+        "max": 4.124762999263986
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "7a714c7df81381a367c246627104b647ce276eaacbafc79fed9364f7b047e2b5",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V06_cp_clean.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 72,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.007127650739959083,
+        "p95": 0.0230002938665906,
+        "max": 0.02501697721722829
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.006805553882329532,
+        "p95": 0.022091543146027494,
+        "max": 0.023971985766313375
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.578991293813009,
+        "p95": 1.9127929314984204,
+        "max": 2.0111120052349083
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.8360970488862386,
+        "p95": 1.3022899153353824,
+        "max": 4.117668215750052
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "1c68250661ee6e6e8565d01af1df6e47b95c9958276cd43341701a08ce589a49",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30",
+      "video": "V06_cp_noise.mp4",
+      "frames": 120,
+      "accepted": 117,
+      "accurate_frames_2mm": 73,
+      "position_error_m": {
+        "count": 117,
+        "rmse": 0.007106804205431098,
+        "p95": 0.02296018943245212,
+        "max": 0.02498535652745464
+      },
+      "depth_error_m": {
+        "count": 117,
+        "rmse": 0.0067859006467381406,
+        "p95": 0.022066801828486037,
+        "max": 0.023941654913572474
+      },
+      "midpoint_error_px": {
+        "count": 117,
+        "rmse": 0.582198011069003,
+        "p95": 1.9167617378204382,
+        "max": 2.0187396724778464
+      },
+      "point_model_glint_error_px": {
+        "count": 234,
+        "rmse": 0.8367655157358023,
+        "p95": 1.3436010317157114,
+        "max": 4.124890937806881
+      },
+      "first_seed": [
+        [
+          107.0,
+          483.0
+        ],
+        [
+          94.0,
+          461.0
+        ]
+      ],
+      "input_sha256": "c5ad9357ba0605de42dcfbc08b2d331230b0cf63428f77248d14aecdc82f0aa2",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V01_np_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 61,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.004844047044376013,
+        "p95": 0.0085145314676533,
+        "max": 0.009718338347848438
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004663931678568393,
+        "p95": 0.008242699408112042,
+        "max": 0.009546418040981497
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.3796921328465096,
+        "p95": 0.6921620739066612,
+        "max": 0.8277158788097921
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5937170180410216,
+        "p95": 1.307347757760846,
+        "max": 1.837259844570701
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "68d865142449c52330a5346fd4d1761f2c96bfdac7e71acdda224058cc954f27",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V01_np_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 62,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.004844173646725416,
+        "p95": 0.008544047288902484,
+        "max": 0.009161446756451018
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004662449376114002,
+        "p95": 0.008319462401667827,
+        "max": 0.008891920151289534
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.3799425893610474,
+        "p95": 0.6802968566962605,
+        "max": 0.7755961593600103
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5941655668136568,
+        "p95": 1.311249101841943,
+        "max": 1.7542833468814854
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "47b24442c934e3a62cb94c8c71146e820f367633e3262be0ee3f5542261d1c05",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V02_lp_000_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 70,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.004303949516267463,
+        "p95": 0.007589307099914138,
+        "max": 0.008499818782219146
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004128988887984612,
+        "p95": 0.007380297366239896,
+        "max": 0.008064143475456587
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.31937879236410915,
+        "p95": 0.5698876871986861,
+        "max": 0.6652451063375757
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5066468626589268,
+        "p95": 1.2394973607624673,
+        "max": 1.5430893758612245
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "4e56de3d6bcc70de207568c683fbc2673202001750110eded615cf4a51c2cfb4",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V02_lp_000_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 69,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.00434241126744483,
+        "p95": 0.007820379456205494,
+        "max": 0.008558780994790507
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.00416801998243646,
+        "p95": 0.007507672273121241,
+        "max": 0.008153926864109429
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.3271801274327912,
+        "p95": 0.5787934481299583,
+        "max": 0.6670762652393173
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5183904326248869,
+        "p95": 1.2367421948058088,
+        "max": 1.5391921717199333
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "23b26c16d5987827d0959dbfc87b5a51773c4a9f9b2c6a5573996c905138f2e2",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V03_lp_045_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 70,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0043271435394352555,
+        "p95": 0.007648646115179901,
+        "max": 0.008677724467977831
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004152568142713032,
+        "p95": 0.007381414837330085,
+        "max": 0.008267491615296607
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.3254081721031593,
+        "p95": 0.5786675859567469,
+        "max": 0.6914129986882396
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5143419412115029,
+        "p95": 1.2398078620996709,
+        "max": 1.4578882624468619
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "72b79d6d50cab19646da82b1fc8bbcc6023eaba873b5068129951c8a74a18cd2",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V03_lp_045_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 68,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.004344492795607107,
+        "p95": 0.007651365245657762,
+        "max": 0.008377877180672172
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004171070888449413,
+        "p95": 0.007354163482905412,
+        "max": 0.008009143709979127
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.32911764712142294,
+        "p95": 0.5719860674874447,
+        "max": 0.6661492391616054
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5185438853427184,
+        "p95": 1.2398983730190283,
+        "max": 1.5390123116147327
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "efbb547c3e8c4ca56a5af43a60c00ac1a32b7f245f197f0658d43d1d9790267e",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V04_lp_090_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 70,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0043302060091536,
+        "p95": 0.007621791301092475,
+        "max": 0.008748216415596359
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004157750316860134,
+        "p95": 0.007293493207280815,
+        "max": 0.008334385239925635
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.33070082452365823,
+        "p95": 0.573091621729031,
+        "max": 0.6677105308872153
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5187477218498513,
+        "p95": 1.2430873369569522,
+        "max": 1.5470308115513556
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "fdb5bbf6394ae1d68a703affdbae0fcf9648b94a574fbdea17032c80197a7964",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V04_lp_090_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 69,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.004316301292329589,
+        "p95": 0.007594682140900251,
+        "max": 0.008622373663641679
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0041427638127452815,
+        "p95": 0.007309006851125205,
+        "max": 0.0082147903659619
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.32503825277602705,
+        "p95": 0.5706204565695446,
+        "max": 0.665024150179401
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5151889850570937,
+        "p95": 1.2459972784549087,
+        "max": 1.5390796919677656
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "e4cd2eba2e4c9489bc1496f83417d01446e5d936d4fa0ba33f08cd66f20ab887",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V05_lp_135_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 69,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.004308844384744761,
+        "p95": 0.0075386341995067755,
+        "max": 0.008422443440629876
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.0041360664925657875,
+        "p95": 0.007329836941873119,
+        "max": 0.008020595587071022
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.322178242485919,
+        "p95": 0.5677422631226722,
+        "max": 0.664614753257033
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5114622405324846,
+        "p95": 1.2404006566974926,
+        "max": 1.5407161583358429
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "d786b3d00afbb2348c804a930daa808d9941bbdc7b19681d49fd7395dd069f29",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V05_lp_135_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 68,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.004376090349194659,
+        "p95": 0.007603036865736232,
+        "max": 0.008326066839066655
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004201315175158035,
+        "p95": 0.007357934132724475,
+        "max": 0.007959808540792812
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.3289595777933974,
+        "p95": 0.580718893620393,
+        "max": 0.665303070630933
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5220509933849029,
+        "p95": 1.247647441504307,
+        "max": 1.5364879704465304
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "8f4a7cf3b6999e07816183e88981249d24ffad73f4d7f30be5e43e3bbe38fb01",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V06_cp_clean.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 69,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.004332368492468687,
+        "p95": 0.007680027817985098,
+        "max": 0.008673488569507639
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004159325218056267,
+        "p95": 0.007405204205009019,
+        "max": 0.008263083262185444
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.32576069188083473,
+        "p95": 0.5762559775015466,
+        "max": 0.6676642160273879
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5160832316387358,
+        "p95": 1.2473986441882257,
+        "max": 1.5435797195187113
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "5791f2c5b3cef25431350b4abd66a5b572c844b1f3b3d86805b2d9ba4d1749f1",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_day_tilt30_pitch10",
+      "video": "V06_cp_noise.mp4",
+      "frames": 120,
+      "accepted": 119,
+      "accurate_frames_2mm": 69,
+      "position_error_m": {
+        "count": 119,
+        "rmse": 0.0043004042191734275,
+        "p95": 0.007573160440758785,
+        "max": 0.008608526961005107
+      },
+      "depth_error_m": {
+        "count": 119,
+        "rmse": 0.004128189308076807,
+        "p95": 0.007358203628231486,
+        "max": 0.00820184501318122
+      },
+      "midpoint_error_px": {
+        "count": 119,
+        "rmse": 0.3268839693966637,
+        "p95": 0.5650715067769618,
+        "max": 0.6647243993810886
+      },
+      "point_model_glint_error_px": {
+        "count": 238,
+        "rmse": 0.5145254038937517,
+        "p95": 1.2372636148184948,
+        "max": 1.5432835881050293
+      },
+      "first_seed": [
+        [
+          55.0,
+          496.0
+        ],
+        [
+          41.0,
+          471.0
+        ]
+      ],
+      "input_sha256": "716911520b5beb8f90b0346891b68969966110af8b93a7402242913ecc5422d4",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V01_np_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 104,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0012797929995014793,
+        "p95": 0.0022154736885224356,
+        "max": 0.00245755883766478
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0012672937798325224,
+        "p95": 0.0021820144790781816,
+        "max": 0.002455780360239135
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.17087837739821005,
+        "p95": 0.26084327541143876,
+        "max": 0.40130681669109314
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.20717802811583153,
+        "p95": 0.31704793293978983,
+        "max": 0.6225876054213123
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "ceecfe878da7aab765e5e3dc05b4352944e0179b983e0533e2a5b7a0c1466e0d",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V01_np_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 106,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.001237958245471883,
+        "p95": 0.0022000623887648936,
+        "max": 0.0023396594232514335
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.001226110236118863,
+        "p95": 0.0021809835673115064,
+        "max": 0.0022944948353519345
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.17342530066715106,
+        "p95": 0.26598359750554496,
+        "max": 0.4023690411209609
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.2078775053587459,
+        "p95": 0.32298382514384066,
+        "max": 0.6247472147794063
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "79efa0731379a8c89dec17b7c27a67f540fb8c62522417f37f26f6c1d8a8c773",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V02_lp_000_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009460650236808759,
+        "p95": 0.0016094834850552753,
+        "max": 0.002231458915020077
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.000938735968899804,
+        "p95": 0.0016016035749928132,
+        "max": 0.0022296602266899668
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.12718546505964867,
+        "p95": 0.1969828609500014,
+        "max": 0.23794682067071612
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.15549098161996772,
+        "p95": 0.22282291661831577,
+        "max": 0.5225303457876168
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "6f088cc08073c90b2fce238e1e1d496924ba6514045aadee226cf930f225154b",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V02_lp_000_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009667144638363457,
+        "p95": 0.0016015205998664247,
+        "max": 0.002214394511423828
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0009587331974446311,
+        "p95": 0.0015721921490853344,
+        "max": 0.0022126404046231007
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.12167173709391826,
+        "p95": 0.19284137700381865,
+        "max": 0.27906336829449113
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.15253209977526705,
+        "p95": 0.21692898420551532,
+        "max": 0.5155157059541723
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "18cae0df106c7bcefc5ed9cd4942bd95149d8e43d5282dac0296469f987d560b",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V03_lp_045_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009210434705536611,
+        "p95": 0.00156001623588247,
+        "max": 0.002330688894988302
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0009147752544510471,
+        "p95": 0.0015593862579375325,
+        "max": 0.002328892775194713
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.12601776559006822,
+        "p95": 0.19921374504886363,
+        "max": 0.2391891580112785
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.15303813359322846,
+        "p95": 0.22090981786714295,
+        "max": 0.522656469621138
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "f8bb16a9303e5bd6d41cae939d6aaf2fa2e94559c82cd32e4aa412b7142a5852",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V03_lp_045_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009354839382884017,
+        "p95": 0.0016076392699469512,
+        "max": 0.0023708425176681117
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0009282308685622107,
+        "p95": 0.0015827392524469213,
+        "max": 0.0023690595862545516
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.12728962701525495,
+        "p95": 0.19318974070465447,
+        "max": 0.2413955983629272
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.15509564553849794,
+        "p95": 0.2180347346048308,
+        "max": 0.5326085390073269
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "c3a94236a4d6ac365258b5b0954fb986fd172ba8c7dbe8032b3d323ac04a881a",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V04_lp_090_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009602028242541785,
+        "p95": 0.00155982990775578,
+        "max": 0.002309932372649083
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.000952402248896922,
+        "p95": 0.0015591370572561754,
+        "max": 0.0023081450345111554
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.12405610177518349,
+        "p95": 0.19607461006473956,
+        "max": 0.2396071185837183
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.15354643003621046,
+        "p95": 0.21900636072129492,
+        "max": 0.5270090537189783
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "ed89ec4ce7d67b9479738c7102a9d8da8215d8fcb84f997f066bf8236ab6912b",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V04_lp_090_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009530329051847502,
+        "p95": 0.001591186632348301,
+        "max": 0.002195869643232213
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0009452045403355795,
+        "p95": 0.0015782271165819123,
+        "max": 0.0021940167936504995
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.1277151057049766,
+        "p95": 0.20020101326932999,
+        "max": 0.23868221452336008
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.1562300278198943,
+        "p95": 0.22383092696588797,
+        "max": 0.5128212199609178
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "15174daffd1c29cd3f7b5a84db97f9913ccbcc567e19ea9edeb667495b266a2e",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V05_lp_135_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009525454194088325,
+        "p95": 0.0015929503316283419,
+        "max": 0.0021965330505334967
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0009448242727773144,
+        "p95": 0.0015887871216445568,
+        "max": 0.0021947553995991798
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.12651140228626062,
+        "p95": 0.19831490615049804,
+        "max": 0.23706829032845048
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.1552947857992663,
+        "p95": 0.2228424179812329,
+        "max": 0.5112752478154785
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "753d907981757fba1ee2661e8c85bb4e882418c937f13e58472f3495572e3b64",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V05_lp_135_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009815324808098108,
+        "p95": 0.001598500112825709,
+        "max": 0.0022239334106485256
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0009737091674976349,
+        "p95": 0.0015932599140776008,
+        "max": 0.002222165646911467
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.1273734056171923,
+        "p95": 0.19314930655104956,
+        "max": 0.23465901951134863
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.15719540092672288,
+        "p95": 0.22900923634451767,
+        "max": 0.514028311872935
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "856bf5772a38af3dafb2d10fe7139524094e61727cd06ce1aed8209756156f33",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V06_cp_clean.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009792520771644184,
+        "p95": 0.0016219298996920787,
+        "max": 0.0023678299763161036
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0009720234905726867,
+        "p95": 0.0016149260409534362,
+        "max": 0.0023659494447694773
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.12621916932142996,
+        "p95": 0.19591449290197,
+        "max": 0.24658830503860957
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.15643246679012685,
+        "p95": 0.220179098392489,
+        "max": 0.5349010320727036
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "fb67cd1eddaf02733bc8ad5bc0b414eb3b8001740f65b84ebb2d407341455afa",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    },
+    {
+      "folder": "topview_10cm_d1cm_glint",
+      "video": "V06_cp_noise.mp4",
+      "frames": 120,
+      "accepted": 120,
+      "accurate_frames_2mm": 119,
+      "position_error_m": {
+        "count": 120,
+        "rmse": 0.0009822046426329195,
+        "p95": 0.0016260349949598664,
+        "max": 0.0022030844625844518
+      },
+      "depth_error_m": {
+        "count": 120,
+        "rmse": 0.0009735861055449834,
+        "p95": 0.0016237327555125608,
+        "max": 0.002201183238942972
+      },
+      "midpoint_error_px": {
+        "count": 120,
+        "rmse": 0.12232544662516187,
+        "p95": 0.1960620613066861,
+        "max": 0.24148545652009332
+      },
+      "point_model_glint_error_px": {
+        "count": 240,
+        "rmse": 0.15298768100061721,
+        "p95": 0.21591701264857144,
+        "max": 0.5170797105626713
+      },
+      "first_seed": [
+        [
+          227.0,
+          313.0
+        ],
+        [
+          227.0,
+          286.0
+        ]
+      ],
+      "input_sha256": "e890e5930d63b8aa86e7a6852432ef05bab89b8aac1ca891304207daee68422d",
+      "backend": "cuda",
+      "qualification": "Initialized feasibility study; point-light fit to finite-source rendered glints; array pixel centers 399.5/299.5. Not hardware accuracy or latency acceptance. No truth after frame 0 enters tracking."
+    }
+  ],
+  "executable_sha256": "4dbad78b94b00d93ea8179448e97f21d2be07da85c9c19e2156964483eeec635",
+  "geometry_reference_sha256": "885ce664c631bd6251635054a873a57fceb2d120a10f0bcf66b7c2ffbf31b5c9",
+  "python_reference_sha256": "8b3ec38dd0b887e1c446ead3b3d7a3b67672ff3dc2f757273898504b19a3e677"
+}

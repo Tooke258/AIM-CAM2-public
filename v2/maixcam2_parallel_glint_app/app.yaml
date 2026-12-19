@@ -1,0 +1,19 @@
+id: aim_glint_parallel
+name: AIM Parallel Glint
+name[zh]: AIM 高光并行
+version: 0.3.2
+icon: assets/icon.png
+author: AIM-CAM2
+desc: Native60 ISP1x, live selected/missing/LOST counts and CPU1 sender
+desc[zh]: 原生60帧、ISP低增益、选中缺测计数，手动补光及USB输出
+files:
+  - main.py
+  - glint_app_shell.py
+  - glint_settings.py
+  - glint_panel_view.py
+  - glint_panel.py
+  - assets
+  - runtime
+  - models
+  - lib
+  - manifest.json

@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "synthetic_only": 1,
+  "motion_image_axis": "x",
+  "camera_m": [0.0, 0.2],
+  "pivot_m": [0.006, -0.05],
+  "normal_offset_m": -0.001,
+  "s_min_m": -0.15,
+  "s_max_m": 0.15,
+  "min_ray_track_cross": 0.1,
+  "max_pair_along_difference_px": 1.0,
+  "max_reprojection_rms_px": 1.0,
+  "pixel_sigma_px": 0.1,
+  "theta_extra_sigma_rad": 0.0,
+  "encoder": {
+    "pulses_per_revolution": 1000,
+    "decode_multiplier": 4,
+    "encoder_revolutions_per_rail_revolution": 1.0,
+    "positive_count_sign": 1,
+    "zero_count": "0",
+    "zero_angle_rad": 0.0,
+    "max_sample_age_s": 0.02,
+    "min_angle_rad": -1.4,
+    "max_angle_rad": 1.4
+  },
+  "filter": {
+    "jerk_spectral_density_m2_s5": 0.05,
+    "innovation_gate_squared": 25.0,
+    "initial_velocity_sigma_m_s": 0.5,
+    "initial_acceleration_sigma_m_s2": 2.0,
+    "max_prediction_gap_s": 0.2,
+    "direction_deadband_m_s": 0.002,
+    "min_derivative_updates": 6
+  },
+  "qualification": "Exact synthetic geometry only. Encoder x4 count -500 corresponds to -45deg. This is not actual installation calibration; tuning and confidence need real validation."
+}

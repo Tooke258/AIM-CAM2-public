@@ -1,0 +1,73 @@
+{
+  "baseline_id": "cam2-sc850sl-screen-brown4-20261129-v1",
+  "selected_by_user": true,
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "image_size": [
+    1920,
+    1080
+  ],
+  "model": "brown4",
+  "camera_matrix": [
+    [
+      1255.936573334267,
+      0.0,
+      966.6384627736436
+    ],
+    [
+      0.0,
+      1251.760533238221,
+      609.558939113243
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion": [
+    -0.3152136869540917,
+    0.11042457111709951,
+    -0.0008831657981206225,
+    9.821341846206134e-05,
+    0.0
+  ],
+  "source_video_sha256": "6c7573aa699616157336927a9b4023582f18856fbaf65a9ff51199424c7793fc",
+  "source_pdf_sha256": "9140128936b999ceb1ec9a8a890bacc07cb66a637ec7ae951db983f2d039daf6",
+  "source_report_sha256": "f1e78398ac5277261a40b6f6583fc208c7d335d4c882955a463ee769751140ba",
+  "source_run_provenance_sha256": "39f9acb81ff1011e2369b4553022d5dd89760e8e311c74796b0a1ecc9d8afc84",
+  "scope": "current focus / original 1920x1080 camera-App mode",
+  "candidate_only": true,
+  "qualification": {
+    "intrinsics_calibrated": false,
+    "installation_calibrated": false,
+    "center_projection_qualified": false,
+    "pitch_reference_calibrated": false,
+    "frame_pitch_timing_calibrated": false
+  },
+  "angle_accuracy_qualified": false,
+  "deployed": false,
+  "frozen_files": {
+    "bearing-config.json": "eb49cd3031395e27d2e5f6c136693001fd1460fdf90259beba27a0815ef282c7",
+    "fit-report.json": "f1e78398ac5277261a40b6f6583fc208c7d335d4c882955a463ee769751140ba",
+    "intrinsics.yaml": "d2a50b3392e83e25434d84c6344dd19f146d3b5036184696f5ad1e6f85538a75",
+    "README.md": "b9fafc3767deb46f21d519739894aab1984e6575ea72fa0b58e7a70d088a9b46"
+  },
+  "consumer_checks": [
+    {
+      "expected_alpha_x_deg": -1,
+      "actual_alpha_x_deg": -1.0000000000000022,
+      "qualified": false
+    },
+    {
+      "expected_alpha_x_deg": 0,
+      "actual_alpha_x_deg": 0.0,
+      "qualified": false
+    },
+    {
+      "expected_alpha_x_deg": 1,
+      "actual_alpha_x_deg": 0.9999999999999982,
+      "qualified": false
+    }
+  ]
+}

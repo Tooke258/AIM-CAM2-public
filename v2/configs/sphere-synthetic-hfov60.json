@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "profile_id": "synthetic-sphere-hfov60-downlooking",
+  "parameters_status": "placeholder",
+  "synthetic_only": 1,
+  "image_width": 800,
+  "image_height": 600,
+  "intrinsics_source": "auto",
+  "assumed_intrinsics": {
+    "fx_px": 692.820323027551,
+    "fy_px": 692.820323027551,
+    "cx_px": 400.0,
+    "cy_px": 300.0
+  },
+  "fov_assumption": "60 degrees horizontal, synthetic only; actual lens FOV axis unspecified",
+  "ball_diameter_m": 0.04,
+  "motion_plane": {
+    "origin_camera_m": [0.0, 0.0, 0.6],
+    "axis_x_camera": [1.0, 0.0, 0.0],
+    "axis_y_camera": [0.0, 0.0, -1.0]
+  },
+  "jerk_psd_m2_s5": 2.0,
+  "edge_sigma_px": 0.6,
+  "minimum_arc_degrees": 200.0
+}

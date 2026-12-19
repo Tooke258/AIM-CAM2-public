@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "geometric_cases": 18,
+  "maximum_position_error_m": 1.3877787807814457e-17,
+  "maximum_jacobian_error": 1.19827897604452e-11,
+  "moving_rail_velocity_error_m_s": 5.429037119265199e-13,
+  "moving_rail_acceleration_error_m_s2": 3.1977925113640806e-11,
+  "ideal_glint_bearing_position_error_m": 2.7755575615628914e-17,
+  "example_calibration_bias_m": -0.0004950495049504955,
+  "qualification": "Numerical consistency only. No real focus/defocus or hardware precision validation; main CUDA tracker not yet switched to this measurement model."
+}

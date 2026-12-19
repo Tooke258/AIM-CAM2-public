@@ -1,0 +1,17 @@
+{
+  "version": "4.13.0",
+  "source": "E:\\opencv-4.13.0",
+  "install_prefix": "E:\\opencv-cuda-4.13.0",
+  "cuda": "13.4.59",
+  "pc_architecture": 89,
+  "jetson_orin_nano_super_architecture": 87,
+  "contrib_archive_sha256": "486b96f1aab6b7fd4dbfca3f3e186054f0a6199daead417ddd581c575e02d6b7",
+  "compatibility_patch": {
+    "upstream": "https://github.com/opencv/opencv_contrib/pull/4097",
+    "file": "modules\\cudev\\include\\opencv2\\cudev\\ptr2d\\zip.hpp",
+    "patched_sha256": "a28dbd63080603388453b091c11830feb863812ac99d3210a3bc84e01524bfd9"
+  },
+  "gpu_validation": "PASS",
+  "video_regression": "PASS",
+  "global_path_modified": false
+}

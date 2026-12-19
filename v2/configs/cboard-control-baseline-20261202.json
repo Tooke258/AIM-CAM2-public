@@ -1,0 +1,64 @@
+{
+  "schema": "aim-cboard-control-baseline-v1",
+  "date": "2026-12-02",
+  "kind": "recorded_device_configuration_not_an_automatic_actuation_entry",
+  "firmware_readback": "2.0.8-single-can1-rtt-inner-loop",
+  "transport": {
+    "port": "COM12",
+    "baud": 115200,
+    "protocol": "USB CDC text shell, CR line ending"
+  },
+  "angle_loop_current_limit_a": 1.0,
+  "previous_angle_loop_current_limit_a": 0.24,
+  "speed_loop_current_limit_a": 0.34,
+  "angle_pid_yaw": {
+    "kp": 4.0,
+    "ki": 0.13,
+    "kd": 55.0
+  },
+  "speed_pid_yaw": {
+    "kp": 0.045,
+    "ki": 0.0056,
+    "kd": 0.0
+  },
+  "angle_target_limits_rad": [
+    -0.36,
+    0.36
+  ],
+  "horizontal_zero": "Controller firmware zero unchanged; user-declared software horizontal reference is -0.037 rad after reset, see cboard-horizontal-reference-20261203.json",
+  "park_reference": {
+    "recorded_date": "2026-12-04",
+    "configuration": "cboard-park-reference-20261204.json",
+    "reported_angle_rad": -0.287,
+    "purpose": "cold startup and disabled stop; independent of horizontal zero",
+    "firmware_zero_or_limits_changed": false
+  },
+  "authorization": "User reports control group supports 1 A output and explicitly requests changing the current limit; apply 1 A to angle loop only",
+  "verification": {
+    "runtime_config_readback_a": 1.0,
+    "other_config_fields_unchanged": true,
+    "flash_store_acknowledged": true,
+    "reboot_persistence_independently_verified": false,
+    "motor_disabled_after_update": true,
+    "motion_test_at_new_limit_performed": true,
+    "hands_off_static_hold_at_new_limit_completed": true,
+    "slow_sweep_at_new_limit_completed": true,
+    "slow_sweep_scope": "2026-12-03 empty trough, AngleCtrl-only +/-0.5 deg around -0.335 rad, temporary 0.24 A cold soft start then 1 A restored; revised empty-only speed guard, raw peaks retained",
+    "loaded_slow_sweep_at_new_limit_completed": false,
+    "strict_actual_speed_below_0_2_deg_s_verified": false,
+    "angle_to_low_speed_mode_switch_trial": "aborted on excessive speed immediately after low_speed=0; no planned sweep executed",
+    "motor_disabled_after_latest_trial": true,
+    "latest_trial_date": "2026-12-03",
+    "latest_trial_evidence_directory": "/workspace/project/outputs/cboard-empty-cold-20261203/run-bd28999e4e0a4ee89e6a6e4c60e2acb9"
+  },
+  "evidence_directory": "/workspace/project/outputs/cboard-motor-test-20261202/current-limit-1a-889384af81c0412bb3b1ace4d30589a1",
+  "historical_tests": "Prior small-angle and hands-off static runs used the 0.24 A angle-loop limit; their scripts/data remain historical and must not be treated as 1 A verification.",
+  "motion_reference_development": {
+    "evidence": "../../provenance/cboard-smooth-reference-20261203.json",
+    "best_measured_host_reference_hz": 99.90277532012509,
+    "firmware_reference_interpolation_installed": false,
+    "physical_smoothness_validated": false,
+    "pid_changed": false,
+    "test_end": "enabled AngleCtrl target -0.037 rad"
+  }
+}

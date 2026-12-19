@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "frames": 120,
+  "minimum_glint_hdr_peaks": [
+    21219.419921875,
+    20206.28125
+  ],
+  "replay_cases": [
+    {
+      "case": "repaired-native",
+      "accepted": 120,
+      "frames": 120,
+      "free_xyz_position_p95_mm": 2.3645343547154005
+    },
+    {
+      "case": "repaired-h264",
+      "accepted": 120,
+      "frames": 120,
+      "free_xyz_position_p95_mm": 2.0854973876970777
+    }
+  ],
+  "executable_sha256": "4dbad78b94b00d93ea8179448e97f21d2be07da85c9c19e2156964483eeec635",
+  "qualification": "Renderer/input repair and fixed-geometry synthetic replay only; no real hardware accuracy acceptance."
+}

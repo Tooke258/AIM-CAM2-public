@@ -1,0 +1,368 @@
+{
+  "source": "App v0.2.0 full600s recording; replayed mathematics, not live observations",
+  "samples": [
+    {
+      "frame_id": 1303,
+      "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+      "packet_hex": "41494d4f010200000000005073f37465ff7957702ba45ed2bc9b726624d0521900000000000005170000d51c082198600000d51c086c88c10000d51c087ac78243ea876d440ed8107fc000007fc000000000000700030001000000010000001d",
+      "expected_pixel": [
+        469.0580139160156,
+        571.3759765625
+      ],
+      "expected_state": "FINE",
+      "expected_reason": "ok",
+      "expected_flags": 7,
+      "frame": {
+        "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+        "frame_id": 1303,
+        "read_ns": 234316372220000,
+        "result_ns": 234316377131201,
+        "send_ns": 234316378064770,
+        "pixel": [
+          469.0580139160156,
+          571.3759765625
+        ],
+        "alpha_rad": null,
+        "angle_valid": false,
+        "ball_center_valid": false,
+        "exposure_timestamp_valid": false,
+        "observation_type": "raw_white_glint",
+        "current_association": true,
+        "target_locked": true,
+        "prediction_used": false,
+        "detector_confidence": null,
+        "state": "FINE",
+        "reason": "ok",
+        "mode_id": 1,
+        "unsent_total": 29,
+        "unsent_saturated": false,
+        "flags": 7,
+        "event": "frame",
+        "receiver_ns": 428011932095600,
+        "application_sequence_gap": 0,
+        "clock_id": "cam2-monotonic:04a009ec-fbe5-5e57-acab-bf0f28978b74",
+        "read_result_ms": 4.911201,
+        "read_send_ms": 5.84477,
+        "estimated_read_receive_age_ms": [
+          6.138072,
+          6.806457
+        ],
+        "clock_exchange_age_ms": 1565.3868,
+        "clock_offset_interval_ns": [
+          -193695553737528,
+          -193695553069143
+        ],
+        "freshness": "estimated_within_limit"
+      },
+      "offset_bounds": [
+        -193695553737528,
+        -193695553069143
+      ],
+      "controller_samples": [
+        {
+          "stage": "motor_wave",
+          "target_rad": -0.03699999999999907,
+          "host_ticks": 4280119214195,
+          "angle_rad": -0.037,
+          "speed_rpm": 0.0,
+          "current_a": 0.268,
+          "enabled": true,
+          "drive_enabled": true,
+          "explicitly_disabled": false,
+          "feedback_ok": true,
+          "zero_set": true,
+          "angle_mode": true,
+          "fault": 0,
+          "bus_off": 0.0,
+          "lower_rad": -0.36,
+          "upper_rad": 0.36,
+          "phase": "motor_wave",
+          "receive_ticks": 4280119214195,
+          "pc_receive_ns": 428011921419500
+        }
+      ],
+      "expected_candidate_available": true,
+      "expected_candidate_mm": 7.76558156687332,
+      "expected_alpha_deg": -22.681580202927833,
+      "historical_replay_only": true
+    },
+    {
+      "frame_id": 8599,
+      "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+      "packet_hex": "41494d4f0102000000000050ad03d9d5ff7957702ba45ed2bc9b726624d0521900000000000021970000d554a814c2b70000d554a929e60f0000d554a93461d07fc000007fc000007fc000007fc000000000000000040000000500010000001d",
+      "expected_pixel": null,
+      "expected_state": "COAST",
+      "expected_reason": "coast",
+      "expected_flags": 0,
+      "frame": {
+        "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+        "frame_id": 8599,
+        "read_ns": 234559573902007,
+        "result_ns": 234559592064527,
+        "send_ns": 234559592751568,
+        "pixel": null,
+        "alpha_rad": null,
+        "angle_valid": false,
+        "ball_center_valid": false,
+        "exposure_timestamp_valid": false,
+        "observation_type": "none",
+        "current_association": false,
+        "target_locked": false,
+        "prediction_used": false,
+        "detector_confidence": null,
+        "state": "COAST",
+        "reason": "coast",
+        "mode_id": 1,
+        "unsent_total": 29,
+        "unsent_saturated": false,
+        "flags": 0,
+        "event": "frame",
+        "receiver_ns": 428255128331000,
+        "application_sequence_gap": 0,
+        "clock_id": "cam2-monotonic:04a009ec-fbe5-5e57-acab-bf0f28978b74",
+        "read_result_ms": 18.16252,
+        "read_send_ms": 18.849561,
+        "estimated_read_receive_age_ms": [
+          19.018119,
+          19.799004
+        ],
+        "clock_exchange_age_ms": 1611.8469,
+        "clock_offset_interval_ns": [
+          -193695535410874,
+          -193695534629989
+        ],
+        "freshness": "estimated_within_limit"
+      },
+      "offset_bounds": null,
+      "controller_samples": [],
+      "expected_candidate_available": false,
+      "expected_candidate_mm": null,
+      "expected_alpha_deg": null,
+      "historical_replay_only": true
+    },
+    {
+      "frame_id": 11614,
+      "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+      "packet_hex": "41494d4f010200000000005025e2292eff7957702ba45ed2bc9b726624d052190000000000002d5e0000d56c0e5f638a0000d56c0edd0bd40000d56c0ee93e8644b03c7d440f97727fc000007fc000000000000700030001000000010000001d",
+      "expected_pixel": [
+        1409.8902587890625,
+        574.3663330078125
+      ],
+      "expected_state": "FINE",
+      "expected_reason": "ok",
+      "expected_flags": 7,
+      "frame": {
+        "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+        "frame_id": 11614,
+        "read_ns": 234660074316682,
+        "result_ns": 234660082551764,
+        "send_ns": 234660083351174,
+        "pixel": [
+          1409.8902587890625,
+          574.3663330078125
+        ],
+        "alpha_rad": null,
+        "angle_valid": false,
+        "ball_center_valid": false,
+        "exposure_timestamp_valid": false,
+        "observation_type": "raw_white_glint",
+        "current_association": true,
+        "target_locked": true,
+        "prediction_used": false,
+        "detector_confidence": null,
+        "state": "FINE",
+        "reason": "ok",
+        "mode_id": 1,
+        "unsent_total": 29,
+        "unsent_saturated": false,
+        "flags": 7,
+        "event": "frame",
+        "receiver_ns": 428355643928300,
+        "application_sequence_gap": 0,
+        "clock_id": "cam2-monotonic:04a009ec-fbe5-5e57-acab-bf0f28978b74",
+        "read_result_ms": 8.235082,
+        "read_send_ms": 9.034492,
+        "estimated_read_receive_age_ms": [
+          41.850085,
+          42.617462
+        ],
+        "clock_exchange_age_ms": 667.9185,
+        "clock_offset_interval_ns": [
+          -193695527761533,
+          -193695526994156
+        ],
+        "freshness": "estimated_within_limit"
+      },
+      "offset_bounds": [
+        -193695527896560,
+        -193695527221291
+      ],
+      "controller_samples": [
+        {
+          "stage": "motor_wave",
+          "target_rad": 0.010789276111857163,
+          "host_ticks": 4283555764055,
+          "angle_rad": 0.012,
+          "speed_rpm": 0.0,
+          "current_a": 0.236,
+          "enabled": true,
+          "drive_enabled": true,
+          "explicitly_disabled": false,
+          "feedback_ok": true,
+          "zero_set": true,
+          "angle_mode": true,
+          "fault": 0,
+          "bus_off": 0.0,
+          "lower_rad": -0.36,
+          "upper_rad": 0.36,
+          "phase": "motor_wave",
+          "receive_ticks": 4283555764055,
+          "pc_receive_ns": 428355576405500
+        }
+      ],
+      "expected_candidate_available": true,
+      "expected_candidate_mm": 178.20516565031397,
+      "expected_alpha_deg": 20.19900937734016,
+      "historical_replay_only": true
+    },
+    {
+      "frame_id": 13663,
+      "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+      "packet_hex": "41494d4f01020000000000506ece4cedff7957702ba45ed2bc9b726624d05219000000000000355f0000d57bf5559dcb0000d57bf5a07c450000d57bf5afb64f43d2ae0c440ae8c87fc000007fc000000000000700030001000000010000001d",
+      "expected_pixel": [
+        421.3597412109375,
+        555.63720703125
+      ],
+      "expected_state": "FINE",
+      "expected_reason": "ok",
+      "expected_flags": 7,
+      "frame": {
+        "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+        "frame_id": 13663,
+        "read_ns": 234728373722571,
+        "result_ns": 234728378629189,
+        "send_ns": 234728379627087,
+        "pixel": [
+          421.3597412109375,
+          555.63720703125
+        ],
+        "alpha_rad": null,
+        "angle_valid": false,
+        "ball_center_valid": false,
+        "exposure_timestamp_valid": false,
+        "observation_type": "raw_white_glint",
+        "current_association": true,
+        "target_locked": true,
+        "prediction_used": false,
+        "detector_confidence": null,
+        "state": "FINE",
+        "reason": "ok",
+        "mode_id": 1,
+        "unsent_total": 29,
+        "unsent_saturated": false,
+        "flags": 7,
+        "event": "frame",
+        "receiver_ns": 428423902583000,
+        "application_sequence_gap": 0,
+        "clock_id": "cam2-monotonic:04a009ec-fbe5-5e57-acab-bf0f28978b74",
+        "read_result_ms": 4.906618,
+        "read_send_ms": 5.904516,
+        "estimated_read_receive_age_ms": [
+          6.165174,
+          7.542935
+        ],
+        "clock_exchange_age_ms": 363.2617,
+        "clock_offset_interval_ns": [
+          -193695522695255,
+          -193695521317494
+        ],
+        "freshness": "estimated_within_limit"
+      },
+      "offset_bounds": [
+        -193695522771372,
+        -193695522186720
+      ],
+      "controller_samples": [
+        {
+          "stage": "motor_wave",
+          "target_rad": -0.06751040559910493,
+          "host_ticks": 4284238918503,
+          "angle_rad": -0.069,
+          "speed_rpm": 0.0,
+          "current_a": 0.221,
+          "enabled": true,
+          "drive_enabled": true,
+          "explicitly_disabled": false,
+          "feedback_ok": true,
+          "zero_set": true,
+          "angle_mode": true,
+          "fault": 0,
+          "bus_off": 0.0,
+          "lower_rad": -0.36,
+          "upper_rad": 0.36,
+          "phase": "motor_wave",
+          "receive_ticks": 4284238918503,
+          "pc_receive_ns": 428423891850300
+        }
+      ],
+      "expected_candidate_available": true,
+      "expected_candidate_mm": -5.404290621085217,
+      "expected_alpha_deg": -24.86611906477304,
+      "historical_replay_only": true
+    },
+    {
+      "frame_id": 13664,
+      "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+      "packet_hex": "41494d4f010200000000005037066c8eff7957702ba45ed2bc9b726624d0521900000000000035600000d57bf75325f00000d57bf8858ef70000d57bf88fe2097fc000007fc000007fc000007fc000000000000000040000000500010000001d",
+      "expected_pixel": null,
+      "expected_state": "COAST",
+      "expected_reason": "coast",
+      "expected_flags": 0,
+      "frame": {
+        "session_id": "ff795770-2ba4-5ed2-bc9b-726624d05219",
+        "frame_id": 13664,
+        "read_ns": 234728407115248,
+        "result_ns": 234728427196151,
+        "send_ns": 234728427872777,
+        "pixel": null,
+        "alpha_rad": null,
+        "angle_valid": false,
+        "ball_center_valid": false,
+        "exposure_timestamp_valid": false,
+        "observation_type": "none",
+        "current_association": false,
+        "target_locked": false,
+        "prediction_used": false,
+        "detector_confidence": null,
+        "state": "COAST",
+        "reason": "coast",
+        "mode_id": 1,
+        "unsent_total": 29,
+        "unsent_saturated": false,
+        "flags": 0,
+        "event": "frame",
+        "receiver_ns": 428423950812200,
+        "application_sequence_gap": 0,
+        "clock_id": "cam2-monotonic:04a009ec-fbe5-5e57-acab-bf0f28978b74",
+        "read_result_ms": 20.080903,
+        "read_send_ms": 20.757529,
+        "estimated_read_receive_age_ms": [
+          21.001697,
+          22.379458
+        ],
+        "clock_exchange_age_ms": 411.4909,
+        "clock_offset_interval_ns": [
+          -193695522695255,
+          -193695521317494
+        ],
+        "freshness": "estimated_within_limit"
+      },
+      "offset_bounds": null,
+      "controller_samples": [],
+      "expected_candidate_available": false,
+      "expected_candidate_mm": null,
+      "expected_alpha_deg": null,
+      "historical_replay_only": true
+    }
+  ]
+}

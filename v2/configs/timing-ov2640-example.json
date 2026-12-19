@@ -1,0 +1,9 @@
+{
+    "format_version": 1,
+    "profile_id": "example-fpga-counter-100mhz-not-camera-xclk",
+    "tick_hz": 100000000.0,
+    "nominal_fps": 30.0,
+    "event": "vsync_rising",
+    "exposure_mapping_status": "unknown",
+    "synthetic_only": 0
+}

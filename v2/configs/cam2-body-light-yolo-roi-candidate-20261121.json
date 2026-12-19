@@ -1,0 +1,32 @@
+{
+  "profile_id": "body-light-one-crop320-research-20261121",
+  "status": "pc_research_candidate_not_default",
+  "full_image_size": [1920, 1080],
+  "detector_input_size": [320, 320],
+  "roi_xywh": [400, 440, 1300, 260],
+  "scene_gate_xyxy": [440, 480, 1660, 660],
+  "preprocessing": "aspect-preserving letterbox, BGR to existing model preprocessing, padding 114",
+  "output_coordinate_space": "restore boxes to original full-image pixels before association and glint",
+  "weights_sha256": "62f94564bbffd43cea6955da4ca0b993c6d92f3f840581337d933e8cd7639a86",
+  "confidence": 0.20,
+  "nms_iou": 0.70,
+  "proposal_merge_iou": 0.50,
+  "association_confidence": 0.35,
+  "ambiguous_candidate_policy": "only a unique passing current white-glint probe may filter candidates; original motion gate remains",
+  "white_glint_model": "frozen white240_k1, no new ball-center correction",
+  "required_conditions": {
+    "body_light_on": true,
+    "app_zoom_off": true,
+    "camera_fixed": true,
+    "focus_and_capture_mode_fixed": true,
+    "nominal_ball_diameter_mm": 10,
+    "current_horizontal_trough_test_only": true
+  },
+  "unsupported_zoom_profile_behavior": "must reject or reconfigure using capture-mode metadata; automatic zoom/mode checking is not implemented",
+  "all_pitch_motion_envelope_validated": false,
+  "camera_intrinsics_qualified_for_output": false,
+  "ball_center_mapping_qualified": false,
+  "cam2_npu_quality_and_latency_verified": false,
+  "new_manual_ball_center_references": 0,
+  "source_sha256": "142c68a5d427615629e983c966a1512b07594ba09493c456769ad72fc84deddc"
+}

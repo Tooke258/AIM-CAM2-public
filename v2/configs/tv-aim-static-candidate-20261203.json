@@ -1,0 +1,19 @@
+{
+  "schema": "aim-static-glint-rig-candidate-v1",
+  "rig_reference": "tv-aim-rig-v1-coarse-20261202.json",
+  "status": "nominal_geometry_and_observation_assumptions_not_calibrated",
+  "assumptions": {
+    "optical_center_above_lens_front_mm": 0.0,
+    "ball_center_above_nominal_bottom_contact_mm": 0.0,
+    "camera_motion_plane_registration": "image right is positive X; nominal planar installation",
+    "observation_mapping": "raw glint bearing approximates ball-center bearing; glint-to-center correction is zero only for this candidate",
+    "far_end_distance_is_longitudinal": true,
+    "position_origin": "farthest outer end-face plane",
+    "far_end_from_pivot_sign": -1,
+    "current_controller_pitch_sign": -1,
+    "controller_pitch_sign_status": "Direction identified from 2026-12-03 phone-observed motor-wave and fixed-endpoint consistency; theta=-(reported_q+0.037). This identifies direction, not precision pitch/time calibration."
+  },
+  "structural_span_only": "0..slot_outer_length is a structural diagnostic span, not calibrated ball-center travel",
+  "metric_valid": false,
+  "ball_center_valid": false
+}

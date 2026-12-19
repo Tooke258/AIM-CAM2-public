@@ -1,0 +1,57 @@
+{
+  "kind": "240-second motion test snapshot; no absolute accuracy or hard deadline qualification",
+  "date": "2026-12-03",
+  "roi": [
+    300,
+    500,
+    1450,
+    160
+  ],
+  "lane_roi": [
+    45,
+    29,
+    1439,
+    110
+  ],
+  "centerline_prior": {
+    "coefficients": [
+      -10.420161685394756,
+      -0.7866397870265551,
+      69.76514166505204
+    ],
+    "width": 1450,
+    "band_rows": [
+      19,
+      120
+    ],
+    "half_width_px": 20.200000000000003,
+    "fitted_columns": 28,
+    "fit_residual_p95_px": 2.1627885036090215,
+    "status": "frozen image prior, not a world-frame calibration",
+    "pixels_projected_onto_centerline": false
+  },
+  "source_fps": 60,
+  "reads_per_result": 2,
+  "result_fps": 30,
+  "exposure_request_us": 3000,
+  "gain_request": 1024,
+  "preview_hz": 0,
+  "producer_nice": -10,
+  "capture_nice": -10,
+  "result_nice": -10,
+  "result_wakeup": "socket",
+  "result_handoff_ms": 0,
+  "warmup_frames": 8,
+  "warmup_state": "preserve",
+  "source_sha256": {
+    "glint_result_stream.py": "5099294a6e72792e1f387eed943b3da5b14135c4c78fd8347956de68414a864d",
+    "parallel_glint_pipeline.py": "1095e09af0e030a55cb2290abf67a458cd0e09f1e63b72e2d4ac91c257f1dfea",
+    "live_glint_pipeline.py": "ee0a72ec9cc9d19d4716b786c42f0932b4f64c8dfe8b6596e82ea7f5f1f70475",
+    "glint_priority_tracker.py": "a10129004f2ffd3d522ecc0f21c7b8160515ba6ec3e976410c54f39eb1c06165",
+    "centerline_glint_prior.py": "05e525d3f54b11c9f60b6b614bdcf498eb11c18471713828b8ad8edc65675282"
+  },
+  "frozen_for_comparison": true,
+  "installed_app_updated": false,
+  "unlimited_run_qualified": false,
+  "report": "../docs/CAM2_MOTION_LONG_20261203.md"
+}

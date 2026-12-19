@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "kind": "signed_planar_bearing",
+  "unit": "rad",
+  "axis_id": "camera_xz_right_positive_pending_mount",
+  "positive_axis_camera_xy": [1.0, 0.0],
+  "axis_reference_qualified": false,
+  "notes": "Optical axis is camera +Z; default alpha is atan2(ray_x,ray_z), right positive. Final motion-plane alignment/sign remains to be checked. Cross-plane angle is diagnostic only. No pitch, distance, position, velocity or acceleration is computed."
+}

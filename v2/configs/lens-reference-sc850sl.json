@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "source": "https://wiki.sipeed.com/hardware/zh/maixcam/maixcam2_camera_lens.html",
+  "mode_source": "https://wiki.sipeed.com/maixpy/doc/zh/vision/camera.html",
+  "reported_on": "2026-11-13",
+  "camera_module": "SC850SL",
+  "platform": "MaixCAM2",
+  "lens_assumption": "Sipeed kit M12 manual-focus lens; verify fitted lens",
+  "effective_focal_length_mm": 4.9,
+  "effective_focal_length_tolerance_percent": 5.0,
+  "f_number": 1.65,
+  "fov_degrees": { "horizontal": 86.7, "vertical": 48.8, "diagonal": 99.5 },
+  "lens_distortion_spec_percent": -25.6,
+  "pixel_pitch_um": 2.0,
+  "shutter_type": "rolling",
+  "ball_diameter_mm": 3.0,
+  "candidate_modes": [
+    { "width": 1920, "height": 1080, "nominal_fps": 60, "measured": null },
+    { "width": 3840, "height": 2160, "nominal_fps": 30, "measured": null }
+  ],
+  "calibrated_intrinsics_available": false,
+  "notes": "Reference only, not a runtime calibration. Verify frame cadence and delivered field of view on board. Lens distortion percentage is not an OpenCV distortion coefficient."
+}

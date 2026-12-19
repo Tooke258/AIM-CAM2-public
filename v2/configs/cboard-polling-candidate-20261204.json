@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04",
+  "status": "host read-only polling candidate; not integrated into live motion or visual baseline",
+  "target_poll_hz": 60,
+  "scheduler": "absolute monotonic deadline; skip expired slots; never burst catch-up",
+  "protocol": "USB CDC text shell status, CR, 115200 8N1",
+  "serial_ownership": "one request at a time, single owner shared with any future control commands",
+  "standalone_benchmark_requires_motor_disabled": true,
+  "start_or_enable_motor": false,
+  "feedback_event": "PC receives complete status response; not CAN/encoder acquisition timestamp",
+  "angle_text_resolution_rad": 0.001,
+  "concurrent_visual_verified": false,
+  "dynamic_motor_verified": false,
+  "production_defaults_changed": false,
+  "report": "../docs/CBOARD_POLL_RATE_20261204.md"
+}

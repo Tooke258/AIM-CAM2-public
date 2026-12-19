@@ -1,0 +1,84 @@
+{
+  "schema": "tv-aim-rig-v1",
+  "calibrated_at": "2026-12-02T20:55:00+08:00",
+  "status": "coarse_candidate_not_final",
+  "raw_length_unit": "mm",
+  "raw_mm": {
+    "slot_top_height": 115,
+    "slot_outer_length": 200,
+    "slot_inner_to_pivot": 20,
+    "support_lower_height": 172,
+    "support_upper_height": 160,
+    "camera_axis_to_support_face": 61,
+    "support_to_motor_axis": 89,
+    "support_inner_width": 30,
+    "camera_axis_to_pivot": 120,
+    "slot_depth": 6.3,
+    "ball_diameter": 10,
+    "slot_bottom_above_pivot": 1.7,
+    "slot_far_outer_face_to_pivot": 219,
+    "slot_far_end_wall_thickness": 2,
+    "slot_near_end_wall_thickness": 2
+  },
+  "raw_notes": {
+    "slot_inner_to_pivot": "Approximate; boundary identity and measurement direction unconfirmed. Not a position origin.",
+    "camera_axis_to_pivot": "User corrected 69 mm to 120 mm and confirmed the pivot is to the right in the camera view. With level positive X toward image right, camera-from-pivot c=-120 mm in the nominal planar model. Motion-plane registration remains pending.",
+    "camera_axis_to_support_face": "61 mm structural datum; never substitute for or combine with 120 mm without verified drawing.",
+    "slot_outer_length": "Current measured external length 200 mm; earlier planned 250 mm is historical, not current travel.",
+    "slot_bottom_above_pivot": "User-supplied CAD/printed-model dimension: level slot bottom is 1.7 mm above flange rotation-axis center. Nominal geometry; as-built tolerance unverified.",
+    "slot_far_outer_face_to_pivot": "User-supplied CAD dimension: farthest outer end face to flange rotation-axis line is 219 mm. If measured longitudinally along the slot, the near outer face is 219-200=19 mm from the pivot. This conditional layout does not set ball-center origin or effective travel.",
+    "slot_far_end_wall_thickness": "2026-12-03 user CAD datum: longitudinal thickness from the farthest outer end face to the inner end face is 2 mm. A nominal 10 mm ball touching a flat inner end face normal to the rail has center 2+5=7 mm from the far outer face. As-built thickness, ball diameter tolerance and contact-face geometry remain unmeasured; this is not a full-travel calibration.",
+    "slot_near_end_wall_thickness": "2026-12-03 user confirms pivot-side end wall is also 2 mm. With 200 mm external slot length and a nominal 10 mm ball tangent to the flat near inner end face, nominal center distance from the far outer face is 200-2-5=193 mm. Contact, end-face geometry and as-built dimensions require verification; not an automatic full-travel calibration."
+  },
+  "angles": {
+    "unit": "rad",
+    "alpha": "Signed ball-center ray angle from optical axis toward positive level rail X (image right for the current installation)",
+    "beta": "Directed angle from carrier-down to positive rail direction; horizontal pi/2; positive end rising increases beta",
+    "horizontal_pitch": "theta = beta - pi/2",
+    "camera_axis_tilt_gamma_rad": 0.0,
+    "camera_axis_tilt_status": "V1 ideal-downward assumption, not measured zero"
+  },
+  "refinement": {
+    "optical_center_above_lens_front_mm": null,
+    "pivot_height_above_base_mm": null,
+    "ball_center_above_nominal_bottom_contact_mm": null,
+    "camera_from_pivot_longitudinal_sign": -1,
+    "position_zero_along_from_pivot_mm": null,
+    "effective_position_limits_mm": null,
+    "camera_motion_plane_registered": false
+  },
+  "controller_mapping": {
+    "source": "C-board status Angle yaw, rad",
+    "equation": "theta = signed_scale * (reported_angle - horizontal_reference_reported_angle_rad); beta = theta + pi/2",
+    "signed_scale": -1,
+    "horizontal_reference_reported_angle_rad": -0.037,
+    "horizontal_zero_offset_rad": null,
+    "horizontal_reference_config": "cboard-horizontal-reference-20261203.json",
+    "horizontal_zero_status": "2026-12-03: user identifies current physical horizontal at reported -0.037 rad. Phone/CAM2 motor-wave and fixed-endpoint consistency identify geometric theta = -(q+0.037), see referenced config sign_evidence. Firmware zero unchanged. Precision pitch calibration remains unqualified; preserve historical raw observations and sign +1 candidate outputs separately."
+  },
+  "attitude_source": {
+    "device": "MaixCAM2 onboard IMU",
+    "driver": "maix.ext_dev.imu.IMU(default)",
+    "filter_reference": "maix.ahrs.MahonyAHRS, onboard /maixapp/apps/imu_ahrs/main.py",
+    "optical_axis_collinear_with_sensor_z": true,
+    "alignment_status": "provisional_user_assumption_not_calibrated",
+    "alignment_note": "Temporarily treat the IMU Z reference axis as collinear with the optical axis. Static total tilt magnitude may be used as a candidate; full signed transverse-axis mapping and carrier reference are not implied.",
+    "sensor_to_camera_rotation": null,
+    "sensor_to_carrier_rotation": null,
+    "camera_axis_tilt_status": "IMU/optical axis collinearity provisionally assumed by user. Signed motion-plane gamma still uses V1 zero until transverse-axis/carrier mapping is specified; total tilt magnitude is not signed gamma.",
+    "reference_warning": "Gravity attitude is not directly camera-to-carrier tilt. Avoid counting common carrier rotation twice; acceleration affects gravity estimation."
+  },
+  "intrinsics_reference_config": "cam2-bearing-brown4-baseline-20261129.json",
+  "source_image_size": [1920, 1080],
+  "pixel_input": "Restore ROI origin; use referenced intrinsics/distortion and registered motion plane. Alpha must represent ball center, not uncorrected glint.",
+  "gates": {"min_ray_line_cross": 0.1},
+  "qualification": {
+    "installation_calibrated": false,
+    "intrinsics_current_mode_qualified": false,
+    "center_projection_qualified": false,
+    "pitch_reference_calibrated": false,
+    "frame_pitch_timing_calibrated": false,
+    "metric_output_enabled": false
+  },
+  "timestamp_policy": "Preserve actual observation timestamp and clock ID. Current SDK read-return is not a qualified exposure timestamp. Cross-device pitch timing remains unqualified."
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "aim-jetson-app-config-v1",
+  "camera": {"host": "10.6.100.1", "port": 18766},
+  "controller": {"mode": "disabled", "path": "", "poll_hz": 60},
+  "max_age_ms": 100.0,
+  "max_pitch_age_ms": 250.0,
+  "max_clock_span_ms": 50.0,
+  "output": {"enabled": false, "host": "127.0.0.1", "port": 18768},
+  "logging": {"enabled": true, "max_mib": 8, "max_files": 8},
+  "http": {"host": "127.0.0.1", "port": 18800},
+  "reference_confirmed": false,
+  "velocity": {"window_size": 5, "min_samples": 5, "max_gap_ms": 150.0, "min_dt_ms": 1.0,
+               "max_missing_frames": 2, "prediction_horizon_ms": 100.0}
+}

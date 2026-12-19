@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "kind": "pending_single_body_light_geometry",
+  "coordinate_frame": "OpenCV camera: origin at calibrated effective optical center, x right, y down, z forward",
+  "transverse_offset_norm_estimate_m": null,
+  "offset_source": "2026-12-03 operator rough estimate: about 25 mm toward the pivot relative to optical axis. This updates the along-motion component; total transverse norm is not independently measured.",
+  "historical_offset_estimate": {"date": "2026-11-29", "transverse_norm_m": 0.020, "status": "historical rough estimate; not the current component measurement"},
+  "light_position_camera_m": null,
+  "along_motion_component_m": 0.025,
+  "along_motion_component_is_estimate": true,
+  "along_motion_positive_direction": "Toward pivot, nominal image right / camera +X for the current installation; full camera-to-motion-plane registration uncalibrated",
+  "across_motion_component_m": null,
+  "axial_component_m": null,
+  "effective_emitter_shape": null,
+  "effective_emitter_size_m": null,
+  "nominal_ball_radius_m": 0.005,
+  "ball_radius_independently_measured": false,
+  "geometry_calibrated": false,
+  "glint_to_center_qualified": false,
+  "notes": "Current along-motion lamp displacement is approximately +25 mm toward the pivot. Across-motion and axial components, effective optical center and emitter geometry remain unmeasured; do not fill these as measured zero. Lens undistortion yields a glint observation ray; center-bearing compensation is a separate geometry stage. The CAD-contact residual +0.8845 mm is not by itself a measured lamp-induced bias or a qualified constant correction. This file is documentation, not an enabled runtime override."
+}

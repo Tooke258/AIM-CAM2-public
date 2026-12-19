@@ -1,0 +1,58 @@
+{
+  "schema": "aim-cboard-park-reference-v1",
+  "date": "2026-12-04",
+  "status": "invalidated_by_operator_reported_support_change",
+  "reference_reported_angle_rad": -0.287,
+  "reference_reported_angle_deg": -16.443888720254627,
+  "samples": 25,
+  "sample_min_rad": -0.287,
+  "sample_max_rad": -0.287,
+  "observation_span_s": 5.3617903,
+  "accepted_start_difference_rad": 0.003,
+  "disabled_stop_verification_tolerance_rad": 0.005,
+  "source": "C-board status Angle yaw rad; text resolution 0.001 rad",
+  "roles": [
+    "cold start pose",
+    "slow park target before disable",
+    "expected disabled rest angle"
+  ],
+  "horizontal_reference_reported_angle_rad": -0.037,
+  "horizontal_reference_changed": false,
+  "controller_zero_rewritten": false,
+  "controller_limits_rewritten": false,
+  "pid_changed": false,
+  "current_limit_changed": false,
+  "observed_motor_disabled": true,
+  "observed_stationary": true,
+  "actuation_commands_sent": false,
+  "support_basis": "User designates current position as startup and disabled stop; physical stop not independently instrumented",
+  "scope": "Current mechanical stop and controller zero epoch; revalidate after either changes",
+  "evidence": "/workspace/project\\outputs\\park-reference-20261204\\stationary-readonly.json",
+  "evidence_sha256": "aca9eac36b5cb2c99a5638dc7fa2af09bdd64162ccf5da505ecb9de405218ad9",
+  "dynamic_stop_verification": [
+    {
+      "session": "B60R3",
+      "full_wave_s": 600.0066136,
+      "final_disabled_angle_rad": -0.284,
+      "shutdown_and_park_verified": true
+    },
+    {
+      "session": "A30E3",
+      "full_wave_s": 600.0064004,
+      "final_disabled_angle_rad": -0.284,
+      "shutdown_and_park_verified": true
+    }
+  ],
+  "active_for_motion_start": false,
+  "requires_recalibration": true,
+  "invalidation": {
+    "reason": "Operator reported support mechanism changed; report received after candidate600s test; actual change time not established",
+    "reported_local_date": "2026-12-05",
+    "last_disabled_observation_rad": -0.315,
+    "observation_is_new_reference": false,
+    "historical_reference_preserved": true,
+    "controller_zero_written": false,
+    "motor_commands_sent": false,
+    "geometry_or_horizontal_reference_impact": "not determined; review before further motion/metric use"
+  }
+}

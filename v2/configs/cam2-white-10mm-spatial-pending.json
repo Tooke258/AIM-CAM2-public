@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "synthetic_only": false,
+  "scene": "white trough, nominal 10 mm steel ball",
+  "operator_setup_20261118": {
+    "trough_level": true,
+    "camera_points_vertically_down": true,
+    "approx_trough_bottom_to_camera_body_m": 0.14,
+    "distance_reference": "trough bottom to external camera body, NOT optical center to ball-center line",
+    "ball_nominal_diameter_m": 0.01,
+    "ball_measured_diameter_m": null
+  },
+  "trough_dimensions_reported_20261118": {
+    "outer_width_m": 0.018,
+    "inner_groove_arc_radius_m": 0.0063,
+    "full_semicircle_cross_section_confirmed": false,
+    "distance_and_intrinsics_still_pending": true
+  },
+  "deployment_constraints": {
+    "camera_rail_relative_pitch_varies": true,
+    "per_frame_relative_pose_required": true,
+    "fixed_pitch_is_current_horizontal_fixture_only": true,
+    "encoder_reference_config": "hardware-e6b2-1000pr.json"
+  },
+  "current_test_20261119": {
+    "encoder_connected": false,
+    "relative_pitch_assumed_rad": 0.0,
+    "relative_pitch_measured": false,
+    "angle_source": "operator_assumption_for_level_test_only",
+    "checkerboard_square_mm_operator_confirmed": 24.0
+  },
+  "camera": {
+    "image_size": [1920, 1080],
+    "matrix": null,
+    "distortion_model": "brown_conrady",
+    "distortion": null
+  },
+  "rail": {
+    "pivot_camera_m": null,
+    "axis_at_zero_camera": null,
+    "pitch_axis_camera": null,
+    "ball_center_offset_at_zero_camera_m": null,
+    "s_limits_m": null,
+    "pitch_source": "fixed",
+    "fixed_pitch_rad": 0.0
+  },
+  "qualification": {
+    "intrinsics_calibrated": false,
+    "installation_calibrated": false,
+    "center_projection_qualified": false,
+    "pitch_reference_calibrated": false,
+    "frame_pitch_timing_calibrated": false
+  },
+  "gates": {
+    "min_ray_line_sin": 0.1,
+    "max_ray_line_distance_m": 0.002,
+    "max_reprojection_error_px": 2.0,
+    "max_pitch_age_ns": 20000000
+  },
+  "notes": "Pending real calibration. Gates are initial configurable bounds, not validated acceptance limits. Raw tracker centers must use full delivered-image coordinates. 14 cm exterior distance is metadata only and is never substituted into rail geometry."
+}

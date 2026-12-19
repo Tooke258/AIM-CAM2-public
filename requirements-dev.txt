@@ -1,0 +1,4 @@
+# Optional tools for the full offline vision/plot/clock test suite.
+-r requirements.txt
+scipy
+matplotlib

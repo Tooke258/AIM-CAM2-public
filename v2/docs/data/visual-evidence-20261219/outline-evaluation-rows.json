@@ -1,0 +1,2754 @@
+[
+  {
+    "id": "C4-F0127",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "true_outer",
+        "center": [
+          1639.7232435302894,
+          516.5224957503481
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 2.834154926413288
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          1648.2611694335938,
+          517.9783401489258
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 7.60649647416112
+      }
+    },
+    "guided": null,
+    "guided_diagnostic": {
+      "reason": "trough_width_unavailable",
+      "attempts": [],
+      "milliseconds": 0.009700015652924776
+    },
+    "guided_manual_center_difference_px": null
+  },
+  {
+    "id": "C4-F0148",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "true_outer",
+        "center": [
+          1271.034112613056,
+          518.6481903696771
+        ],
+        "scale_check": {
+          "consistent": true,
+          "reason": "provisional_scale_consistent",
+          "local_width_px": 170.27937760100113,
+          "normalized_diameters": [
+            0.543844485336131,
+            0.543844485336131
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 1.37795039213748
+      },
+      "family": {
+        "identity": "other",
+        "center": [
+          1267.1888427734375,
+          523.3576889038086
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 170.36871489323266,
+          "normalized_diameters": [
+            0.5539078938814791,
+            0.6214146848686525
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 5.347983040184035
+      }
+    },
+    "guided": {
+      "center": [
+        1271.0112324609718,
+        518.6461699989183
+      ],
+      "candidates": [
+        {
+          "center": [
+            1271.0112324609718,
+            518.6461699989183
+          ],
+          "support_ring_radius": 46.313821399333584,
+          "coverage": 0.7421875,
+          "sectors": 7,
+          "radial_residual_p95": 1.1106633909754406,
+          "condition": 3.584969250675013,
+          "score": 0.6533344287219648,
+          "maximum_angular_gap_deg": 61.87499573948688,
+          "final_condition": 3.338447512890844
+        }
+      ],
+      "competing_center_spread": 0.0,
+      "radius_status": "unresolved",
+      "milliseconds": 7.6160000171512365,
+      "ellipse": {
+        "center": [
+          1271.0112324609718,
+          518.6461699989183
+        ],
+        "diameters": [
+          92.62764279866717,
+          92.62764279866717
+        ],
+        "angle_deg": 0.0
+      },
+      "geometry_family": "circle",
+      "center_source": "provisional_scale_guided_circle",
+      "measurement_valid": false
+    },
+    "guided_diagnostic": {
+      "reason": "provisional_current_boundary",
+      "attempts": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 170.27990470995167,
+            "normalized_diameters": [
+              0.5439728367034594,
+              0.5439728367034594
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        }
+      ],
+      "milliseconds": 17.88589998614043
+    },
+    "guided_manual_center_difference_px": 1.3852366074468174
+  },
+  {
+    "id": "C4-F0199",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "internal_reflection",
+        "center": [
+          1088.6967219359228,
+          519.9876301529375
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 173.100077315825,
+          "normalized_diameters": [
+            0.49665321516759275,
+            0.49665321516759275
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 5.4491306458211355
+      },
+      "family": {
+        "identity": "other",
+        "center": [
+          1090.3861083984375,
+          527.1053237915039
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 173.08611049074483,
+          "normalized_diameters": [
+            0.558365525712154,
+            0.6049753901243129
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 3.7548259216833504
+      }
+    },
+    "guided": {
+      "center": [
+        1092.2648286744902,
+        523.2280146403223
+      ],
+      "candidates": [
+        {
+          "center": [
+            1092.2648286744902,
+            523.2280146403223
+          ],
+          "support_ring_radius": 47.677337127515,
+          "coverage": 0.6640625,
+          "sectors": 5,
+          "radial_residual_p95": 0.4203932356218785,
+          "condition": 5.951589034962691,
+          "score": 0.6304310411502497,
+          "maximum_angular_gap_deg": 73.12500229392273,
+          "final_condition": 5.5377844132181515
+        }
+      ],
+      "competing_center_spread": 0.0,
+      "radius_status": "unresolved",
+      "milliseconds": 2.107399981468916,
+      "ellipse": {
+        "center": [
+          1092.2648286744902,
+          523.2280146403223
+        ],
+        "diameters": [
+          95.35467425503,
+          95.35467425503
+        ],
+        "angle_deg": 0.0
+      },
+      "geometry_family": "circle",
+      "center_source": "provisional_scale_guided_circle",
+      "measurement_valid": false
+    },
+    "guided_diagnostic": {
+      "reason": "provisional_current_boundary",
+      "attempts": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 173.068492097442,
+            "normalized_diameters": [
+              0.5512138209638928,
+              0.5512138209638928
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 173.06843715541032,
+            "normalized_diameters": [
+              0.5509651316109381,
+              0.5509651316109381
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        }
+      ],
+      "milliseconds": 19.721899996511638
+    },
+    "guided_manual_center_difference_px": 0.746802246868247
+  },
+  {
+    "id": "C4-F0470",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "true_outer",
+        "center": [
+          788.2303284616033,
+          529.5165123863114
+        ],
+        "scale_check": {
+          "consistent": true,
+          "reason": "provisional_scale_consistent",
+          "local_width_px": 172.20993156575574,
+          "normalized_diameters": [
+            0.5433474989575914,
+            0.5433474989575914
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 1.7042512858584289
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          785.523063659668,
+          529.4870452880859
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 172.1700232365875,
+          "normalized_diameters": [
+            0.41353936116428464,
+            0.46064183723394403
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 4.080062667173759
+      }
+    },
+    "guided": {
+      "center": [
+        788.1862945556641,
+        529.1799697875977
+      ],
+      "candidates": [
+        {
+          "center": [
+            788.1862945556641,
+            529.1799697875977
+          ],
+          "support_ring_radius": 46.57482935910126,
+          "coverage": 0.7109375,
+          "sectors": 6,
+          "radial_residual_p95": 0.6364180994306483,
+          "median_outward_contrast": 36.5,
+          "maximum_angular_gap_deg": 107.54695231563511,
+          "normal_balance_condition": 1.5367141345618311,
+          "center_information_condition": 5.566508197461207,
+          "unit_edge_noise_center_scale_px": 0.33005773389028986,
+          "score": 0.6965240520455481,
+          "ellipse": {
+            "center": [
+              788.1862945556641,
+              529.1799697875977
+            ],
+            "diameters": [
+              92.54788970947266,
+              93.75534057617188
+            ],
+            "angle_deg": 266.9924011230469
+          },
+          "proposal_source": "previous_shape_current_pixels"
+        }
+      ],
+      "ellipse": {
+        "center": [
+          788.1862945556641,
+          529.1799697875977
+        ],
+        "diameters": [
+          92.54788970947266,
+          93.75534057617188
+        ],
+        "angle_deg": 266.9924011230469
+      },
+      "competing_center_spread": 0.0,
+      "radius_status": "unresolved",
+      "boundary_status": "unverified_dark_to_light_support",
+      "milliseconds": 2.611399977467954,
+      "geometry_family": "ellipse",
+      "center_source": "provisional_scale_guided_ellipse",
+      "measurement_valid": false
+    },
+    "guided_diagnostic": {
+      "reason": "provisional_current_boundary",
+      "attempts": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "ELLIPSE PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 172.2094293637918,
+            "normalized_diameters": [
+              0.5374147632413645,
+              0.5444262890977594
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        }
+      ],
+      "milliseconds": 54.38099999446422
+    },
+    "guided_manual_center_difference_px": 1.9890579561479083
+  },
+  {
+    "id": "C4-F0574",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "no_fit",
+        "center": null,
+        "scale_check": {
+          "consistent": false,
+          "reason": "no_candidate"
+        },
+        "manual_center_difference_px": null
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          1126.1996459960938,
+          524.5165328979492
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 172.7645643803562,
+          "normalized_diameters": [
+            0.3943561021163767,
+            0.4562246794677444
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 2.5769470901699227
+      }
+    },
+    "guided": {
+      "center": [
+        1122.4754333496094,
+        527.1121139526367
+      ],
+      "candidates": [
+        {
+          "center": [
+            1122.4754333496094,
+            527.1121139526367
+          ],
+          "support_ring_radius": 48.16817968702486,
+          "coverage": 0.7265625,
+          "sectors": 7,
+          "radial_residual_p95": 1.016198616939393,
+          "median_outward_contrast": 41.0,
+          "maximum_angular_gap_deg": 74.06286569508471,
+          "normal_balance_condition": 1.2388422935077927,
+          "center_information_condition": 2.051644420107436,
+          "unit_edge_noise_center_scale_px": 0.20462999291359835,
+          "score": 0.6862666106448486,
+          "ellipse": {
+            "center": [
+              1122.4754333496094,
+              527.1121139526367
+            ],
+            "diameters": [
+              94.51795196533203,
+              98.18975067138672
+            ],
+            "angle_deg": 178.427490234375
+          },
+          "proposal_source": "previous_shape_current_pixels"
+        }
+      ],
+      "ellipse": {
+        "center": [
+          1122.4754333496094,
+          527.1121139526367
+        ],
+        "diameters": [
+          94.51795196533203,
+          98.18975067138672
+        ],
+        "angle_deg": 178.427490234375
+      },
+      "competing_center_spread": 0.0,
+      "radius_status": "unresolved",
+      "boundary_status": "unverified_dark_to_light_support",
+      "milliseconds": 3.1036000000312924,
+      "geometry_family": "ellipse",
+      "center_source": "provisional_scale_guided_ellipse",
+      "measurement_valid": false
+    },
+    "guided_diagnostic": {
+      "reason": "provisional_current_boundary",
+      "attempts": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "ELLIPSE PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 172.80751248051746,
+            "normalized_diameters": [
+              0.546955109813227,
+              0.5682030211647006
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "ELLIPSE PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 172.81759081960743,
+            "normalized_diameters": [
+              0.5541367154198835,
+              0.573231834837584
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "ellipse",
+          "reason": "NO SUPPORTED ELLIPSE"
+        }
+      ],
+      "milliseconds": 48.63789997762069
+    },
+    "guided_manual_center_difference_px": 1.9641937857490597
+  },
+  {
+    "id": "C4-F0635",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "true_outer",
+        "center": [
+          449.28644678684157,
+          539.7378946983448
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 163.82604084067071,
+          "normalized_diameters": [
+            0.527357321446889,
+            0.527357321446889
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 2.325718428837918
+      },
+      "family": {
+        "identity": "other",
+        "center": [
+          452.4952163696289,
+          543.958854675293
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 163.94393751329847,
+          "normalized_diameters": [
+            0.5355313093179107,
+            0.6009785779702995
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 3.605682485291332
+      }
+    },
+    "guided": null,
+    "guided_diagnostic": {
+      "reason": "ambiguous_scale_supported_boundaries",
+      "center_spread": 3.542948367578877,
+      "attempts": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 163.77332214644315,
+            "normalized_diameters": [
+              0.5459022317825132,
+              0.5459022317825132
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 163.8853937400201,
+            "normalized_diameters": [
+              0.5436049412864548,
+              0.5436049412864548
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 163.89547577302437,
+            "normalized_diameters": [
+              0.5452690567409425,
+              0.5452690567409425
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        }
+      ],
+      "milliseconds": 16.65750000393018
+    },
+    "guided_manual_center_difference_px": null
+  },
+  {
+    "id": "C5-F0004",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "other",
+        "center": [
+          448.7340361227789,
+          538.6707252317893
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 162.79486948019445,
+          "normalized_diameters": [
+            0.5197747152223064,
+            0.5197747152223064
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 3.7467930892084724
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          441.0041046142578,
+          541.4501876831055
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "outside_reviewed_scale_coverage"
+        },
+        "manual_center_difference_px": 8.379883324307377
+      }
+    },
+    "guided": null,
+    "guided_diagnostic": {
+      "reason": "ambiguous_scale_supported_boundaries",
+      "center_spread": 3.37067033511247,
+      "attempts": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 162.64961208289026,
+            "normalized_diameters": [
+              0.5443641452685971,
+              0.5443641452685971
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 162.72967206256408,
+            "normalized_diameters": [
+              0.557279042518831,
+              0.557279042518831
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 162.75469972732628,
+            "normalized_diameters": [
+              0.5500962078323473,
+              0.5500962078323473
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 162.8910990812432,
+            "normalized_diameters": [
+              0.5440109245525478,
+              0.5440109245525478
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        }
+      ],
+      "milliseconds": 20.856899966020137
+    },
+    "guided_manual_center_difference_px": null
+  },
+  {
+    "id": "C5-F0110",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "true_outer",
+        "center": [
+          937.0241372286125,
+          527.790261836819
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 1.179028395444821
+      },
+      "family": {
+        "identity": "no_fit",
+        "center": null,
+        "scale_check": {
+          "consistent": false,
+          "reason": "no_candidate"
+        },
+        "manual_center_difference_px": null
+      }
+    },
+    "guided": null,
+    "guided_diagnostic": {
+      "reason": "trough_width_unavailable",
+      "attempts": [],
+      "milliseconds": 0.004600035026669502
+    },
+    "guided_manual_center_difference_px": null
+  },
+  {
+    "id": "C5-F0207",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "true_outer",
+        "center": [
+          759.2981953304762,
+          531.6490402744099
+        ],
+        "scale_check": {
+          "consistent": true,
+          "reason": "provisional_scale_consistent",
+          "local_width_px": 171.75266986262622,
+          "normalized_diameters": [
+            0.5486948629598379,
+            0.5486948629598379
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 1.3959724518992698
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          756.0513305664062,
+          531.1613540649414
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "scale_mismatch",
+          "local_width_px": 171.69715383522177,
+          "normalized_diameters": [
+            0.4133441638036837,
+            0.4604535899161679
+          ],
+          "measurement_valid": false
+        },
+        "manual_center_difference_px": 4.2375558028551366
+      }
+    },
+    "guided": {
+      "center": [
+        759.3623538131385,
+        531.6254971677819
+      ],
+      "candidates": [
+        {
+          "center": [
+            759.3623538131385,
+            531.6254971677819
+          ],
+          "support_ring_radius": 47.154556412940074,
+          "coverage": 0.7734375,
+          "sectors": 7,
+          "radial_residual_p95": 0.9142551708780772,
+          "condition": 2.994327819121029,
+          "score": 0.7002970863297538,
+          "maximum_angular_gap_deg": 67.50000548034453,
+          "final_condition": 3.076105396111385
+        }
+      ],
+      "competing_center_spread": 0.0,
+      "radius_status": "unresolved",
+      "milliseconds": 1.2082000030204654,
+      "ellipse": {
+        "center": [
+          759.3623538131385,
+          531.6254971677819
+        ],
+        "diameters": [
+          94.30911282588015,
+          94.30911282588015
+        ],
+        "angle_deg": 0.0
+      },
+      "geometry_family": "circle",
+      "center_source": "provisional_scale_guided_circle",
+      "measurement_valid": false
+    },
+    "guided_diagnostic": {
+      "reason": "provisional_current_boundary",
+      "attempts": [
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -4
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 171.74449430346863,
+            "normalized_diameters": [
+              0.5387975889497223,
+              0.5387975889497223
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            0,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -4
+          ],
+          "family": "circle",
+          "reason": "CENTER PROPOSAL",
+          "scale_check": {
+            "consistent": true,
+            "reason": "provisional_scale_consistent",
+            "local_width_px": 171.75377561856249,
+            "normalized_diameters": [
+              0.5490948451423014,
+              0.5490948451423014
+            ],
+            "measurement_valid": false
+          }
+        },
+        {
+          "offset": [
+            4,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            0,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            0
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            4,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            4
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            -8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            -8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        },
+        {
+          "offset": [
+            8,
+            8
+          ],
+          "family": "circle",
+          "reason": "WEAK RIDGE GEOMETRY"
+        }
+      ],
+      "milliseconds": 18.0638000019826
+    },
+    "guided_manual_center_difference_px": 1.3903942779605258
+  },
+  {
+    "id": "C5-F0263",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "other",
+        "center": [
+          1316.8140106201172,
+          521.5849304199219
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 3.40766814594519
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          1322.7340698242188,
+          516.7138061523438
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 4.51812044781495
+      }
+    },
+    "guided": null,
+    "guided_diagnostic": {
+      "reason": "trough_width_unavailable",
+      "attempts": [],
+      "milliseconds": 0.002800021320581436
+    },
+    "guided_manual_center_difference_px": null
+  },
+  {
+    "id": "C5-F0441",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "true_outer",
+        "center": [
+          827.9245549156184,
+          571.9411524997225
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 2.8143387827450215
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          825.7809753417969,
+          573.330192565918
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 3.228220611448157
+      }
+    },
+    "guided": null,
+    "guided_diagnostic": {
+      "reason": "trough_width_unavailable",
+      "attempts": [],
+      "milliseconds": 0.004599976819008589
+    },
+    "guided_manual_center_difference_px": null
+  },
+  {
+    "id": "C5-F0801",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "other",
+        "center": [
+          653.5767440795898,
+          565.9714660644531
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 5.825656479198775
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          645.5564727783203,
+          556.4104232788086
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 8.093812712462576
+      }
+    },
+    "guided": null,
+    "guided_diagnostic": {
+      "reason": "trough_width_unavailable",
+      "attempts": [],
+      "milliseconds": 0.0025999615900218487
+    },
+    "guided_manual_center_difference_px": null
+  },
+  {
+    "id": "C5-F0953",
+    "role": "evaluation_review",
+    "visibility": "clear",
+    "manual_fit_valid": true,
+    "methods": {
+      "old": {
+        "identity": "true_outer",
+        "center": [
+          1644.5615835652177,
+          549.7019535568842
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 1.2215870970991878
+      },
+      "family": {
+        "identity": "internal_reflection",
+        "center": [
+          1653.2201614379883,
+          549.5324401855469
+        ],
+        "scale_check": {
+          "consistent": false,
+          "reason": "trough_width_unavailable"
+        },
+        "manual_center_difference_px": 7.754614652807933
+      }
+    },
+    "guided": null,
+    "guided_diagnostic": {
+      "reason": "trough_width_unavailable",
+      "attempts": [],
+      "milliseconds": 0.002700020559132099
+    },
+    "guided_manual_center_difference_px": null
+  }
+]

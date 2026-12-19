@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "offline_official_mechanical_reference_not_runtime_calibration",
+  "date": "2026-12-04",
+  "runtime_override_enabled": false,
+  "geometry_calibrated": false,
+  "actual_hardware_revision_verified": false,
+  "source_assembly": {
+    "url": "https://dl.sipeed.com/MaixCAM/MaixCAM2/Hardware/assemble_maixcam2/3D_MaixCAM2_2025-11-24.zip",
+    "zip_sha256": "39b9b394becf34d026b9ebbf987ba69fd4d11f49a1de595d5fd7a30d7b1766a0",
+    "step": "MaixCAM2_3.0.step",
+    "camera_component_label": "OS04A v6",
+    "current_sc850sl_assembly_verified": false,
+    "coordinate_frame": "official STEP assembly XYZ in mm; NOT camera image XYZ",
+    "camera_mechanical_axis_point_mm": [0.05627491512983741, -0.038126398380907034, 14.94047343356221],
+    "led3_package_axis_point_mm": [-21.613577572799137, -3.8001543459489957, 19.64461938222358],
+    "mechanical_transverse_axis_spacing_mm": 22.174568675735472,
+    "transverse_component_x_mm": -21.669852487928974,
+    "transverse_component_z_mm": 4.704145948661372,
+    "effective_light_position_camera_mm": null,
+    "axial_effective_offset_mm": null,
+    "note": "The selected cylinder origins are arbitrary points on parallel mechanical axes. Their Y difference is not an optical-center to emitter distance. Package model geometry is not emitting-die geometry."
+  },
+  "official_sc850sl_lens_reference": {
+    "thread": "M12x0.5",
+    "efl_mm": 4.9,
+    "efl_tolerance_fraction": 0.05,
+    "f_number": 1.65,
+    "ttl_mm": 22.28,
+    "ttl_tolerance_mm": 0.2,
+    "optical_back_focal_length_mm": 6.41,
+    "mechanical_back_focal_length_mm": 6.17,
+    "mount_height_mm": 13,
+    "focus": "manual; current focus and effective optical center not inferred from nominal dimensions",
+    "sensor_active_size_mm": [7.712, 4.352],
+    "pixel_pitch_um": [2.0, 2.0],
+    "nominal_hvd_fov_deg": [86.7, 48.8, 99.5],
+    "nominal_specs_do_not_replace_calibrated_K_D": true
+  },
+  "operator_installation_estimate": {
+    "along_motion_toward_pivot_mm": 25,
+    "status": "rough estimate, not resolved by CAD until hardware and orientation are registered"
+  },
+  "qualification": {
+    "camera_to_assembly_rotation": null,
+    "projection_center_in_assembly_mm": null,
+    "effective_emitter_center_in_assembly_mm": null,
+    "emitter_extent_mm": null,
+    "glint_to_center_qualified": false
+  }
+}

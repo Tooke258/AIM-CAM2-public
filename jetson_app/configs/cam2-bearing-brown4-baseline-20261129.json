@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "synthetic_only": false,
+  "geometry_id": null,
+  "camera": {
+    "image_size": [
+      1920,
+      1080
+    ],
+    "matrix": [
+      [
+        1255.936573334267,
+        0.0,
+        966.6384627736436
+      ],
+      [
+        0.0,
+        1251.760533238221,
+        609.558939113243
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion_model": "brown_conrady",
+    "distortion": [
+      -0.3152136869540917,
+      0.11042457111709951,
+      -0.0008831657981206225,
+      9.821341846206134e-05,
+      0.0
+    ]
+  },
+  "rail": {
+    "pivot_camera_m": null,
+    "axis_at_zero_camera": null,
+    "pitch_axis_camera": null,
+    "ball_center_offset_at_zero_camera_m": null,
+    "s_limits_m": null,
+    "pitch_source": "samples",
+    "fixed_pitch_rad": null
+  },
+  "qualification": {
+    "intrinsics_calibrated": false,
+    "installation_calibrated": false,
+    "center_projection_qualified": false,
+    "pitch_reference_calibrated": false,
+    "frame_pitch_timing_calibrated": false
+  },
+  "gates": {
+    "min_ray_line_sin": 0.1,
+    "max_ray_line_distance_m": 0.002,
+    "max_reprojection_error_px": 2.0,
+    "max_pitch_age_ns": 20000000
+  },
+  "notes": "User-selected current-focus 1920x1080 camera-App reference baseline. Focus changed since older sessions. Raw full-frame pixels only; deployment mode equivalence, absolute angle accuracy and ball-center projection remain unqualified.",
+  "candidate_only": true,
+  "purpose": "user_selected_intrinsics_reference_baseline",
+  "candidate_calibration": {
+    "model": "brown4",
+    "image_size": [
+      1920,
+      1080
+    ],
+    "held_out_corner_reprojection": {
+      "corners": 140,
+      "rms_px": 0.9189906120300293,
+      "median_px": 0.6557544469833374,
+      "p95_px": 1.7661216259002686,
+      "max_px": 2.6376900672912598
+    },
+    "independent_metric_truth": false,
+    "continuous_domain_validation_available": false,
+    "center_projection_qualified": false,
+    "source_report_sha256": "f1e78398ac5277261a40b6f6583fc208c7d335d4c882955a463ee769751140ba"
+  },
+  "intrinsics_baseline": {
+    "id": "cam2-sc850sl-screen-brown4-20261129-v1",
+    "selection_date": "2026-11-29",
+    "user_selected": true,
+    "optics_state": "Focus fixed during displayed-target video 1.mp4; different from paper video 0.mp4",
+    "source_video_sha256": "6c7573aa699616157336927a9b4023582f18856fbaf65a9ff51199424c7793fc",
+    "camera_mode": "1920x1080 camera-App video; no claim of SDK/hardware-crop equivalence",
+    "absolute_angle_accuracy_qualified": false
+  }
+}

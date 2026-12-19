@@ -1,0 +1,4767 @@
+{
+  "schema": "aim-public-source-snapshot-v1",
+  "date": "2026-12-19",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 116,
+      "sha256": "19848b15676bb58a5452c8d24214bbba241b6a7127aef785e63666c5cda0d327"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 721,
+      "sha256": "49ba9992ec18ad03c192fccce412a58b9d618e6ff4c67663b978f4ab9de0c673"
+    },
+    {
+      "path": "BASELINE.md",
+      "bytes": 6292,
+      "sha256": "9411b95f4b73b752c5330ed9a776cb43b308fa51c152788bc530078dcd05953e"
+    },
+    {
+      "path": "PUBLICATION.md",
+      "bytes": 1882,
+      "sha256": "c45171ebec7f9062e9597991e959d8a33c069c13f23d6089722ff747f30b72c7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2902,
+      "sha256": "585aadb4e381bf7bbbbd73801e150fc22ca1a830e8c30e7068e9fa1f5eab60eb"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 994,
+      "sha256": "dcdab54b2f8e79e1f88b671d0d97ec50ec8574adb62bbb234c372ec393955c13"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 1526,
+      "sha256": "b1443c677eef1c124878360708bef4881cdafd3afbc4ef3bd5a0362e3e4f0e02"
+    },
+    {
+      "path": "jetson_app/.gitignore",
+      "bytes": 19,
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+    },
+    {
+      "path": "jetson_app/API.md",
+      "bytes": 7024,
+      "sha256": "abb5f611a4d62d605d540b142a1161e4eb94cb99d092f85f5b23e2c741391f08"
+    },
+    {
+      "path": "jetson_app/README.md",
+      "bytes": 10336,
+      "sha256": "8ba50c954423dc707803a5b05c8454140417f368f58f79dd581c95aa52a120b2"
+    },
+    {
+      "path": "jetson_app/app.py",
+      "bytes": 4970,
+      "sha256": "3dd7f171826a608c594e0020cdc12aeb6df795eb74b8b3063d3436cc34732ac7"
+    },
+    {
+      "path": "jetson_app/bootstrap.py",
+      "bytes": 114,
+      "sha256": "4109919f7c245b9395daf761dc2565887c89dd5cf2124788dccf01874ffeca80"
+    },
+    {
+      "path": "jetson_app/configs/cam2-bearing-brown4-baseline-20261129.json",
+      "bytes": 2568,
+      "sha256": "eb49cd3031395e27d2e5f6c136693001fd1460fdf90259beba27a0815ef282c7"
+    },
+    {
+      "path": "jetson_app/configs/cam2-light-camera-official-reference-20261204.json",
+      "bytes": 2350,
+      "sha256": "27e9c983dcbc94f51a162ed890d42a0bb0f9e2af35018fc8e371492bab18daf7"
+    },
+    {
+      "path": "jetson_app/configs/cboard-horizontal-reference-20261203.json",
+      "bytes": 1730,
+      "sha256": "f85e89b048c1439aacf9e0f623e92876131c9b65103a689344d8f5e8a6272ca2"
+    },
+    {
+      "path": "jetson_app/configs/jetson-environment.json",
+      "bytes": 497,
+      "sha256": "9a3c701a00883beaf275881818ab35e710951c7ed7412796fface2c9024bbd59"
+    },
+    {
+      "path": "jetson_app/configs/tv-aim-rig-v1-coarse-20261202.json",
+      "bytes": 6025,
+      "sha256": "66f0a1f87d8c865c939f2ffb980a3f4a30923d33e1864dc6dfadccc17fc14dcb"
+    },
+    {
+      "path": "jetson_app/configs/tv-aim-static-candidate-20261203.json",
+      "bytes": 1125,
+      "sha256": "1a0b3ffc7b1a211b5730b598ed726271fdebe95956cfc4a2ed6f8fa84fb8af59"
+    },
+    {
+      "path": "jetson_app/controller.py",
+      "bytes": 7585,
+      "sha256": "9dbb658c25348a74a30b58c6af5e887aa48c73d7b2149f9ebb063e221c40b6cc"
+    },
+    {
+      "path": "jetson_app/fixtures/bearing-grid.json",
+      "bytes": 66387,
+      "sha256": "d399364455f243b6223f7c15db72f0951faa02928e023cb99c76f8bb2a0991bc"
+    },
+    {
+      "path": "jetson_app/fixtures/geometry-grid.json",
+      "bytes": 19985,
+      "sha256": "cc2668618d70817aeb2c285cb5c01ded04e5f56a9233d5fa6b73d995675e00ee"
+    },
+    {
+      "path": "jetson_app/fixtures/observations.json",
+      "bytes": 12203,
+      "sha256": "6ea860a7929ae524fe54a37f220cd34d6d66136773c8abfc6b7c46e540b5e4ca"
+    },
+    {
+      "path": "jetson_app/install.py",
+      "bytes": 2274,
+      "sha256": "1b00cbc6c28a722d350846923a78f48b879fce9df464da83bf1807a76a9e0b4c"
+    },
+    {
+      "path": "jetson_app/math_core.py",
+      "bytes": 6370,
+      "sha256": "dc47d28f5dd6359fe38b4a959afeb1c67e8567ac6b76f4090f783c11a0c662d8"
+    },
+    {
+      "path": "jetson_app/run-demo.cmd",
+      "bytes": 44,
+      "sha256": "d3117a9c7da5c43a63ba68eb6f109e2d566624178a42742de2e138b6cd0a54ee"
+    },
+    {
+      "path": "jetson_app/service.py",
+      "bytes": 20475,
+      "sha256": "92725165eb00d399f503da2b929d34687acf99642cd287ce9194f1e2d53e6784"
+    },
+    {
+      "path": "jetson_app/settings.json",
+      "bytes": 613,
+      "sha256": "3d06dc9729a7d8a3b11cb89931197f5048f1eabbe2aa29d81e9e364bd378b375"
+    },
+    {
+      "path": "jetson_app/simulator.py",
+      "bytes": 3954,
+      "sha256": "a915b172aefb02b97deb0f6cef6b37cb93f50920642f3520ab70b39616502663"
+    },
+    {
+      "path": "jetson_app/static/icon.svg",
+      "bytes": 372,
+      "sha256": "821f37892220a11239581c0fc545f3318861d2639ac9ebe05f5a481c12dfb2bc"
+    },
+    {
+      "path": "jetson_app/static/index.html",
+      "bytes": 9349,
+      "sha256": "359828c4c8fd4ecd683984ecefa35037c25bb8dc88bfa9c325e47d30803310e2"
+    },
+    {
+      "path": "jetson_app/tests/test_app.py",
+      "bytes": 11305,
+      "sha256": "6a3fb424324adb114d237e8e0772275f2799f17cf62fc78080b9fc83cd225bfb"
+    },
+    {
+      "path": "jetson_app/tests/test_linux_serial.py",
+      "bytes": 1984,
+      "sha256": "162f90f23f4e0c663815e1ed949ba060fd93daf7c18eb5af2e0657767e8b00d1"
+    },
+    {
+      "path": "jetson_app/tests/test_velocity.py",
+      "bytes": 7895,
+      "sha256": "952f96c8e70155e80ec2b046528e3fe1d12b317b804e8d783119ad7411255251"
+    },
+    {
+      "path": "jetson_app/velocity.py",
+      "bytes": 9281,
+      "sha256": "8cb5c9f3dccd8dbd05f82e416dde6b57a4bf27ef8cbf9751b81ea93f1a1424ec"
+    },
+    {
+      "path": "jetson_app/vendor/controller_pitch_reference.py",
+      "bytes": 2160,
+      "sha256": "59e7d58ce57863974e11224d4d6216ab3702290a40ab0724a099e006eb784fda"
+    },
+    {
+      "path": "jetson_app/vendor/glint_result_protocol.py",
+      "bytes": 7429,
+      "sha256": "e4cc92a7b7bd16fe33103e75621eed3b99dff1387d0e284d48f7749884d5a680"
+    },
+    {
+      "path": "jetson_app/vendor/receive_glint_results.py",
+      "bytes": 5834,
+      "sha256": "591fcf2b1c2f7a047699ca456eca8d86c25db9fe914fd95d5ebf7c0816543ff9"
+    },
+    {
+      "path": "jetson_app/vendor/receive_glint_service.py",
+      "bytes": 6916,
+      "sha256": "76917e2ac7f2a2405f7728cc507e45394466c68dbbacc58936d377d7d16c57e7"
+    },
+    {
+      "path": "jetson_app/vendor/result_receiver_runtime.py",
+      "bytes": 13582,
+      "sha256": "b55bc2a9275a16e6233ae9ea0e923434939a60b7925d65ecd2d306fe772c0e3f"
+    },
+    {
+      "path": "jetson_app/vendor/rig_observation_joiner.py",
+      "bytes": 3787,
+      "sha256": "dbbae48bc13c94d6cb560f9fda92485a4ca48d412a437a34a72ff9088c95b9e7"
+    },
+    {
+      "path": "jetson_app/vendor/rig_result_processor.py",
+      "bytes": 5366,
+      "sha256": "958ff2d2785324a9d771c8518796c774177b1706c1581ff6a7772cd240e2df8a"
+    },
+    {
+      "path": "jetson_app/verify_offline.py",
+      "bytes": 3666,
+      "sha256": "b0b30c372dd314c2d1719d0e4a9ec1aa7d7f6e502739a757dd4d0cab7c4b588f"
+    },
+    {
+      "path": "jetson_app/version.py",
+      "bytes": 22,
+      "sha256": "e40a68c5e1258b7fda6182c9c618d342b03eef4aecfa886b21aee840ace8061a"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 105,
+      "sha256": "c989c61207cfceb58fbd272b0ad2d6d6eb51f5cb41e5851059f335fb7e22e16e"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 226,
+      "sha256": "11ceb60d7e2f3efa10c81eefdd1932b8d157f59541b1b1cd29ef365f6a3bf9b1"
+    },
+    {
+      "path": "scripts/replay-baseline.ps1",
+      "bytes": 1250,
+      "sha256": "882d40e92309c2af37a567434096c7266d1ac4f8ff959502ed44369a4ba4d98c"
+    },
+    {
+      "path": "scripts/replay-glint-pc.ps1",
+      "bytes": 1432,
+      "sha256": "a355ce8083308baed750a0562fbf1999b1029e150cd4819ac5e575860e57bcf4"
+    },
+    {
+      "path": "scripts/verify-artifacts.py",
+      "bytes": 865,
+      "sha256": "e0d437092b934e294979291e7a1951e69bb8e500a7b263f48467124f732c1998"
+    },
+    {
+      "path": "v2/CMakeLists.txt",
+      "bytes": 6021,
+      "sha256": "a2f93eb680653e0e54fd267ce58b6ed476ce538ebc74927daa1b4596aae4eb29"
+    },
+    {
+      "path": "v2/README.md",
+      "bytes": 15118,
+      "sha256": "f0bce08b173f3b37d2dd8ce1e960f5e02528108822426fc3fff4402cbba4f426"
+    },
+    {
+      "path": "v2/build.ps1",
+      "bytes": 505,
+      "sha256": "91b2fbeeaf9ace4c7ff541bd81f8e4476d3b71955221166cbf0d3efad14cec60"
+    },
+    {
+      "path": "v2/calibration_baselines/cam2-sc850sl-screen-brown4-20261129-v1/README.md",
+      "bytes": 2635,
+      "sha256": "9fc21da7fb0cff7258759dcbd97870eb5c07027a9f1983ccce40a5554fcff903"
+    },
+    {
+      "path": "v2/calibration_baselines/cam2-sc850sl-screen-brown4-20261129-v1/baseline.json",
+      "bytes": 2071,
+      "sha256": "7683bbc426b6c12ba560e131b8c56667781c47f33b5bc88eee631a9226fc241c"
+    },
+    {
+      "path": "v2/calibration_baselines/cam2-sc850sl-screen-brown4-20261129-v1/bearing-config.json",
+      "bytes": 2568,
+      "sha256": "eb49cd3031395e27d2e5f6c136693001fd1460fdf90259beba27a0815ef282c7"
+    },
+    {
+      "path": "v2/calibration_baselines/cam2-sc850sl-screen-brown4-20261129-v1/fit-report.json",
+      "bytes": 161861,
+      "sha256": "a92f2a2e3e9d68d731c70175e62a70770761c3a50d0ca295700f03d5469aa5ef"
+    },
+    {
+      "path": "v2/calibration_baselines/cam2-sc850sl-screen-brown4-20261129-v1/intrinsics.yaml",
+      "bytes": 473,
+      "sha256": "14c562b52bd128a865175c643d12830e15d0b11ddb8004020050360b5f06598e"
+    },
+    {
+      "path": "v2/configs/bearing-track-pitch45-synthetic.json",
+      "bytes": 1126,
+      "sha256": "02403f0141643c7d6d76c2f1ebf68e9756415d95f4760ee9bf9491abc5b866fc"
+    },
+    {
+      "path": "v2/configs/bearing-track-pitch45-zindex-synthetic.json",
+      "bytes": 1281,
+      "sha256": "ed4cd9354561e4101ab4c2e14b6b3f1bba31bb62fc0da5ee6caf5f213fc2cf32"
+    },
+    {
+      "path": "v2/configs/cam2-angle-reference-topdown-horizontal.json",
+      "bytes": 786,
+      "sha256": "f3697024e53af48a12c791ae33b0020d6cdc5d660bc9ac23b1edc7620bbb5f0c"
+    },
+    {
+      "path": "v2/configs/cam2-bearing-brown4-baseline-20261129.json",
+      "bytes": 2568,
+      "sha256": "eb49cd3031395e27d2e5f6c136693001fd1460fdf90259beba27a0815ef282c7"
+    },
+    {
+      "path": "v2/configs/cam2-bearing-brown4-candidate-20261119.json",
+      "bytes": 1959,
+      "sha256": "a739bfbe92467cda8e6e57e958298a1b1698b8393eb78bb64b085dffd3bd0170"
+    },
+    {
+      "path": "v2/configs/cam2-bearing-hfov86p7-1080p-assumed.json",
+      "bytes": 2018,
+      "sha256": "010c1fd9f0f5a0a527d17edc2ed357bb9bf707ba44300703b0f00a598a43feb0"
+    },
+    {
+      "path": "v2/configs/cam2-bearing-output-pending.json",
+      "bytes": 468,
+      "sha256": "67835c0ad024ca0c995bbffc00f9d62a4530e21c42ec54c46660d8af97e9722e"
+    },
+    {
+      "path": "v2/configs/cam2-body-light-geometry-pending.json",
+      "bytes": 1697,
+      "sha256": "d1b7e78ed1c7e1f8b5826fe6577d270e423adf3e73b52043ddd16a1976006462"
+    },
+    {
+      "path": "v2/configs/cam2-body-light-yolo-roi-candidate-20261121.json",
+      "bytes": 1577,
+      "sha256": "ecdb440e2faeb6d6f6d9219b273700cc9421ed21c4b51886d3068d537f20b4ca"
+    },
+    {
+      "path": "v2/configs/cam2-checkerboard-24mm.json",
+      "bytes": 1853,
+      "sha256": "6ce4a7ef0de80fe0f2110212d44de6c68f07524705212be459308ecf338f3c81"
+    },
+    {
+      "path": "v2/configs/cam2-direct-yolo-experimental-20261203.json",
+      "bytes": 403,
+      "sha256": "c0acd627e863bf6c310371b2c7b52d5a3ed612a6b403bb81e5920b3fb06c792b"
+    },
+    {
+      "path": "v2/configs/cam2-dynamic-capture-context-pending.json",
+      "bytes": 154,
+      "sha256": "77a35b5d07af062b6bc3e9eb7334ea1ceac8172a80bac8b6d0e67367afb4016a"
+    },
+    {
+      "path": "v2/configs/cam2-dynamic-scale-pending.json",
+      "bytes": 1101,
+      "sha256": "a73f9c8b8d1e14e7e96798cfe7a5d78374c1adde1e550b5ed0550432de0c69c5"
+    },
+    {
+      "path": "v2/configs/cam2-dynamic-spatial-pending.json",
+      "bytes": 1150,
+      "sha256": "b7c78586e5ac8be77c42c89013f81633484ae4ab81c2e0378253bec0dd0de542"
+    },
+    {
+      "path": "v2/configs/cam2-installation-20261202.json",
+      "bytes": 1194,
+      "sha256": "3269c9026960459d3f57a762680e76c8b868959f5a7ca5b1b0cbc2f5c723710e"
+    },
+    {
+      "path": "v2/configs/cam2-light-camera-official-reference-20261204.json",
+      "bytes": 2350,
+      "sha256": "27e9c983dcbc94f51a162ed890d42a0bb0f9e2af35018fc8e371492bab18daf7"
+    },
+    {
+      "path": "v2/configs/cam2-motion-long-profile-20261203.json",
+      "bytes": 1654,
+      "sha256": "e2bb68e01afc7ad36a3448f08705cfc59c0e8e5ecc5f3022aba5e1f2d67ac8c2"
+    },
+    {
+      "path": "v2/configs/cam2-native30-cpu1-baseline-20261204.json",
+      "bytes": 4742,
+      "sha256": "98e1942deccc0eaa29b8033be4d007f3c55ed0d70c2924861c5852a42eb6e586"
+    },
+    {
+      "path": "v2/configs/cam2-native60-cpu1-baseline-20261204.json",
+      "bytes": 4629,
+      "sha256": "56bfe53578b67f199ab362701c622867ef822c2d143240c01e8a54db97739542"
+    },
+    {
+      "path": "v2/configs/cam2-native60-lowisp1x-20261206.json",
+      "bytes": 4734,
+      "sha256": "96642dbca6792bf1299d7904a2e250f6b84b9032694f8f1022d8a1d790e457cd"
+    },
+    {
+      "path": "v2/configs/cam2-output-runtime-candidate-20261203.json",
+      "bytes": 1707,
+      "sha256": "2382ce2cb7fabddf67a07f9299d305bbba6db0a29e72314b883671b0a84cc209"
+    },
+    {
+      "path": "v2/configs/cam2-parallel-transport-profile-20261203.json",
+      "bytes": 1055,
+      "sha256": "0759277996b7077cb95f00b9e588ee2a97275e47ca4a324729af82c2c0d04cf0"
+    },
+    {
+      "path": "v2/configs/cam2-white-10mm-scale-pending.json",
+      "bytes": 1678,
+      "sha256": "910ecfa57cbaaee8e2d838b59be48ceb2c3a5ec0d19d3ab284287986385bc322"
+    },
+    {
+      "path": "v2/configs/cam2-white-10mm-spatial-pending.json",
+      "bytes": 2188,
+      "sha256": "3b74489eaa41cd16d1deab7c3f2440fce661678f5c76a74fe482008afed72da2"
+    },
+    {
+      "path": "v2/configs/cboard-cam2-installation-worksheet-20261202.json",
+      "bytes": 3528,
+      "sha256": "d9a8f19bf71e6f3b094876d7faf2fafc7c56a9528453add9f755c80fbecf4e56"
+    },
+    {
+      "path": "v2/configs/cboard-control-baseline-20261202.json",
+      "bytes": 2985,
+      "sha256": "7c59a78a720d1a900f7750aa32e532ce55107e6e8d842994b272cc18fb0d4cda"
+    },
+    {
+      "path": "v2/configs/cboard-horizontal-reference-20261203.json",
+      "bytes": 1730,
+      "sha256": "f85e89b048c1439aacf9e0f623e92876131c9b65103a689344d8f5e8a6272ca2"
+    },
+    {
+      "path": "v2/configs/cboard-park-reference-20261204.json",
+      "bytes": 2297,
+      "sha256": "ee7c2daa64b7032a8fdc5c8658e9def6fa6774560cd1f86e5d9ccc6cb0054345"
+    },
+    {
+      "path": "v2/configs/cboard-polling-candidate-20261204.json",
+      "bytes": 792,
+      "sha256": "cdfc114b2e27d09b53812d164d1dffece6f25c3d5bbfcacbb44c9879448335ba"
+    },
+    {
+      "path": "v2/configs/hardware-e6b2-1000pr.json",
+      "bytes": 1012,
+      "sha256": "6e217774a2fc72cb857015b1410a0a49f62bbc9321af11327d711063d6a0c786"
+    },
+    {
+      "path": "v2/configs/jetson-environment.json",
+      "bytes": 497,
+      "sha256": "9a3c701a00883beaf275881818ab35e710951c7ed7412796fface2c9024bbd59"
+    },
+    {
+      "path": "v2/configs/kinematics-placeholder-800x600.json",
+      "bytes": 594,
+      "sha256": "c0f6f39b928d11f88b464b18b7da34b3dfa2b1f2f260ecba86364eed474be770"
+    },
+    {
+      "path": "v2/configs/lens-reference-sc850sl.json",
+      "bytes": 1065,
+      "sha256": "044a1a2df2100bec283684195b3d568a8df6f0487bacda3a782fb13ebd5d9f18"
+    },
+    {
+      "path": "v2/configs/lens-reference.json",
+      "bytes": 759,
+      "sha256": "eede1c5098d03a5cb3b6d7b64ddb0bfcb40d702f5bb289da7aeba38104815902"
+    },
+    {
+      "path": "v2/configs/rail-spatial-synthetic-example.json",
+      "bytes": 1105,
+      "sha256": "5a18550d2991860de9739b1eaa4082fac63c59f03e2e1aff116d7918e985cf0a"
+    },
+    {
+      "path": "v2/configs/sphere-synthetic-dfov60-camera-xyz.json",
+      "bytes": 817,
+      "sha256": "786258f0fc8f780fc05c8fbc7bd07d1c372c4360a2321417dc6337910b40b30b"
+    },
+    {
+      "path": "v2/configs/sphere-synthetic-dfov60.json",
+      "bytes": 709,
+      "sha256": "25c59109e62bdbc0865333eb9a5bac5aa27122ebd595ef00d1d5c979ef4129f4"
+    },
+    {
+      "path": "v2/configs/sphere-synthetic-hfov60.json",
+      "bytes": 694,
+      "sha256": "6ef14bf6cb94eef2169f476fb50eb0bf023767dd14b25eb83f5852eee37fccff"
+    },
+    {
+      "path": "v2/configs/timing-ov2640-example.json",
+      "bytes": 242,
+      "sha256": "ceea293c487a894daeec34406834cc65bf1c9c99d83e4b156eb341869cf8dac0"
+    },
+    {
+      "path": "v2/configs/timing-synthetic-30fps.json",
+      "bytes": 234,
+      "sha256": "51c230c8eee2bf3dbc7a27a1bb4483e356931c69e47dcd743ff77fd6bfdd898e"
+    },
+    {
+      "path": "v2/configs/tv-aim-rig-v1-coarse-20261202.json",
+      "bytes": 6025,
+      "sha256": "66f0a1f87d8c865c939f2ffb980a3f4a30923d33e1864dc6dfadccc17fc14dcb"
+    },
+    {
+      "path": "v2/configs/tv-aim-static-candidate-20261203.json",
+      "bytes": 1125,
+      "sha256": "1a0b3ffc7b1a211b5730b598ed726271fdebe95956cfc4a2ed6f8fa84fb8af59"
+    },
+    {
+      "path": "v2/docs/ACTIVE_GLINT_BASELINE_20261129.md",
+      "bytes": 2449,
+      "sha256": "3ccd70d7a89bd04daeaec6b111e91bbad7c87dba6fb13abe18b59363cc88c657"
+    },
+    {
+      "path": "v2/docs/ACTIVE_GLINT_CONSTRAINTS.md",
+      "bytes": 5044,
+      "sha256": "1393d49982851c2518bda050021336f13c88a7e5af16db0361af839cfa606703"
+    },
+    {
+      "path": "v2/docs/ACTIVE_GLINT_LOCALIZATION.md",
+      "bytes": 13471,
+      "sha256": "d270789d0ad8acd4f7e3e1067da9de8a78bfdaf752fe9971fe2b10ef605272ce"
+    },
+    {
+      "path": "v2/docs/ACTIVE_GLINT_RESULTS.json",
+      "bytes": 127920,
+      "sha256": "056fc56bae40a16b44e90b027f27dd6704705937e408082d13d461946d2d8a5a"
+    },
+    {
+      "path": "v2/docs/ACTIVE_GLINT_VERIFICATION.json",
+      "bytes": 1883,
+      "sha256": "2d5ed966af44eab074df09e2d8b27cc2df447ae87653dc1fa30991c9085a99a0"
+    },
+    {
+      "path": "v2/docs/BEARING_TRACK_KINEMATICS.md",
+      "bytes": 5956,
+      "sha256": "64302138730d4d3cf88a63f4fbd39923c1ff1fb2285708f10794afde25a25230"
+    },
+    {
+      "path": "v2/docs/BEARING_TRACK_VERIFICATION.json",
+      "bytes": 565,
+      "sha256": "91be69c45986deb8cf4e3179eb4fb3597dbd7783386bbbf1644b31d17a320caf"
+    },
+    {
+      "path": "v2/docs/BLENDER_TESTING.md",
+      "bytes": 7234,
+      "sha256": "40d119f0354b3c5fef39cafd03982759f10a325a733dee79b9bf45467b5f13cb"
+    },
+    {
+      "path": "v2/docs/CAM2_30FPS_BASELINE_20261122.md",
+      "bytes": 9423,
+      "sha256": "cf555927c3e9e07f8959bd6b61739747d2b704b93165bc376f115d9257360241"
+    },
+    {
+      "path": "v2/docs/CAM2_60FPS_TEST_PLAN.md",
+      "bytes": 4692,
+      "sha256": "483126f9fa2bf026257da5cd3933210c5c3136e3bcf8c1369ad7b322406c9690"
+    },
+    {
+      "path": "v2/docs/CAM2_60FPS_THROUGHPUT_20261201.md",
+      "bytes": 10273,
+      "sha256": "634f6df6143256be15abfdbafa4b38b86afa021753c60575ca4f4f5bec6d8340"
+    },
+    {
+      "path": "v2/docs/CAM2_AIISP_AB_20261122.md",
+      "bytes": 6814,
+      "sha256": "0da6f204d8d44757d6b9cd1c555f405aaff07d206f4d596e56d5252d143c3dea"
+    },
+    {
+      "path": "v2/docs/CAM2_ANGLE_REFERENCE_TOPDOWN_20261119.md",
+      "bytes": 5941,
+      "sha256": "dc1087cca2cd606d1696b1683bb7590acfa3f899e63d3119146b36ea15a1d578"
+    },
+    {
+      "path": "v2/docs/CAM2_APP_60HZ_600S_20261204.md",
+      "bytes": 8738,
+      "sha256": "9c905cba21bf7591b9d9bb674539627f6729668f145df69c566e755e1af7c10d"
+    },
+    {
+      "path": "v2/docs/CAM2_APP_V031_20261206.md",
+      "bytes": 3314,
+      "sha256": "6a810bec0c0a794da6a1afc33ff3d15c66b41ae4cf38f2437b17396881367da6"
+    },
+    {
+      "path": "v2/docs/CAM2_APP_V032_20261206.md",
+      "bytes": 9880,
+      "sha256": "4e0f8c7d04140b4913e15b933f1dc71b85b17ccff1f3b648a4fc715d0a3a3ebf"
+    },
+    {
+      "path": "v2/docs/CAM2_ARUCO_INTRINSICS_CANDIDATE_20261129.md",
+      "bytes": 7585,
+      "sha256": "bdc4ace719ea5711e388c23651cb0ccb2b012498ce97328a5ae01dca12d193fc"
+    },
+    {
+      "path": "v2/docs/CAM2_ARUCO_VIDEO_INTAKE_20261129.md",
+      "bytes": 3414,
+      "sha256": "9d790eb0420179c23ae66568de97432d20e64e02e87db2fc99972f07e1f8d097"
+    },
+    {
+      "path": "v2/docs/CAM2_ASYNC_NPU_BRANCH_20261202.md",
+      "bytes": 10932,
+      "sha256": "fbbe2b3e1faa179cb2c7a381b75a4925dd37d1fa37d8a9a869e85e3a1a900bed"
+    },
+    {
+      "path": "v2/docs/CAM2_BALANCED_PIPELINE_20261120.md",
+      "bytes": 10463,
+      "sha256": "82abe9a55fedf7e52f92f85340befecf73c36bc03890b72665907bbf02e6568b"
+    },
+    {
+      "path": "v2/docs/CAM2_BEARING_INTRINSICS_20261119.md",
+      "bytes": 5113,
+      "sha256": "3eabe11d5cac0a2da2bc7752a690190de99ae33108513f00f666097bfa1d21bf"
+    },
+    {
+      "path": "v2/docs/CAM2_BEARING_OUTPUT_CONTRACT_20261119.md",
+      "bytes": 5485,
+      "sha256": "e56b68c7333188695f94d3362c21bff07dfa5317dadad76c02b857d4fba9aa36"
+    },
+    {
+      "path": "v2/docs/CAM2_BEARING_POSITION_SENSITIVITY_20261129.md",
+      "bytes": 5222,
+      "sha256": "317ee448a472c2e3e3cdbe6fde75e96fbec329281e4d5a43bc14b994016d30ab"
+    },
+    {
+      "path": "v2/docs/CAM2_BLACK_WHITE_TROUGH_20261118.md",
+      "bytes": 12388,
+      "sha256": "13b19a1281052af7facae05b6238c12ba97ea2aa45982136e308cf64102c880d"
+    },
+    {
+      "path": "v2/docs/CAM2_BOARD_STARTUP_AUDIT_20261206.md",
+      "bytes": 5959,
+      "sha256": "3c0caa27300994abcfba3c37714671f7f93a49db369a312e7e4d9d55af9c717e"
+    },
+    {
+      "path": "v2/docs/CAM2_BODY_LIGHT_BATCH_RUNTIME_20261121.md",
+      "bytes": 9561,
+      "sha256": "21922a7671896121b25a944153ddff45d4ef11c8033f463c7fb22517e5e71cdc"
+    },
+    {
+      "path": "v2/docs/CAM2_BODY_LIGHT_OFFSET_20261129.md",
+      "bytes": 5018,
+      "sha256": "34d513a9bf9d43bdf3ddcbdc093c7f42f38fc3d2f6ec5af86fa97d5a333a0e46"
+    },
+    {
+      "path": "v2/docs/CAM2_BODY_LIGHT_ZOOM_20261121.md",
+      "bytes": 7023,
+      "sha256": "57b0be64fcd75572eb63ddf6831cc63b3ad957278429037d0e6599327908784f"
+    },
+    {
+      "path": "v2/docs/CAM2_BOUNDARY_FAMILY_20261118.md",
+      "bytes": 9057,
+      "sha256": "75408942ade959ce6274b4230db8d837203509520f13d876e65617733eb15b9d"
+    },
+    {
+      "path": "v2/docs/CAM2_BOUNDARY_IDENTITY_AUDIT_20261120.md",
+      "bytes": 9166,
+      "sha256": "bd8efea39f58037d4ef76bfe2fd4798c56d373d95b494a6a2842f719af11c1fe"
+    },
+    {
+      "path": "v2/docs/CAM2_BOUNDARY_RECOVERY_20261118.md",
+      "bytes": 11033,
+      "sha256": "5b444494387a220c11eef71972a63f338d8e1fca2917be86d429f84638b62816"
+    },
+    {
+      "path": "v2/docs/CAM2_CALIBRATION_RESIDUAL_AUDIT_20261119.md",
+      "bytes": 3867,
+      "sha256": "cc03615305cc6f14dbc274973b88078f5ac0602d97df4ea700405a93d9e60b29"
+    },
+    {
+      "path": "v2/docs/CAM2_CAMERA_GAP_DIAGNOSIS_20261203.md",
+      "bytes": 9592,
+      "sha256": "0cbcb8df5d93f8116daa5303fc1e5916ca86eed4af8715f0ff76055c20dea7a3"
+    },
+    {
+      "path": "v2/docs/CAM2_CENTER_POLISH_20261119.md",
+      "bytes": 8617,
+      "sha256": "4720a5899c590cd88c234d6269b3c08fb478e7597fe9953a8b2a40ee102625ea"
+    },
+    {
+      "path": "v2/docs/CAM2_COARSE_ASSOCIATION_F651_20261119.md",
+      "bytes": 8560,
+      "sha256": "7e39959ff8e18a58d5dd5ebc3e7054ebb60b6a1bd4546346333cf021a2b0dea9"
+    },
+    {
+      "path": "v2/docs/CAM2_COLOR_ANCHOR_SYNTHETIC_20261120.md",
+      "bytes": 9427,
+      "sha256": "814dd50b8bbd0dd965152966b4cb03825e36b9015613a97e800d53408be2d2f4"
+    },
+    {
+      "path": "v2/docs/CAM2_COMPARISON_VIDEOS_20261118.md",
+      "bytes": 1865,
+      "sha256": "c1c637afa3a77c05ef1c9b2d788202efc52c24e35c368b67f0191cf1bb4b4ea7"
+    },
+    {
+      "path": "v2/docs/CAM2_COMPONENT_PREFILTER_20261203.md",
+      "bytes": 3978,
+      "sha256": "f35960222d362c63a75839f6694b7424f0a480169661de08d45969b9279b5535"
+    },
+    {
+      "path": "v2/docs/CAM2_CONFIGURABLE_ROI_20261126.md",
+      "bytes": 4874,
+      "sha256": "37e7d238ab6ca3b87db718df4ba7b948cc571952e0aff5a21f0de36925fbd4b3"
+    },
+    {
+      "path": "v2/docs/CAM2_CONTINUOUS_20261122.md",
+      "bytes": 8427,
+      "sha256": "6063eae589878446774092d52030a314e2803f7ff1a7eb0d1715ae6499c5d1da"
+    },
+    {
+      "path": "v2/docs/CAM2_CYCLE_GC_20261122.md",
+      "bytes": 8896,
+      "sha256": "00cd3a1df6c4affe0d6695f8a0de1877347bb4d9f0120a933e12565dd672333d"
+    },
+    {
+      "path": "v2/docs/CAM2_DARK_USB_20261126.md",
+      "bytes": 10195,
+      "sha256": "1b0b814d030b7d1930b2449dba96a6acea843cfbc6052aa44f5c54250999db33"
+    },
+    {
+      "path": "v2/docs/CAM2_DEBUGGING_COOKBOOK_20261211.md",
+      "bytes": 35619,
+      "sha256": "742a702c20ff632e26d29e2542de5cfd2b8ef1451373cd22fe4b2c7c83f9ebea"
+    },
+    {
+      "path": "v2/docs/CAM2_DEFERRED_PREVIEW_20261122.md",
+      "bytes": 7406,
+      "sha256": "6c3943b7bf64e8ffab4ee854a7eb6baa6e69e250290d2616c5d948cf1f75046e"
+    },
+    {
+      "path": "v2/docs/CAM2_DIRECT_COMPONENTS_CPP_20261203.md",
+      "bytes": 7871,
+      "sha256": "23b0607857beaf8ab13d8006d03a3d0ce7d5efa599225dbf8da5f937cc34ad18"
+    },
+    {
+      "path": "v2/docs/CAM2_DIRECT_GLINT_PROTOTYPE_20261201.md",
+      "bytes": 7043,
+      "sha256": "14beaca0939fcb2be4ce3e0dd7de49d621deac7e81d7b84a104a41e0f2ce8ff0"
+    },
+    {
+      "path": "v2/docs/CAM2_DIRECT_PSEUDO_20261121.md",
+      "bytes": 8805,
+      "sha256": "4420717063f6b141f1d91e6be23951f96095bdde5d14ddc55225b2c94f202eef"
+    },
+    {
+      "path": "v2/docs/CAM2_DIRECT_WHITE_ARM_20261203.md",
+      "bytes": 5013,
+      "sha256": "8bc7f14e7ce16810fffe8115d9b079fb4166a2550892273eb57e00e9191d0e53"
+    },
+    {
+      "path": "v2/docs/CAM2_DIRECT_WHITE_NATIVE_20261203.md",
+      "bytes": 4125,
+      "sha256": "8130ca2d8071792636fdacb71dad7066f591373325105d93f31145f4d3f8297c"
+    },
+    {
+      "path": "v2/docs/CAM2_DIRECT_YOLO_TRIAL_20261203.md",
+      "bytes": 7442,
+      "sha256": "4246abe72d3ca2fd86193129fe4968cc17b52f6c1e738900e9b0a11b07bea5fd"
+    },
+    {
+      "path": "v2/docs/CAM2_DISTANCE_GLINT_20261121.md",
+      "bytes": 7324,
+      "sha256": "66b129add297452f7111728f0ce63890971f1b6c8c252358f60a5219be016113"
+    },
+    {
+      "path": "v2/docs/CAM2_DISTRIBUTED_ROI_20261120.md",
+      "bytes": 11965,
+      "sha256": "128770f4027de4c1f07d4cf566c317786c7791b43acb48987c6933adb49d7efb"
+    },
+    {
+      "path": "v2/docs/CAM2_DUAL_600S_20261204.md",
+      "bytes": 10981,
+      "sha256": "f93b370759d9c3499589f2ab1ebeb1fb82ac31ba4a41c200c80234cbcc322b45"
+    },
+    {
+      "path": "v2/docs/CAM2_DUAL_600S_PREFLIGHT_20261204.md",
+      "bytes": 4742,
+      "sha256": "d2258a561c5a786ccc2b24cc2a5f98a081ef3f8dd5706c970dcc35ba03c12aa0"
+    },
+    {
+      "path": "v2/docs/CAM2_DYNAMIC_FRAMEWORK_20261119.md",
+      "bytes": 8502,
+      "sha256": "1debe8dc18a422c026bf2c24a339387c4c37a606c2a81b0470f51d4054abcbf3"
+    },
+    {
+      "path": "v2/docs/CAM2_ENDPOINT_PAIR_20261204.md",
+      "bytes": 3245,
+      "sha256": "c343d9bd3fde7901f6d08860a4b6ca46bb52c219b85a7faa1942fe8cfcadd78f"
+    },
+    {
+      "path": "v2/docs/CAM2_ENDPOINT_REPEAT_20261203.md",
+      "bytes": 3478,
+      "sha256": "0991e13ca9a34e9c5a220f07c9ed8b319c815c23f2f8abe1798cd06f21853176"
+    },
+    {
+      "path": "v2/docs/CAM2_ENDPOINT_REVIEWED_20261119.md",
+      "bytes": 6889,
+      "sha256": "8925644c4a28dec5f9990a3c298ca489f5adf0ee270494f0f153f6bf7f992410"
+    },
+    {
+      "path": "v2/docs/CAM2_ETH0_DHCP_ABBA_20261126.md",
+      "bytes": 9825,
+      "sha256": "40f68b4f2adf43aae2e5195b174ba48e72c8ba6ca04473fa83638c6249ebb1ca"
+    },
+    {
+      "path": "v2/docs/CAM2_EXP2500_DYNAMIC_20261206.md",
+      "bytes": 6191,
+      "sha256": "8859375864010b926538f34bef86924885c91f173a600dc4072354805f168ad0"
+    },
+    {
+      "path": "v2/docs/CAM2_EXPOSURE_AB_20261206.md",
+      "bytes": 3707,
+      "sha256": "845257f7d2324823efa0e3687685f1827f8754e3f4c36dbdcea1ebe77535d3fc"
+    },
+    {
+      "path": "v2/docs/CAM2_EXPOSURE_OPTIONS_20261206.md",
+      "bytes": 3266,
+      "sha256": "20b558b9d736ad5e79d092f373f858305509ad364bee2997303272e06ee6929a"
+    },
+    {
+      "path": "v2/docs/CAM2_EXPOSURE_SCREEN_PROBE_20261202.md",
+      "bytes": 6592,
+      "sha256": "9dfd9e0c083df2026af563c70ca043eefcdb8c8d4cb4cb03d5278590da47784e"
+    },
+    {
+      "path": "v2/docs/CAM2_GAIN_READBACK_20261206.md",
+      "bytes": 4639,
+      "sha256": "3fe38546bea791b9bfebf62fd3ae83449fcf09fc74e7e9b12b97c16da619b1d7"
+    },
+    {
+      "path": "v2/docs/CAM2_GAIN_SEMANTICS_20261206.md",
+      "bytes": 3230,
+      "sha256": "51d98d8bdef18efaab34eae8d81f2f3182b5978663b36a86f010516357611ee0"
+    },
+    {
+      "path": "v2/docs/CAM2_GC_TAIL_OPT_20261122.md",
+      "bytes": 8940,
+      "sha256": "91a723ddda80cdb20db69114d078b6b17e366cce01196a31b5cdf573b43e8cde"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_APP_20261122.md",
+      "bytes": 4883,
+      "sha256": "230e312f1fcd9864ecc7225bfd36e536cbd61fa74f3ce0072526c6397d0f5f5a"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_BUFFER_OPT_20261121.md",
+      "bytes": 7095,
+      "sha256": "340c55972c1cca51a383cfcae6cdcb625b9a5866b9e3505da5c32a79681ed5e6"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_IDENTITY_20261123.md",
+      "bytes": 7750,
+      "sha256": "03381d4f437e8233cb27478c5710d16c83c795f4357f275465a31e71b2c2915b"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_IDENTITY_DIAGNOSIS_20261201.md",
+      "bytes": 7584,
+      "sha256": "2c7326fa84b7738d80470b2236a0c96e7c9a29b659a8996b09ab69bce470db0c"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_IDENTITY_GUARD_20261202.md",
+      "bytes": 7374,
+      "sha256": "6f5a5ce5ee240127dd2b4f25bb21378341c3f0e5e347f7c94ce3dea31beab138"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_MAILBOX_OPT_20261121.md",
+      "bytes": 6913,
+      "sha256": "1cd3e2d7e3ef472ec7a979eb9d39b8e679eaee2b5641af973440ad48fc676456"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_MORPHOLOGY_20261206.md",
+      "bytes": 5740,
+      "sha256": "34abb1e897cfe8569f8c2050f7231b619aadfa045f4140fa938e598115d6fcea"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_NATIVE_PIPELINE_20261121.md",
+      "bytes": 10267,
+      "sha256": "c1a84b133a9938b98e3f9c5d6f1bdb5ac77069082f973296c88dbf43aaaa064e"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_PRIORITY_TRIAL_20261202.md",
+      "bytes": 10047,
+      "sha256": "0c4d745f01902c600357124cbe6c7f25be3ddda4e009623f4538a65cf9deed13"
+    },
+    {
+      "path": "v2/docs/CAM2_GLINT_SIZE_SENSITIVITY_20261121.md",
+      "bytes": 6646,
+      "sha256": "ea626ccdf7d321872a00523172af7e8fe84be0dc02e8ff0c29e2158bf946c4f5"
+    },
+    {
+      "path": "v2/docs/CAM2_HANDOFF_20261204.md",
+      "bytes": 10352,
+      "sha256": "0c8e56fd3e049c0225fb324d52384f29135526775e4f228e96f90582a3641813"
+    },
+    {
+      "path": "v2/docs/CAM2_HANDOFF_V021_ARCHIVE_20261204.md",
+      "bytes": 8270,
+      "sha256": "e91ef23e8f5f3ae24f7c947cc5502b50c9a8d295eeef66add31ca571b28ca67c"
+    },
+    {
+      "path": "v2/docs/CAM2_HORIZONTAL_STATIC_SOLVE_20261203.md",
+      "bytes": 6875,
+      "sha256": "61573895e85b2f2097c9fbbb077954b92426e1bc3316d07194e7dae1b9340e2d"
+    },
+    {
+      "path": "v2/docs/CAM2_IDENTITY_REVIEW_AND_DROPOUTS_20261119.md",
+      "bytes": 3837,
+      "sha256": "2ac50476ca2ba2b9f197b066bdac0364bb628eed7613a824e29af4feec4f56d1"
+    },
+    {
+      "path": "v2/docs/CAM2_IMAGE_CHART_RECOVERY_20261119.md",
+      "bytes": 7117,
+      "sha256": "e1165966ffc7a8ccf98cbfa3cd710690c2afb37bb4c98a31c02ac4de02bcb666"
+    },
+    {
+      "path": "v2/docs/CAM2_INNER_END_STATIC_20261203.md",
+      "bytes": 4412,
+      "sha256": "8ff0918e37568fc9680dcbef642b15053fb9b0bf6960bc0593c4f8444a9943e2"
+    },
+    {
+      "path": "v2/docs/CAM2_INTRINSICS_RESTART_20261129.md",
+      "bytes": 7000,
+      "sha256": "6a92e29b61c7c289cf0dcacebb2c9bc1e55f15d15704d676616b103f20f56aab"
+    },
+    {
+      "path": "v2/docs/CAM2_ISP_GAIN_AB_20261206.md",
+      "bytes": 5695,
+      "sha256": "97f0d2fbd836b304065f546a22ddfa211752e7cc5f15cb8ef2f84d6c356595a5"
+    },
+    {
+      "path": "v2/docs/CAM2_IVPS_DIRECT_20261122.md",
+      "bytes": 6369,
+      "sha256": "528e2a68788c974ebb93fce4ce91c8da7482aafbded32def2f54894c83b9a81e"
+    },
+    {
+      "path": "v2/docs/CAM2_IVPS_FRONTEND_20261122.md",
+      "bytes": 8341,
+      "sha256": "47721de84bf7732c6bda511d1d7d787fdb28d61e08a8c68fe2d3bebbfc6cc0d9"
+    },
+    {
+      "path": "v2/docs/CAM2_LAUNCHER_OFF_20261122.md",
+      "bytes": 6306,
+      "sha256": "8b5dd84a68fa1937612fab712dd58cebe59126b462869844e9c2c2bbbbef6702"
+    },
+    {
+      "path": "v2/docs/CAM2_LIGHT_CAMERA_GEOMETRY_20261204.md",
+      "bytes": 6188,
+      "sha256": "997773625cc5a63d5e5714040367bc848c083dce52904a8cf01cee384318aff0"
+    },
+    {
+      "path": "v2/docs/CAM2_LIGHT_STAGES_20261123.md",
+      "bytes": 9202,
+      "sha256": "bdd1c506f0b89efb91a07dfa7a692e397411a3b7231844d1d51d27645e96f490"
+    },
+    {
+      "path": "v2/docs/CAM2_LIVE_GLINT_20261121.md",
+      "bytes": 6896,
+      "sha256": "f450055452d11f28538544e32ea22a5ccb08f2fb3f0ff6ac0f7863c415493240"
+    },
+    {
+      "path": "v2/docs/CAM2_LOCAL_GATES_AND_FORK_JOIN_20261120.md",
+      "bytes": 9935,
+      "sha256": "bf236dfccc65262c500a36e805532adce7661ca4b97d08964a6db811bb0cbc83"
+    },
+    {
+      "path": "v2/docs/CAM2_LOCAL_PIPELINE_20261120.md",
+      "bytes": 8944,
+      "sha256": "2134942956c47f731db3a8eccf5d34f1f72997a6b59f15733069bee3b720fec7"
+    },
+    {
+      "path": "v2/docs/CAM2_LOCK_CONTINUITY_20261119.md",
+      "bytes": 10101,
+      "sha256": "758c9e5fa3ed1a895cc946558b3a1822a8dcc9e530084f08bcc4069e802cf8a8"
+    },
+    {
+      "path": "v2/docs/CAM2_LOW_GAIN_PHOTOMETRY_20261206.md",
+      "bytes": 7065,
+      "sha256": "3cbb08d26a17851fc4c999910d9c0057e29defea7b3edeab57ce2b5cb68ec7f7"
+    },
+    {
+      "path": "v2/docs/CAM2_MANUAL_1HZ_REVIEW_20261201.md",
+      "bytes": 9742,
+      "sha256": "99e0e3081eeccceaa60276395baf9577a3d63fa0c147a14f93892a8547a0f926"
+    },
+    {
+      "path": "v2/docs/CAM2_MANUAL_CALIBRATION_20261119.md",
+      "bytes": 6419,
+      "sha256": "e32aa48f787b08b5724fec9dacc6a8b8a99a007ec37ab6a164f88963ac448dba"
+    },
+    {
+      "path": "v2/docs/CAM2_MATERIAL_CAPTURE_APP_20261202.md",
+      "bytes": 4544,
+      "sha256": "10fd7510e86a828a944dbb089a9750ce650ebdd0cf11ae169eb15377458b27c3"
+    },
+    {
+      "path": "v2/docs/CAM2_MATERIAL_CAPTURE_DEPLOY_20261202.md",
+      "bytes": 6434,
+      "sha256": "3f1c3ccfef4a924abfc534ba5e630b5524e08e0815927865c631071ee28b4773"
+    },
+    {
+      "path": "v2/docs/CAM2_MATERIAL_DECIMATION_20261202.md",
+      "bytes": 7138,
+      "sha256": "d5034bbede482677d2ab9018d3d3b5696773e6ce8923f71e97de510c868667df"
+    },
+    {
+      "path": "v2/docs/CAM2_MATERIAL_FOV_FIX_20261202.md",
+      "bytes": 6078,
+      "sha256": "959e4ff1c64397392eac84bf3bf5675e9f6ecb1d1312b99283d54c7c50806ef3"
+    },
+    {
+      "path": "v2/docs/CAM2_MOTION_CENTERLINE_20261203.md",
+      "bytes": 7137,
+      "sha256": "44f64ac176287f218912503898adf15a942064fda5faf117431e6c90af335771"
+    },
+    {
+      "path": "v2/docs/CAM2_MOTION_LONG_20261203.md",
+      "bytes": 9675,
+      "sha256": "1d16bf01150c4ccba0ecd4e50ca7f72ddbc5e1092b08c79e38e699aba296bd8e"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE30_APP_20261204.md",
+      "bytes": 4174,
+      "sha256": "633ceeb790e04d9f50dca0bc8c7ce1f2946cdcc56f5cc48b1dc4e7f075ab25de"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE30_CPU1_BASELINE_20261204.md",
+      "bytes": 4255,
+      "sha256": "353b8d7ef0ac1833ff1453f5dca09e73c31fbe0a650df1eaf4326c750d1dd1e1"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE30_EVENT_TEST_20261203.md",
+      "bytes": 7938,
+      "sha256": "24083bc0bdf2e11b21d2362f9a3ef8761c9898b21f085938b0258c59edc87728"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE60_APP_V030_600S_20261204.md",
+      "bytes": 7009,
+      "sha256": "1a9446a552b2814710fef8ff110c81aac544333679f407edf720912aff624cd1"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE60_DYNAMIC_600S_20261204.md",
+      "bytes": 6562,
+      "sha256": "cc7efbc585a8d4982a42c80213ecad6605fb231f03b9d3e9be74b8532a27e80a"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE60_DYNAMIC_PRESSURE_20261204.md",
+      "bytes": 5614,
+      "sha256": "88029842e69be805cb8719ccadff5d128ec2542b1323e0d3ef4f9c762448983d"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE60_STATIC_PRESSURE_20261204.md",
+      "bytes": 4093,
+      "sha256": "8f9aba412091850532f3b04e5be730a59d918414c134c6223c14d05074f64b9d"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE_CPU_20261119.md",
+      "bytes": 6350,
+      "sha256": "a9d54cd3e18c7721d8cd4d578fac38780f922f9ba56d02479068b5ac928400d3"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE_FRAME_20261119.md",
+      "bytes": 23068,
+      "sha256": "c8aabbe01e2dc5f83a338f24579d797fa73b88d90254c2173dc6ca702099c915"
+    },
+    {
+      "path": "v2/docs/CAM2_NATIVE_TRACKING_V053_VALIDATION_20261201.md",
+      "bytes": 8930,
+      "sha256": "18893f2364aed6a81e1121d16903fc1c4a156168bad5236beed354c76789bfe9"
+    },
+    {
+      "path": "v2/docs/CAM2_NEW_MATERIAL_REVIEW_20261202.md",
+      "bytes": 6888,
+      "sha256": "2d6ce1ac3e45b6e89bab690a9efa4a2c70ca75dc3e883038940273bead91b9c9"
+    },
+    {
+      "path": "v2/docs/CAM2_OBSERVATION_RECOVERY_20261119.md",
+      "bytes": 9543,
+      "sha256": "3676b273c500761f21aa98af9f825b8762d1f88d0237e9940aeb74c6fafd9455"
+    },
+    {
+      "path": "v2/docs/CAM2_OBSERVATION_TIMING_CONTRACT_20261203.md",
+      "bytes": 6155,
+      "sha256": "f893afab17493cb9166f579d178e89830e2b801952b10dc831e6d27c36bcbd0c"
+    },
+    {
+      "path": "v2/docs/CAM2_OFFICIAL_OPTIMIZATION_REVIEW_20261122.md",
+      "bytes": 7172,
+      "sha256": "9d2f96b0b0a8c7b66b504f8a3dab7a790b81d2abd5c61f828f53ef487d4437ac"
+    },
+    {
+      "path": "v2/docs/CAM2_ONLINE_CALIBRATION_20261119.md",
+      "bytes": 7254,
+      "sha256": "df0144dc82c4ffaab444c3ba9e52cf655283b7dde78e10434b18e99326d5b0c5"
+    },
+    {
+      "path": "v2/docs/CAM2_OPTIMIZED_240S_20261203.md",
+      "bytes": 8957,
+      "sha256": "c7d15faf5512e4e8666bdcbaa35471d2b8a39eab61a19b6f817ae653297eae1c"
+    },
+    {
+      "path": "v2/docs/CAM2_OUTER_EDGE_REVIEW_20261118.md",
+      "bytes": 3914,
+      "sha256": "ad1d99d3be385d15cbbf9cebe7a5aa9d94c4d37913ff54b3ee18b9ab240ac24b"
+    },
+    {
+      "path": "v2/docs/CAM2_OUTPUT_PHASE_20261203.md",
+      "bytes": 4998,
+      "sha256": "57af8d5782abdf05308bc9d8896a226fe66df1e69eb03fab94ce2ef696b04223"
+    },
+    {
+      "path": "v2/docs/CAM2_PAIRED_BOUNDARY_CALIBRATION_20261120.md",
+      "bytes": 9414,
+      "sha256": "ea05bb5277a983082f6b9fe44a1d368f3c56aef98cbcddf0067329ff4b5749df"
+    },
+    {
+      "path": "v2/docs/CAM2_PAIRED_MAPPING_RESULT_20261120.md",
+      "bytes": 9051,
+      "sha256": "02e0e5ec8a0b45cc0f383d1d57ff4b04e599d7aed5fd4edab7da9fcd1819112f"
+    },
+    {
+      "path": "v2/docs/CAM2_PARALLEL_GLINT_APP_20261202.md",
+      "bytes": 5400,
+      "sha256": "5f4f3d00db15f990dc8df5d08f636365f5c4af60a23be15bc3f3dcd81f776b48"
+    },
+    {
+      "path": "v2/docs/CAM2_PC_REPLAY_BENCHMARK_20261202.md",
+      "bytes": 10717,
+      "sha256": "8e10c37d36865f19a8e99622ffc79666a36b595e3703a4487a32a38762d59ac6"
+    },
+    {
+      "path": "v2/docs/CAM2_PC_VELOCITY_600S_20261204.md",
+      "bytes": 8377,
+      "sha256": "606eb5de040da6d46a3d0034a3a392a4ac472334212341c605472c6d2bdd73aa"
+    },
+    {
+      "path": "v2/docs/CAM2_PERIODIC_LATENCY_20261123.md",
+      "bytes": 8693,
+      "sha256": "ecafd0c53f44a86c2eeaa150490c35371b05e17275bd08081f6eab849d1aa2db"
+    },
+    {
+      "path": "v2/docs/CAM2_PREVIEW_CAPTURE_NOISE_20261202.md",
+      "bytes": 7751,
+      "sha256": "564d9322f01c5a634aaa3f417f8fff1b6fa47ddceec051254b8e9c150137ff6f"
+    },
+    {
+      "path": "v2/docs/CAM2_PREVIEW_CRC_OPT_20261122.md",
+      "bytes": 8311,
+      "sha256": "65af7071b7aac9fc080c4f367a32e946f092896578c1f178c1269ea979bf05de"
+    },
+    {
+      "path": "v2/docs/CAM2_PRODUCER_SCHEDULE_20261123.md",
+      "bytes": 8413,
+      "sha256": "69f2221af3716e94318d49b6a3a2ecb9419f0cae2580ae7304e88f212a310e53"
+    },
+    {
+      "path": "v2/docs/CAM2_PSEUDO_CONTINUATION_20261120.md",
+      "bytes": 13336,
+      "sha256": "376702752cf255b4e01650d9d28b429fe5bb30783e070857db53a49c9a148a35"
+    },
+    {
+      "path": "v2/docs/CAM2_PSEUDO_FIRST_YOLO_20261121.md",
+      "bytes": 10178,
+      "sha256": "9a2b15e486eb3e70be705e044cfc51cc9389e71850d59bafd4334637132d2cc2"
+    },
+    {
+      "path": "v2/docs/CAM2_QUALITY_LATENCY_20261121.md",
+      "bytes": 9577,
+      "sha256": "0f875e58038baddbd722fd5eadc90423d50e627124ee45d06b182d0362d67d5d"
+    },
+    {
+      "path": "v2/docs/CAM2_REAL_10MM_13CM_20261118.md",
+      "bytes": 7126,
+      "sha256": "9118f2e1db38a7bf4fa43e46b2266c386ddb862245f10955882d8abce68ab451"
+    },
+    {
+      "path": "v2/docs/CAM2_RECEIVER_RUNTIME_20261203.md",
+      "bytes": 9837,
+      "sha256": "f8979d3ed39f29e8f31617830f51a163a441998f0f8fbd16fe3c8bbc3b2508c6"
+    },
+    {
+      "path": "v2/docs/CAM2_RECT_YOLO_COMPARISON_20261202.md",
+      "bytes": 10029,
+      "sha256": "d00b0c467c5f9300df736c91cdb19a07fef10ef1510622fa106b11e8b9b7149b"
+    },
+    {
+      "path": "v2/docs/CAM2_REINFORCED_TROUGH_20261119.md",
+      "bytes": 5949,
+      "sha256": "6101bd8118923ddfd7a01f888ada022854629f51d105d5c2eb7f4f9878106ca4"
+    },
+    {
+      "path": "v2/docs/CAM2_RESULT_OUTPUT_20261125.md",
+      "bytes": 12148,
+      "sha256": "4377f24ec8eb4e60ea3a69153f0539045ca75b676dd390019e6262f08a3d7e84"
+    },
+    {
+      "path": "v2/docs/CAM2_REVIEWED_MODEL_QUANT_20261203.md",
+      "bytes": 3398,
+      "sha256": "e4e21e75a5c81c9d90e83d5fa06830549d16b236f4cc473d263ef39419f8b295"
+    },
+    {
+      "path": "v2/docs/CAM2_REVIEWED_SCALE_20261119.md",
+      "bytes": 5976,
+      "sha256": "3faa34228cf1fcb45a05cc336cd501f4411a77b15f2b9be7ea998384e27ab306"
+    },
+    {
+      "path": "v2/docs/CAM2_RIGHT_END_DROPOUT_20261119.md",
+      "bytes": 4618,
+      "sha256": "4895192232327b8da9ce3eaf4399728d6864ab206be6134e0bb6034ca41feac2"
+    },
+    {
+      "path": "v2/docs/CAM2_RL_INPUT_JITTER_20261204.md",
+      "bytes": 4776,
+      "sha256": "eabfbea8c3bb4ddd8c65b23a1ca011c36f6f94205aa1da9665f054bab505ded0"
+    },
+    {
+      "path": "v2/docs/CAM2_ROI_EDITOR_FIX_20261129.md",
+      "bytes": 3073,
+      "sha256": "33b9e54c148e1c8bd892e62dc25c49c92db7b7c3459f53e85db3d66adf74162a"
+    },
+    {
+      "path": "v2/docs/CAM2_ROI_LATENCY_THEORY.md",
+      "bytes": 4967,
+      "sha256": "3b907594f0dd27934857e35e2c462c1868f994ecc3f6e9a6b64e63c9be81fc1b"
+    },
+    {
+      "path": "v2/docs/CAM2_ROI_MANUAL_20261206.md",
+      "bytes": 4720,
+      "sha256": "32d1219579a01a707179f444b12a8f1ec5968fe6841f9a70287a5f9a5f940fe0"
+    },
+    {
+      "path": "v2/docs/CAM2_ROI_PREVIEW_20261126.md",
+      "bytes": 6564,
+      "sha256": "e53ea6cc98692e191082308bb5d3083f25759e1003c2f9084480ffbd95849547"
+    },
+    {
+      "path": "v2/docs/CAM2_RUNTIME_SPEED_20261120.md",
+      "bytes": 10808,
+      "sha256": "1ec8dd9e7021b26c59a81151829bbb79dc5d4f14a03c56998bca847c8a1bf0ff"
+    },
+    {
+      "path": "v2/docs/CAM2_SAMPLED_FAILURE_AUDIT_20261206.md",
+      "bytes": 6972,
+      "sha256": "5f538fe1eab4c71db28aa3656a651dc0bf94bf2b4d511d4522eb7bf8fc070621"
+    },
+    {
+      "path": "v2/docs/CAM2_SAVED_YOLO_REPLAY_20261206.md",
+      "bytes": 6576,
+      "sha256": "b279969e5d8b2cd96f54debc379744e1065ede2f14d5c86f5a23828d8c97cd25"
+    },
+    {
+      "path": "v2/docs/CAM2_SCHEDULING_20261122.md",
+      "bytes": 6458,
+      "sha256": "4ecda1898acec06584cd98686eef22b9548385fa194909821cc2c68086885868"
+    },
+    {
+      "path": "v2/docs/CAM2_SCREEN_ARUCO_INTRINSICS_20261129.md",
+      "bytes": 9766,
+      "sha256": "69bf98d07f05a6353fe32e4c31487f389713044dd8ff63f81e8d5be12bba2876"
+    },
+    {
+      "path": "v2/docs/CAM2_SEARCH_BUDGET_20261120.md",
+      "bytes": 8071,
+      "sha256": "27b31edf7ea8464b042eb56e735c85a4785c2fcfd74996fbc8b03865ac7c97f9"
+    },
+    {
+      "path": "v2/docs/CAM2_SENDER_CPU_AFFINITY_20261204.md",
+      "bytes": 7192,
+      "sha256": "e5b5541a3f05aad7c4e95eef5418e9026e792ca727d6a740298ba793867a1e8b"
+    },
+    {
+      "path": "v2/docs/CAM2_SENDER_RECEIVER_AB_20261203.md",
+      "bytes": 10373,
+      "sha256": "238794f06afd3fd1dc5bcb7db53677fd52d1097c2409cbf8079a28edd76b227b"
+    },
+    {
+      "path": "v2/docs/CAM2_STAGE_PROFILE_20261122.md",
+      "bytes": 7422,
+      "sha256": "112730debe5fb2fa8abb413f9f43ea0c1af17ba6ad916d223e80c7599deaad37"
+    },
+    {
+      "path": "v2/docs/CAM2_STATIC_FAR_STOP_REFERENCE_20261203.md",
+      "bytes": 4512,
+      "sha256": "33a213d3d3d342a01656cfaa76f114f0f10ef6328902cb3f3e450d39c5d52723"
+    },
+    {
+      "path": "v2/docs/CAM2_STATUS_MANUAL_20261206.md",
+      "bytes": 5710,
+      "sha256": "ac593dcddbfa373b4f6b6b11623d19ae9fe61cf5560cd1fb601585aca44975b5"
+    },
+    {
+      "path": "v2/docs/CAM2_SUPPORT_CIRCLE_REFINEMENT_20261118.md",
+      "bytes": 9893,
+      "sha256": "e5f894317ea2f600d3854ca24796c8ea5242d51122702231a0bf8486212b7168"
+    },
+    {
+      "path": "v2/docs/CAM2_TAIL_PROBE_AND_TRANSPORT_20261126.md",
+      "bytes": 10099,
+      "sha256": "fce146f80373983b293aef8262c19c73c2740ca436f2c904392ae8e5436969a1"
+    },
+    {
+      "path": "v2/docs/CAM2_THREEWAY_BOARD_20261202.md",
+      "bytes": 10718,
+      "sha256": "292877ad0b2744cd3501722c8f565f31579b259385044f713695a5e8f8b601ff"
+    },
+    {
+      "path": "v2/docs/CAM2_TRACKING_OPTIMIZATION_20261119.md",
+      "bytes": 7209,
+      "sha256": "e8fd81ba001b4a9c9caa1eb189cfecac3977b8c61f126d46010c50f899ae8a56"
+    },
+    {
+      "path": "v2/docs/CAM2_TRANSPORT_WAKEUP_20261203.md",
+      "bytes": 8218,
+      "sha256": "667f17df20a93a18964d59a7f4724a2013832faf91ac893de91628bd77a4458c"
+    },
+    {
+      "path": "v2/docs/CAM2_TROUGH_COVERAGE_20261119.md",
+      "bytes": 6709,
+      "sha256": "103e4945fa3934ea4a39bef883bb3bbecf3f49de7d21ffeca8f5bfca2f7cce78"
+    },
+    {
+      "path": "v2/docs/CAM2_TROUGH_END_REFERENCE_20261119.md",
+      "bytes": 6590,
+      "sha256": "f5dc874cd4571248dbfc2f9dcf68bbf7bcaf73442976b64a699746d27d75a532"
+    },
+    {
+      "path": "v2/docs/CAM2_TROUGH_FIRST_TEST_20261118.md",
+      "bytes": 8869,
+      "sha256": "2296d3f3c934e0c710ca5a466724a160e6ec3d51293cbe82a9619c429f2f4614"
+    },
+    {
+      "path": "v2/docs/CAM2_TROUGH_SCALE_REFERENCE_20261118.md",
+      "bytes": 7702,
+      "sha256": "aae0d2ec90ec329ac4cdff5d656596b1cda051e669c7ad63f36c9544ad0e0dc5"
+    },
+    {
+      "path": "v2/docs/CAM2_USB_CLOCK_BENCHMARK_20261201.md",
+      "bytes": 8355,
+      "sha256": "eebbd30d93eb9f5af75ae8d6234837c421837f85f3e2e655d1fdcb107976ca40"
+    },
+    {
+      "path": "v2/docs/CAM2_USB_OUTPUT_20261126.md",
+      "bytes": 5668,
+      "sha256": "716d534e43817c6f730e5f27c5c3f7a8b868bfbfd78b1ac9e8663a55955b9964"
+    },
+    {
+      "path": "v2/docs/CAM2_V051_CAMERA_REQUEST_20261203.md",
+      "bytes": 9765,
+      "sha256": "740e97305bf780bac1b135ec73025da8b15e49902af7124b897aa22fa8eae581"
+    },
+    {
+      "path": "v2/docs/CAM2_V051_SCHEDULE_PORT_20261203.md",
+      "bytes": 7063,
+      "sha256": "4b95bf7869a7383df9affe52abda7e72f244dbb0b5359cbe4212d3cd71cb81c9"
+    },
+    {
+      "path": "v2/docs/CAM2_VIDEO_BEARING_20261118.md",
+      "bytes": 10022,
+      "sha256": "63c6026915e2dff889aa38f04cf5a5cc6efd7a5a0bc0b74b8802b56f23b60c30"
+    },
+    {
+      "path": "v2/docs/CAM2_VIEWFINDER_20261201.md",
+      "bytes": 5560,
+      "sha256": "2c80ccc4440d22d18d82011b273ea34b4d5cdc427761aed3c8ccfef21b7b51bb"
+    },
+    {
+      "path": "v2/docs/CAM2_WHITE_GLINT_20261121.md",
+      "bytes": 9042,
+      "sha256": "658f23c68dbc1040bd806af183af9e22f3e9148f75f42c1144a0a6f6807e3f5b"
+    },
+    {
+      "path": "v2/docs/CAM2_WHITE_SPATIAL_20261118.md",
+      "bytes": 13313,
+      "sha256": "df84b4f22981aaa2a4362160e426c28b6a415ec90c5471163e157a52ccfc0732"
+    },
+    {
+      "path": "v2/docs/CAM2_WIDE30_THROUGHPUT_20261201.md",
+      "bytes": 4826,
+      "sha256": "329c84d8611015cb43bbcebd9ded15100e2c5f3fcaa7e07f6321ec28ba104c69"
+    },
+    {
+      "path": "v2/docs/CAM2_WIDE_NATIVE_OPT_20261201.md",
+      "bytes": 7428,
+      "sha256": "21d6b96ec1b4314c16089dfb20bf2e27b3d5627e527691ae8d710ee1d61d7e93"
+    },
+    {
+      "path": "v2/docs/CAM2_WIFI_SCHEDULING_20261126.md",
+      "bytes": 10328,
+      "sha256": "98d1eb8b985b9f997d88d7c28eac753b642e36dc3ea6ffaa3b15b90c900aad1e"
+    },
+    {
+      "path": "v2/docs/CAM2_YOLO_OUTLINE_COMPARISON_20261121.md",
+      "bytes": 6036,
+      "sha256": "c98118711b2ba77d44907373a2922ac63c10f264db142c324b502f58a45c7000"
+    },
+    {
+      "path": "v2/docs/CAM2_YOLO_ROI_OPTIMIZATION_20261121.md",
+      "bytes": 10457,
+      "sha256": "55f986c128ebd9c703e34d34063665c1ac778798bea9096c6fdad51563938809"
+    },
+    {
+      "path": "v2/docs/CAMERA_XYZ.md",
+      "bytes": 4295,
+      "sha256": "95214fe2b06dbf997d38e2fb5359afeb170ac67ab30367a6bce29c8c89d5c90d"
+    },
+    {
+      "path": "v2/docs/CAPTURE_TIMING.md",
+      "bytes": 7699,
+      "sha256": "feb3e39d615f8c8dca52d61bc58ad5af341db0f1519e51262752976db4ec86d5"
+    },
+    {
+      "path": "v2/docs/CAPTURE_TIMING_VALIDATION.md",
+      "bytes": 3487,
+      "sha256": "87466e16edeb7e9af51cd67ef2299c1ae92216dea23fc08da013687638aaa065"
+    },
+    {
+      "path": "v2/docs/CBOARD_1A_HOLD_AND_MODE_SWITCH_20261202.md",
+      "bytes": 7643,
+      "sha256": "96f6bec9d9e26f02b17b23a80cad8bf7a99d97fbbbf28c022364e6f8cfda7ddd"
+    },
+    {
+      "path": "v2/docs/CBOARD_EMPTY_COLD_ANGLE_SWEEP_20261203.md",
+      "bytes": 5708,
+      "sha256": "2079a006e915538b4887d24bd7f052223f565a44ca557d0c4e450838d8a5a549"
+    },
+    {
+      "path": "v2/docs/CBOARD_PARK_REFERENCE_20261204.md",
+      "bytes": 3242,
+      "sha256": "84fe0c2d9095d13eda4867c417e4d651ae62b4b685509ca4e529d851bfd69d5c"
+    },
+    {
+      "path": "v2/docs/CBOARD_PC_INTEGRATION_REVIEW_20261202.md",
+      "bytes": 12312,
+      "sha256": "4e49164b94cca107c928e0f5b6aaf73f5a83b7beda4399f1c5f10fbe1f41587f"
+    },
+    {
+      "path": "v2/docs/CBOARD_POLL_RATE_20261204.md",
+      "bytes": 4103,
+      "sha256": "a75c999383c1d12063b062b5ef472196725989aec839b5c608d77b0c958f6a6d"
+    },
+    {
+      "path": "v2/docs/CBOARD_SMALL_ANGLE_TEST_20261202.md",
+      "bytes": 11807,
+      "sha256": "0f2d2271e1670849bcd8543ac748da012e4154f7967b9a04fc3f8467eb0dda12"
+    },
+    {
+      "path": "v2/docs/CONVERGENCE_VELOCITY.md",
+      "bytes": 4195,
+      "sha256": "741307a7a814e4f8b50f16f750d282e652f6495ba51ef2f5289a9b5cc6d6ec5d"
+    },
+    {
+      "path": "v2/docs/EDGE_GLINT_COMPARISON.md",
+      "bytes": 12568,
+      "sha256": "1238c9ef69080990105334699997f5538708b25afb98e54ed5cce608380c5e25"
+    },
+    {
+      "path": "v2/docs/ELECTRONIC_SYSTEMS_EXPERIMENT_REPORT_DRAFT_20261211.md",
+      "bytes": 47909,
+      "sha256": "6861f932756e16bf7caad1af90fc6c47cb2141eb1ebfb4394320f5cfb279caae"
+    },
+    {
+      "path": "v2/docs/ELECTRONIC_SYSTEMS_REPORT_PREPARATION_20261211.md",
+      "bytes": 5890,
+      "sha256": "d6a68ee6ab2ad5d02b2685539c092a440821f4a49987d28760ebdb75541d1bfa"
+    },
+    {
+      "path": "v2/docs/ENCODER_AND_NATIVE_RAIL.md",
+      "bytes": 12148,
+      "sha256": "018a97670ae00037be5107e6b1c7b41a1bc6439189abe0a12c46d57df30390e0"
+    },
+    {
+      "path": "v2/docs/ENDURANCE_STUDY.md",
+      "bytes": 4446,
+      "sha256": "f17960268182b7cb3ea9d0ec39c01099fe66ebdbdba4a242a1033ef98d432ff1"
+    },
+    {
+      "path": "v2/docs/FRONTEND_ACCEPTANCE.md",
+      "bytes": 3791,
+      "sha256": "80061aa4061ce89998ce425834b7c6d5fac33786c230f3817d8c991621d2e84e"
+    },
+    {
+      "path": "v2/docs/FRONTEND_HANDOFF.md",
+      "bytes": 12402,
+      "sha256": "c66d2176fed653cc66219668be89b0ad5fa496c1100e0feec5960cbe5fce825c"
+    },
+    {
+      "path": "v2/docs/FULL_OUTLINE.md",
+      "bytes": 2522,
+      "sha256": "916ba1e3712dc7ec6c7928a9caffdb1db12961ecd3d9ce7449c629aaf1ff7f60"
+    },
+    {
+      "path": "v2/docs/IVPS_INTRINSICS_CLARIFICATION_20261205.md",
+      "bytes": 2517,
+      "sha256": "9998e81a08fbb709367868edf1df8621fb222bb681c29d67d067e3609f3d7c83"
+    },
+    {
+      "path": "v2/docs/JETSON_ENVIRONMENT.md",
+      "bytes": 859,
+      "sha256": "6bc96e85d688ed746246d7646c14363418cf549282d7e15fddcf43c0c6a0f50a"
+    },
+    {
+      "path": "v2/docs/KINEMATICS.md",
+      "bytes": 7081,
+      "sha256": "8509ad5e46e14886afb4c60ed85081e16f89da825e62cb980da3278d0464a8ff"
+    },
+    {
+      "path": "v2/docs/KINEMATICS_VALIDATION.md",
+      "bytes": 3677,
+      "sha256": "7db24ba05c57ead2ee1c3b28c6d54433e5b48bdc5eaab537cf11a6a321292df4"
+    },
+    {
+      "path": "v2/docs/LIGHTING_CANDIDATE_STUDY.md",
+      "bytes": 10324,
+      "sha256": "08fd373dea09c15907b9e4146bdec3fb0ebe0cffad41a23d5cb5abffc2608d10"
+    },
+    {
+      "path": "v2/docs/LIGHTING_CANDIDATE_VERIFICATION.json",
+      "bytes": 458,
+      "sha256": "76bf55ad01d8b29c0ac55a90c8657af3a6d3ad51e78b898ce40b59cdeb2c1e8c"
+    },
+    {
+      "path": "v2/docs/LOCAL_EDGE_AUDIT.md",
+      "bytes": 9082,
+      "sha256": "76b2f375578447d08e8181d8c7e61eee032de3d12e54c3ab007550b2f7bf090e"
+    },
+    {
+      "path": "v2/docs/LOCAL_EDGE_VERIFICATION.json",
+      "bytes": 1115,
+      "sha256": "88f55500fb20f23fb6e1d2aacb79acf2f28cd655c59dece4c13299f18712908b"
+    },
+    {
+      "path": "v2/docs/MAIXCAM2_FIRST_DAY.md",
+      "bytes": 18341,
+      "sha256": "a29e197713b0ae80d575c6a2a240b594ae73e3c071c186c1e91d256077f3100e"
+    },
+    {
+      "path": "v2/docs/MAIXCAM2_NPU_PILOT.md",
+      "bytes": 7822,
+      "sha256": "06312f02a36390cc16451b16a8a9f34ecf1c30f3bda6f570c097bdf8461dcf77"
+    },
+    {
+      "path": "v2/docs/MAIXCAM2_TAILSCALE.md",
+      "bytes": 3192,
+      "sha256": "f35d2b5a622a14cd33357acd72c38850d4f895c2555f6068568fd5f644eeafb1"
+    },
+    {
+      "path": "v2/docs/MIDTERM_REPORT_20261126.md",
+      "bytes": 45754,
+      "sha256": "3f83b04c4243898c59b03962df320546a4f5da6e6090ad0b64b9fbfcf06e3906"
+    },
+    {
+      "path": "v2/docs/OFF_AXIS_SPHERE.md",
+      "bytes": 6024,
+      "sha256": "f3372e2334ff85f9cb1468bad5de0402db74a929782ec1857cdff359b2a34c39"
+    },
+    {
+      "path": "v2/docs/OFF_AXIS_VALIDATION.md",
+      "bytes": 5655,
+      "sha256": "3e17724323abe07de2cdb91af5276fa76b7b1bf37ddf9cb7e84aef9b0e590959"
+    },
+    {
+      "path": "v2/docs/OUTLINE_1080P_CPU.md",
+      "bytes": 2820,
+      "sha256": "f4e0c5dd334a2a95dc5e8dda66b2b159f7c1977ab7cfda91c743e0ec177be310"
+    },
+    {
+      "path": "v2/docs/OUTLINE_ADAPTIVE_REACQUISITION.md",
+      "bytes": 2244,
+      "sha256": "c92c31ea7ff71b72cad5d030d58504464981266ae795447884edacd65bad4e72"
+    },
+    {
+      "path": "v2/docs/OUTLINE_FALLBACK.md",
+      "bytes": 3629,
+      "sha256": "824384a3842f417962f7d80795aaef7b8b097fbbff15b8b76fc0a7b3c12d045e"
+    },
+    {
+      "path": "v2/docs/OUTLINE_LIGHTING_STUDY.md",
+      "bytes": 4117,
+      "sha256": "aa1c2f6a5d8b16eb9acafc986cd96fde2f40a56e7151fe774ea1beb8260b0ec6"
+    },
+    {
+      "path": "v2/docs/OUTLINE_RADIUS_LIMIT.md",
+      "bytes": 4524,
+      "sha256": "6765d27de744666f92e741008c21a2bc1e07b6cb4772ddec1a889ec137527b43"
+    },
+    {
+      "path": "v2/docs/PC_RIG_KINEMATIC_MODEL_20261202.md",
+      "bytes": 9456,
+      "sha256": "c67005f3caa4ba9f529a1260ef3a1023439dbfb124f26952a5a04e44127716e0"
+    },
+    {
+      "path": "v2/docs/PITCH45_RENDER_REPAIR.md",
+      "bytes": 5475,
+      "sha256": "f1523b1196f5b00911349b555a95b71c71627aef93b9ca13a6e465ca71de1999"
+    },
+    {
+      "path": "v2/docs/PITCH45_REPAIR_VERIFICATION.json",
+      "bytes": 635,
+      "sha256": "e922e28b6a532d3f6e97f4e89d697519a6ef43a4f8fefa9a81da6f0b0e2f6413"
+    },
+    {
+      "path": "v2/docs/PROJECT_SUMMARY_20261211.md",
+      "bytes": 17945,
+      "sha256": "72c8ac653e5e82bddd8e71a782e580be77cad5113c511f23621dc3c8684d576a"
+    },
+    {
+      "path": "v2/docs/RAIL_GLINT_RECOVERY.md",
+      "bytes": 3797,
+      "sha256": "d37490756c2c9b53003059d6472b2597d27521f40ec6bf50d51a16b66f176f76"
+    },
+    {
+      "path": "v2/docs/RESEARCH_MILESTONES.md",
+      "bytes": 10798,
+      "sha256": "2cb99575fa6a77b52bbe3cf37a71591502ae335d25fd2525fe91373cf4d19818"
+    },
+    {
+      "path": "v2/docs/RL_DATA_HANDOFF_20261204.md",
+      "bytes": 5916,
+      "sha256": "4aa2f560fb71e22186f5713ba2f7ea1857aa97bd89dbf55ce76f6aa544d8b86f"
+    },
+    {
+      "path": "v2/docs/SCALE_TRACKING.md",
+      "bytes": 4876,
+      "sha256": "f9752e89a9b296f3a6bd1525855ac7e2221ed29fd23740121680b7e36ab726ff"
+    },
+    {
+      "path": "v2/docs/SCALE_VALIDATION.md",
+      "bytes": 5071,
+      "sha256": "fe6701454cb63e76c1d06203a6037079b119119143b50a5c5b2f686ae5f17cf6"
+    },
+    {
+      "path": "v2/docs/STAGE_ERROR_STUDY.md",
+      "bytes": 20027,
+      "sha256": "deea1e3b0b26c71763e03d1946aa768f3b90e45db91ca352ef6e8a8889e530df"
+    },
+    {
+      "path": "v2/docs/STAGE_ERROR_VERIFICATION.json",
+      "bytes": 959,
+      "sha256": "8b1e18a44a9eaa44ded9a06a13c547364aada5f2ca5a051032ecfb24df42631d"
+    },
+    {
+      "path": "v2/docs/STANDALONE_OUTLINE_AND_GREEN.md",
+      "bytes": 4479,
+      "sha256": "d437d80f87b8fc4252145cddf78467130cd4522ffc2bc4dd577ffbfd7834d95f"
+    },
+    {
+      "path": "v2/docs/TECHNICAL_RESERVE_20261211.md",
+      "bytes": 3646,
+      "sha256": "2e35b5ed59addcde41402122660964540bc92f5a53e992ce40513335b78b7c96"
+    },
+    {
+      "path": "v2/docs/TILT_FREE_SPHERE_RANGE.md",
+      "bytes": 5487,
+      "sha256": "b83c8dbc9e966e2e510133c51a4d814dbd8114c5ab760ab7700fd5fe99b736f5"
+    },
+    {
+      "path": "v2/docs/TRACKING_BENCHMARK.md",
+      "bytes": 6165,
+      "sha256": "52e9f97aaa33724f14b5129367b6cf8e80e9481aebc3f8b1a2907e088af8f384"
+    },
+    {
+      "path": "v2/docs/TRACKING_HANDOFF_20261119.md",
+      "bytes": 154959,
+      "sha256": "3f95f2c6f6d67ec44c76328b829ef43e0e602a9423061ebbddab11efa9ceff37"
+    },
+    {
+      "path": "v2/docs/TRACKING_VALIDATION.md",
+      "bytes": 6655,
+      "sha256": "6f52edb70af8cd3f680fd4b7882d4ac660329f16c5d3cec253f2e72e6605d59a"
+    },
+    {
+      "path": "v2/docs/TV_AIM_GEOMETRY_V1_20261202.md",
+      "bytes": 9741,
+      "sha256": "2aa08915b7317ab518ffb8819ba0e432591c9e8b39bc67837ed2d0f10601143b"
+    },
+    {
+      "path": "v2/docs/V2_VALIDATION.md",
+      "bytes": 7413,
+      "sha256": "f715835ef247792ea5e7eba84107e9877cac4724cc45cc06faaab8738b8bc446"
+    },
+    {
+      "path": "v2/docs/VELOCITY_FEEDBACK_QUALITY.md",
+      "bytes": 3044,
+      "sha256": "b8714b2e96e13bc94185cbb51993e8e17366237be95d31608dfaa7e3345a8c1a"
+    },
+    {
+      "path": "v2/docs/VISUAL_EVIDENCE_SUPPLEMENT_20261219.md",
+      "bytes": 24107,
+      "sha256": "70e80824057203546b8607a702626deb09b8b9159722e7c7e1b73079360b5dd4"
+    },
+    {
+      "path": "v2/docs/YOLO26_CAM2_USB_REPLAY_20261118.md",
+      "bytes": 8461,
+      "sha256": "f721f780c9f6c06e739c5e960103c22af2fa3a654fee66731589da0a7f31d799"
+    },
+    {
+      "path": "v2/docs/YOLO26_PILOT_20261118.md",
+      "bytes": 10525,
+      "sha256": "7d97f6eb23221fc359aaa797883954e7fb2e24ad4466806bb2b59c90b6ba5238"
+    },
+    {
+      "path": "v2/docs/YOLO_BOX_REVIEW_20261203.md",
+      "bytes": 3441,
+      "sha256": "ad377560ece73f0e4e9bce4b2eb6b5cea033c296628431d528062404d25747a3"
+    },
+    {
+      "path": "v2/docs/YOLO_HARD_NEGATIVE_FINETUNE.md",
+      "bytes": 2859,
+      "sha256": "1be69a8380264ae7ea9690d33efca1eb9bc93cc3d1690a7fc94c5c9bc685e161"
+    },
+    {
+      "path": "v2/docs/YOLO_MATTE_TRAINING_MIX.md",
+      "bytes": 5253,
+      "sha256": "97179e49588931ddbe0c02e97a9bbbd306fa8059dee0f0696445d56d0063fe40"
+    },
+    {
+      "path": "v2/docs/YOLO_REVIEWED_PILOT_PLAN_20261203.md",
+      "bytes": 3206,
+      "sha256": "a5c982b55c8e58595dc93fa40a31325a33f113a96077388747f8847fabbec512"
+    },
+    {
+      "path": "v2/docs/YOLO_REVIEWED_PILOT_RESULT_20261203.md",
+      "bytes": 4205,
+      "sha256": "27e80bf67605ba8f4fa16a1bfb57c5b3e5d454913c688680bf1e309d3494bfea"
+    },
+    {
+      "path": "v2/docs/YOLO_REVIEW_AUDIT_20261203.md",
+      "bytes": 3941,
+      "sha256": "494ed68a6cf2c5e1eb8292117d1cd40b4bc9fc823b81c2e5dd2118722cc4e796"
+    },
+    {
+      "path": "v2/docs/YOLO_SAMPLE_PREPARATION_20261203.md",
+      "bytes": 5550,
+      "sha256": "47f9cf82ce380ab93d89db549862f847d60bc40dd063d1a5c31a7e2db6d620e0"
+    },
+    {
+      "path": "v2/docs/YOLO_STEEL3MM_PILOT.md",
+      "bytes": 4764,
+      "sha256": "0653fbffc5cde680bfdd78e994617d20c536d6c4b7ac8b43985e9425c9d7666f"
+    },
+    {
+      "path": "v2/docs/Z_INDEX_AND_RESPONSE.md",
+      "bytes": 10037,
+      "sha256": "6b5aef5d13ba6ab7f049894edf78c855273a599030c8f3e98e65181594a524d5"
+    },
+    {
+      "path": "v2/docs/all-results.json",
+      "bytes": 26867,
+      "sha256": "bfd4b4e4cf6f688433e3595eaff7779728c7313a9049fa3fb4016804d962d9b8"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/01-outline-manual.jpg",
+      "bytes": 824985,
+      "sha256": "5b9139d2e794db40368c62b0093c9900c298daa1a00e56a6ccd9ecb7940a0832"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/02-outline-center-difference.png",
+      "bytes": 124033,
+      "sha256": "d97be8c8e6b564a9d181a6434653ab6f9c98031392924d5b02f788a5339b4042"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/02-outline-center-difference.svg",
+      "bytes": 32464,
+      "sha256": "9ec778806034c18c4e4366431935471d89fb6944fda8b4efc697628095a5bbab"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/04-gain-aba.png",
+      "bytes": 356689,
+      "sha256": "85208bcb2c140a7157d36c85f5d5549d5833ed25b37c2198b27c65b7743365cb"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/07-calibration-residuals.png",
+      "bytes": 245724,
+      "sha256": "c35bc822be3214421ccd1f7d141203622fa31ecb1c65da5ec13fdf6a9d8ebc0e"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/08-pixel-angle.png",
+      "bytes": 231313,
+      "sha256": "0da5152fb77d6f388b46d6b04abea02d6aa0e779eada2b7eea50ff7e21481cf4"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/09-endpoint-images.png",
+      "bytes": 528240,
+      "sha256": "e1f530c909fcf80212cdae340c7ddfb47e07b8fdb25c48a953f1002fb50155d6"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/10-endpoint-residuals.png",
+      "bytes": 89403,
+      "sha256": "c3793b193622d4d4c65e48498ae854893a4b8ce6ff127c7f94fbb25421ed3e1b"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/10-endpoint-residuals.svg",
+      "bytes": 16899,
+      "sha256": "cda544a214279a2d691dfd63a35505b3a1d7a4753fdd6415615d051492380e22"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/11-latency-distribution.png",
+      "bytes": 140198,
+      "sha256": "68084ed7a146ba465c97cadad91410fe7025fcb1dd6b0d6c9a55024425e95526"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/11-latency-distribution.svg",
+      "bytes": 52994,
+      "sha256": "0f5f32e5b372a430ee9a3245050bdcd9bca234fe7db39b524831d753d4c1c5fd"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/12-latency-timeline.png",
+      "bytes": 245824,
+      "sha256": "a0d9a5839bc1f4347485c670bcd1fcf0801433d83e6ee21bbd4c85994ef3bc6f"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/12-latency-timeline.svg",
+      "bytes": 1386416,
+      "sha256": "21900d83651de0f7423f9fc1e0a9ba4a0ea555c08fa728cef2ef911eecf5758c"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/13-cadence-tail.png",
+      "bytes": 130918,
+      "sha256": "082e66bd3a8452ec9784fff18c0d8bb8b23275b11df2ae789f9691daf3c928a5"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/13-cadence-tail.svg",
+      "bytes": 44332,
+      "sha256": "8c90672d4fbaf5ab71d2ae646bdbacb4e54d0619988b04ed132b01234acb25bf"
+    },
+    {
+      "path": "v2/docs/assets/visual-evidence-20261219/14-full-state.png",
+      "bytes": 583760,
+      "sha256": "2ad8235d2c506b0083c614a931956bfc3addeb976bbc20d43f503b5e04b4ae6c"
+    },
+    {
+      "path": "v2/docs/data/cam2-manual-calibration-20261119/calibration-brown4-checked/calibration-report.json",
+      "bytes": 27473,
+      "sha256": "ba09ed9d38f6ad5cf4a98f45724748cc594a34aa1cfa21f65342137055f652d3"
+    },
+    {
+      "path": "v2/docs/data/cam2-screen-aruco-intrinsics-20261129/angle-residual-audit.json",
+      "bytes": 1988,
+      "sha256": "a9800540ae5a0f07753adf9e845a386cca02180e7739649f4b327c8b2f966bb1"
+    },
+    {
+      "path": "v2/docs/data/endpoint-repeat-20261203/analysis-summary.json",
+      "bytes": 8992,
+      "sha256": "a97b88876928910f6e5c100ce89fcb924242d8d9bffeadf88aaa186e3a342037"
+    },
+    {
+      "path": "v2/docs/data/visual-evidence-20261219/latency-per-frame.csv",
+      "bytes": 3382303,
+      "sha256": "126b19c6cc96bdafb122c7a2dbba327f92334373df5872c1e408f8d2b7335dee"
+    },
+    {
+      "path": "v2/docs/data/visual-evidence-20261219/metrics.json",
+      "bytes": 4222,
+      "sha256": "51c6a19c5d001edec25610e84d8d8846d8da2c4e523a362785391551432ea4cc"
+    },
+    {
+      "path": "v2/docs/data/visual-evidence-20261219/outline-evaluation-rows.json",
+      "bytes": 62238,
+      "sha256": "96aeb18a73ab5cf30bfc1ab67a693493a31900a922b63439716b23bb13253f57"
+    },
+    {
+      "path": "v2/docs/opencv-cuda-environment.json",
+      "bytes": 644,
+      "sha256": "6c80a64d1392377f75b94e5d229d8a8096067969e8f4540e8a0dac16e16fecdd"
+    },
+    {
+      "path": "v2/frontend/README.md",
+      "bytes": 2069,
+      "sha256": "b9f07af052caad7e21fa0d948bdcf91a61c985b6555dce1134155b4dffaecb26"
+    },
+    {
+      "path": "v2/frontend/app.js",
+      "bytes": 19854,
+      "sha256": "79d3073a1b5ef581a56a24d9670cc8c9f49b6629ee0a69a8869f6cd7375759c2"
+    },
+    {
+      "path": "v2/frontend/index.html",
+      "bytes": 8037,
+      "sha256": "36e36a089f2fb86db4878701d0902e1f1a6ccd1a6ef066d7d9dd2b12f0f8b7de"
+    },
+    {
+      "path": "v2/frontend/serve.py",
+      "bytes": 12132,
+      "sha256": "026a2bdc911830f16e4b2a8cd0e0fea85732676ac036160f9aadce5dcd1678c5"
+    },
+    {
+      "path": "v2/frontend/style.css",
+      "bytes": 7263,
+      "sha256": "1e71a8c268fcede461f651fb167a99f087a89581a8903bae5acbc679fcbc7d41"
+    },
+    {
+      "path": "v2/maixcam2_app/README.md",
+      "bytes": 2551,
+      "sha256": "ffc4833d8311d908adc1d3393d2412132834e2863221d4ef9c6a0f60df6b6827"
+    },
+    {
+      "path": "v2/maixcam2_app/app.yaml",
+      "bytes": 256,
+      "sha256": "24c923f7de4b0c1fcf33a18b9954cac627e279e6e6bf911b76b6175cdd1963c0"
+    },
+    {
+      "path": "v2/maixcam2_app/assets/icon.png",
+      "bytes": 873,
+      "sha256": "51f6bdf09f315ba20f3587dc55c96f04387aca76f4da81a14e363ec6875f8ea6"
+    },
+    {
+      "path": "v2/maixcam2_app/main.py",
+      "bytes": 17494,
+      "sha256": "d423de5f6a70155213a345a909fd3731fdf5aefcb64608ae52b8b1d610b13b26"
+    },
+    {
+      "path": "v2/maixcam2_capture_app/README.md",
+      "bytes": 8529,
+      "sha256": "1509157bb6fb3098fb66b4d6e33780ced7013c3d31d3a7affc201633f1b3dabd"
+    },
+    {
+      "path": "v2/maixcam2_capture_app/app.yaml",
+      "bytes": 605,
+      "sha256": "3276e1784d83efb560fd73ca1f605cfb79970a622045986c434344f3d3de10dc"
+    },
+    {
+      "path": "v2/maixcam2_capture_app/capture_camera.py",
+      "bytes": 3776,
+      "sha256": "9c3e41b861d00dddc4aece4036cace9ec01e5a9fe504308bc49977b63e043a88"
+    },
+    {
+      "path": "v2/maixcam2_capture_app/capture_core.py",
+      "bytes": 21883,
+      "sha256": "15847ed5f0e154b1d677ce0cd2a1ecd8f7a76782a508a3fd714832f0cf3e47c2"
+    },
+    {
+      "path": "v2/maixcam2_capture_app/capture_ui.py",
+      "bytes": 7964,
+      "sha256": "b9e9683f21b4ff68817f2eaa2e8513645799a53d566d59c32d204f317490479f"
+    },
+    {
+      "path": "v2/maixcam2_capture_app/main.py",
+      "bytes": 14288,
+      "sha256": "f3f825af3d03c94c47b210819a4d1d120f3b23596e85a51ba20b95c3c78bd8b0"
+    },
+    {
+      "path": "v2/maixcam2_glint_app/README.md",
+      "bytes": 19184,
+      "sha256": "b2db329bf77d05a8746b1962cbc13bc9129cb1ed42c27a0e0bfa6025f620259c"
+    },
+    {
+      "path": "v2/maixcam2_glint_app/app.yaml",
+      "bytes": 415,
+      "sha256": "6cf5eed18547555a73d8f70df41ce4fb6672c5c75afe945588db1412c7564131"
+    },
+    {
+      "path": "v2/maixcam2_glint_app/glint_panel.py",
+      "bytes": 13389,
+      "sha256": "0edca0aff7496606cff98e87bcd887bca908473e3ea43a39b136a298089dfec9"
+    },
+    {
+      "path": "v2/maixcam2_glint_app/glint_panel_view.py",
+      "bytes": 11588,
+      "sha256": "08da0c3e5822cb3fb7d19157fd34cb124ff2696556c88f4700170eb977bf6494"
+    },
+    {
+      "path": "v2/maixcam2_glint_app/glint_settings.py",
+      "bytes": 3058,
+      "sha256": "366cb2a5217a45299a73054ac2a139eaccdca1f4e5c6a8cb26109eb752bb00d5"
+    },
+    {
+      "path": "v2/maixcam2_glint_app/main.py",
+      "bytes": 14518,
+      "sha256": "4cbd9e1700a53414dea1c623bedc647977a218afacd19b866cc807dfa5043c5a"
+    },
+    {
+      "path": "v2/maixcam2_parallel_glint_app/README.md",
+      "bytes": 5476,
+      "sha256": "f9090ba52717e14d195cf44794b02b6a4d4fe50a10d673b02e9a41202d6c3e75"
+    },
+    {
+      "path": "v2/maixcam2_parallel_glint_app/app.yaml",
+      "bytes": 453,
+      "sha256": "157adb4fffed97b2051004a4f6734cf8d351daffa3ae698bb6fa145138931bd7"
+    },
+    {
+      "path": "v2/maixcam2_parallel_glint_app/main.py",
+      "bytes": 1590,
+      "sha256": "b400126bdb16a06f33239162450d5f72738cbc46f6383a24c83b1f5b9565dd3a"
+    },
+    {
+      "path": "v2/maixcam2_tailscale_app/.gitignore",
+      "bytes": 19,
+      "sha256": "bf7224daa29be47cef87a50b0351d18e729d129be606faa8e4718116d6e51d87"
+    },
+    {
+      "path": "v2/maixcam2_tailscale_app/README.md",
+      "bytes": 1982,
+      "sha256": "f26b8b1f88da343ceda91fa1aae1b149aa09b6885895c0bb06f49b2b4627dc57"
+    },
+    {
+      "path": "v2/maixcam2_tailscale_app/app.yaml",
+      "bytes": 289,
+      "sha256": "6d524be9c94bd04b392270a0d9fc1c23f2700b53d02dbf3ab2b7825d48bc3871"
+    },
+    {
+      "path": "v2/maixcam2_tailscale_app/assets/icon.png",
+      "bytes": 789,
+      "sha256": "4c5c48a8262761ec67bc48dcb2ac8d2699ecf484d4e383bb13cea1688fabb3bf"
+    },
+    {
+      "path": "v2/maixcam2_tailscale_app/backend.py",
+      "bytes": 2821,
+      "sha256": "3123ffa1cc71fb6923ccc1e4c0fc59c8eeb7317f8e58f9012315e90058b392b9"
+    },
+    {
+      "path": "v2/maixcam2_tailscale_app/main.py",
+      "bytes": 4282,
+      "sha256": "cc789dfff4783dfca0ccab96201033d9081860bce8f64bc095fa47da26af8e27"
+    },
+    {
+      "path": "v2/maixcam2_tailscale_app/view.py",
+      "bytes": 3220,
+      "sha256": "ec24c91ca25582626f1c9cff529a2dc401fde4548512c95cbde3c6391d505f08"
+    },
+    {
+      "path": "v2/maixcam2_viewfinder_app/README.md",
+      "bytes": 2624,
+      "sha256": "a940c52fa0f9c612bd948781564b785555c27f603383de1836bf5dd3dd687372"
+    },
+    {
+      "path": "v2/maixcam2_viewfinder_app/app.yaml",
+      "bytes": 464,
+      "sha256": "c46485ae8c3183c0a001aae81ba00b3b5c466eab97d0a2e88c54eeab08ecc7c4"
+    },
+    {
+      "path": "v2/maixcam2_viewfinder_app/main.py",
+      "bytes": 14743,
+      "sha256": "0cac5e3d886748be7545b78f86f4a3427b5c84791cca77a4e0a9c8c65326a951"
+    },
+    {
+      "path": "v2/maixcam2_viewfinder_app/preview_core.py",
+      "bytes": 2877,
+      "sha256": "e54b8a2a9f709828aef4ff50f0cc9ab9fafc9ecf3fbd746de4e306bd86483908"
+    },
+    {
+      "path": "v2/maixcam2_viewfinder_app/preview_ui.py",
+      "bytes": 2368,
+      "sha256": "dd36a7659232f67781bdeec6311251b4f075a4e034abe19b640b0e4b6bc78331"
+    },
+    {
+      "path": "v2/native/CMakeLists.txt",
+      "bytes": 1725,
+      "sha256": "0e208537c5ce14678b8d23dbb5070f38799db8420be3c46896b577ff05d46c47"
+    },
+    {
+      "path": "v2/native/README.md",
+      "bytes": 5243,
+      "sha256": "1bdcb90e7ddefb66e110c928ac8304854833aa4d6331bd8e9719a26835fa9b3f"
+    },
+    {
+      "path": "v2/native/circle_refiner.cpp",
+      "bytes": 14074,
+      "sha256": "7297feae0095f29acf7975568046a60464e89c56b1422dc843ce306f07c7d719"
+    },
+    {
+      "path": "v2/native/ellipse_numerics.cpp",
+      "bytes": 3698,
+      "sha256": "67a9bacc55b4e47c9a22e6402f6b9a6eb9bdbf9c2b35c1f020d364699fdd5c30"
+    },
+    {
+      "path": "v2/native/glint/CMakeLists.txt",
+      "bytes": 1083,
+      "sha256": "67e16057b340c9b29b5c661e1b43437e0e54ca141345ab97aa231313c512fb1c"
+    },
+    {
+      "path": "v2/native/glint/README.md",
+      "bytes": 6191,
+      "sha256": "0b06b27022ba7ed4015febe5a3d6c404e20a950400ac5245fea137184b783a9f"
+    },
+    {
+      "path": "v2/native/glint/camera_gain_control.cpp",
+      "bytes": 5112,
+      "sha256": "b576f2b9345784f0bfdb88c6c41d6820f86ff3b8b3915ee77eccffca2eba2a13"
+    },
+    {
+      "path": "v2/native/glint/direct_white.cpp",
+      "bytes": 6040,
+      "sha256": "e620bb3cd1d590554d7e1dfb5eec0fd5932838f47c723e6a3a6b9cc655bbf646"
+    },
+    {
+      "path": "v2/native/glint/nv21_front.cpp",
+      "bytes": 4838,
+      "sha256": "156f64de269a58b8c6c979ad37e2a13dca23ebf81b32903c3d6cd68b434cd928"
+    },
+    {
+      "path": "v2/native/glint/white_glint.cpp",
+      "bytes": 6568,
+      "sha256": "886e869800b4eeab56810fc013198b85d785d8ddd3cac41e2e15e94b7a8e6141"
+    },
+    {
+      "path": "v2/native/ivps/CMakeLists.txt",
+      "bytes": 845,
+      "sha256": "00b77fd288f9d56800ad62dbf4d42092740cd6f96c3a2acb8823af93cd3d7566"
+    },
+    {
+      "path": "v2/native/ivps/README.md",
+      "bytes": 3053,
+      "sha256": "469bcf02115f76c2fecfdae947848f9e4e3dd0c994c9832d1bb365c6ba81c3b7"
+    },
+    {
+      "path": "v2/native/ivps/ivps_front.cpp",
+      "bytes": 8568,
+      "sha256": "9fef5e172593eced1f5013caca5dc9c2f693ee89ca836d659248fe6bc0562780"
+    },
+    {
+      "path": "v2/native/ivps/test_lifecycle.cpp",
+      "bytes": 4423,
+      "sha256": "fea5d6deb03f85ea589be6b6d812b62b5262615fbfc1c3891992b5b05d8ef34f"
+    },
+    {
+      "path": "v2/native/mandatory_numerics.cpp",
+      "bytes": 5227,
+      "sha256": "1a013f75de3c4f863bdc219e3a1061c4e42b123d7bee1b9f9b6af7a9cd35133b"
+    },
+    {
+      "path": "v2/native/native_cpu_test.cpp",
+      "bytes": 2952,
+      "sha256": "91113b2f08426d3a6775ad431d90fe81ae587fc312e3523bb84a70a1c00a7ea3"
+    },
+    {
+      "path": "v2/native/search_core.cpp",
+      "bytes": 15861,
+      "sha256": "7ea67aa57e4251e1598ffaa0f1aec18db43b64e5f47976f29de0e4caa6f4306f"
+    },
+    {
+      "path": "v2/native/tracking_cpu.h",
+      "bytes": 2191,
+      "sha256": "55ceabc23dc7aaa892a52b5491c6cdf2a8963ce06d8187421a039076d8b77d15"
+    },
+    {
+      "path": "v2/run-sphere.ps1",
+      "bytes": 1603,
+      "sha256": "0f05d60e95ed60fc91c04cdc213b7ada746693a3fe1da96a740c20552853f770"
+    },
+    {
+      "path": "v2/run.ps1",
+      "bytes": 1964,
+      "sha256": "3825dc01c7edf2286ae9906b64f0a7c2fe6350f6b0d8c95dfbd7f487386d15a6"
+    },
+    {
+      "path": "v2/src/arc_edges.cu",
+      "bytes": 6289,
+      "sha256": "5c2d4407bd2dad492ab8c85a5416a539092d14f464eef3d5e6f2cc0aa54850cb"
+    },
+    {
+      "path": "v2/src/arc_motion.cpp",
+      "bytes": 4969,
+      "sha256": "8cd4f12b69508e2c0e8ea03e37c0bd3128fc4ec93ec4d0141863ae8dd6d2ef8d"
+    },
+    {
+      "path": "v2/src/arc_motion.hpp",
+      "bytes": 1106,
+      "sha256": "9c641a2e82b23f828e0136d0fd8bd246bf9699eb1d70c99336178b757149023a"
+    },
+    {
+      "path": "v2/src/arc_types.hpp",
+      "bytes": 80,
+      "sha256": "9479c4487157113f747d0900c8561cffbfb62eebcf5f7f45e26dc083b34b6f80"
+    },
+    {
+      "path": "v2/src/bearing_track.cpp",
+      "bytes": 14824,
+      "sha256": "ee186e7c853bcab336d3c77f8f2c2523246adcb0aa649a9aed61326c2484a64b"
+    },
+    {
+      "path": "v2/src/bearing_track.hpp",
+      "bytes": 3185,
+      "sha256": "2ed33da8c7e10476edc2fad4d61d6ea60705e2666f537e9cfeaf9fe0edfc424c"
+    },
+    {
+      "path": "v2/src/frame_timebase.cpp",
+      "bytes": 6416,
+      "sha256": "53d47ad5234977811ef8d87067b9d1d4a615867940698db9e691156c694d4b36"
+    },
+    {
+      "path": "v2/src/frame_timebase.hpp",
+      "bytes": 1351,
+      "sha256": "8c89a4c9987c4dbcfb99ed272dae668694d47f31871b0f1be666e8641699630a"
+    },
+    {
+      "path": "v2/src/glint_geometry.hpp",
+      "bytes": 4579,
+      "sha256": "dc35328e647e30562818e9e72dad88e0e3e724cb376a1cc596eb540db80142ce"
+    },
+    {
+      "path": "v2/src/glint_main.cu",
+      "bytes": 31475,
+      "sha256": "5e0f2128445a7b7d5bbaa11003356c162acdfc450d0b52e4d46acfb4affb1a16"
+    },
+    {
+      "path": "v2/src/gpu_front.cpp",
+      "bytes": 6326,
+      "sha256": "7a8139fab0ae13c05840451f087d79d74516fc879aa328fa7c3475f10bd6d805"
+    },
+    {
+      "path": "v2/src/gpu_front.hpp",
+      "bytes": 2359,
+      "sha256": "cda2ecfaf4143dafc43e3889b9dfbf34575fd0026ab9c80b165df61906772630"
+    },
+    {
+      "path": "v2/src/kinematics.cpp",
+      "bytes": 8998,
+      "sha256": "597eb0bb6639884f8d228b4ec999a95ced010f8b9028c70e5a8337a2b670e28b"
+    },
+    {
+      "path": "v2/src/kinematics.hpp",
+      "bytes": 1780,
+      "sha256": "989961bb585ee054adf656c445f452b0a9177011d4bd3f4b7d020bce59867127"
+    },
+    {
+      "path": "v2/src/main.cpp",
+      "bytes": 17443,
+      "sha256": "c77dd9f4aff956d53da5d5cb0968ae67f89dbd7edc7d6e98ff7e37077b1ccce7"
+    },
+    {
+      "path": "v2/src/rail_outline.cpp",
+      "bytes": 13140,
+      "sha256": "738d7159d1e3f6e692cf6f11d167a49477c289540805a278fa8983e96ce6dd0d"
+    },
+    {
+      "path": "v2/src/rail_outline.hpp",
+      "bytes": 1044,
+      "sha256": "e34012fbe474c6c55d2713c761d3c7a7d8a0136dc6aeb0112fe7e653c4446973"
+    },
+    {
+      "path": "v2/src/sphere_consensus.cu",
+      "bytes": 10408,
+      "sha256": "fd60e9154cfbadc8487ad04dc0b16a29411231869687063f9210ad6588a89408"
+    },
+    {
+      "path": "v2/src/sphere_main.cpp",
+      "bytes": 18358,
+      "sha256": "bb3148d9bbfdf2848df7106ed7d7d89d035fa4942e83fe030ddeccf60d82c172"
+    },
+    {
+      "path": "v2/src/sphere_motion.cpp",
+      "bytes": 14312,
+      "sha256": "55bebf23cbe0fbdc6de7d1d2a0cabe896007412e448b882f3bfe193d46899e89"
+    },
+    {
+      "path": "v2/src/sphere_motion.hpp",
+      "bytes": 2937,
+      "sha256": "21a7b89922c274dcca8afd38bd6faf06529d8cb6fb60a971ef462afe02ed38b0"
+    },
+    {
+      "path": "v2/tests/bearing_track_test.cpp",
+      "bytes": 8830,
+      "sha256": "72b27e66cc8b1c87aecf4eedf4bbb1de9538b0fd635431e39db4f57b0bbccaa9"
+    },
+    {
+      "path": "v2/tests/encoder_index_test.cpp",
+      "bytes": 3331,
+      "sha256": "e3ea84acc1314f2ddf5aee068048e2e7552eaa3a0fc6bced62c68056e758d496"
+    },
+    {
+      "path": "v2/tests/fixtures/kinematics-reference.json",
+      "bytes": 594,
+      "sha256": "c0f6f39b928d11f88b464b18b7da34b3dfa2b1f2f260ecba86364eed474be770"
+    },
+    {
+      "path": "v2/tests/frame_timebase_test.cpp",
+      "bytes": 4234,
+      "sha256": "1bbb62eb3907505c4c85b4584b37ce35f4c08801733faba899367ab453f60bff"
+    },
+    {
+      "path": "v2/tests/kinematics_test.cpp",
+      "bytes": 7377,
+      "sha256": "efa4ecf8313b2ef6cec71af8e3f7a97e204ec93d4a4de12af58d9258f066ffc2"
+    },
+    {
+      "path": "v2/tests/scale_motion_test.cpp",
+      "bytes": 1807,
+      "sha256": "af7c7210dce8a241e60efcc7262884e5cbba23881a0ac2fd933962e1d7e817e6"
+    },
+    {
+      "path": "v2/tests/sphere_consensus_geometry_test.cu",
+      "bytes": 2133,
+      "sha256": "757e27ffb8afb4e597eb9cc199ef31b7728500fdb81cb8883d4cd6a32cab1c33"
+    },
+    {
+      "path": "v2/tests/sphere_geometry_test.cpp",
+      "bytes": 4752,
+      "sha256": "7989c31026c5de047c6ad88bd0ebbaff246a09ab7ca8952d0d9d691bf19df2b9"
+    },
+    {
+      "path": "v2/tests/test_aiisp_restore.py",
+      "bytes": 2989,
+      "sha256": "ee127ab7e6a1ef154c90bda2650c5f655baa6e55d344d826d54d1460e46eab09"
+    },
+    {
+      "path": "v2/tests/test_async_glint_assist.py",
+      "bytes": 2853,
+      "sha256": "8187ce33bfe7e32b34f145816df7e63f54f4d1b44af67dd008f182be3ccb76b8"
+    },
+    {
+      "path": "v2/tests/test_async_yolo.py",
+      "bytes": 5057,
+      "sha256": "6547618456647f9bd9b9a3812957431774f838399254aa45c045127d70bde3ac"
+    },
+    {
+      "path": "v2/tests/test_audit_reviewed_ball_boxes.py",
+      "bytes": 1981,
+      "sha256": "3e963fc457f59bb3523b02eca2dbb0b1e078c5c7c5980e75d82b675650b53184"
+    },
+    {
+      "path": "v2/tests/test_batch_component_filter.py",
+      "bytes": 3607,
+      "sha256": "cd3d5110bc74d7b673cb65c96429a48bcbf1ca91da012e26f165fb68ab8cce97"
+    },
+    {
+      "path": "v2/tests/test_batched_rays.py",
+      "bytes": 1694,
+      "sha256": "16d5432b6630eab48d93af301b9e3ca09f25d1cb8b4893c81c44e25ebf9da328"
+    },
+    {
+      "path": "v2/tests/test_bearing_comparison.py",
+      "bytes": 1384,
+      "sha256": "595ae6ca239c932261519977ed6dd0a4e25cb2e8650ca7fbca75529ca7fb5ce9"
+    },
+    {
+      "path": "v2/tests/test_bearing_output.py",
+      "bytes": 4408,
+      "sha256": "32739154a58d94a985885fa5d8ba00361384eb7a4c84292a1d7c4230332348b2"
+    },
+    {
+      "path": "v2/tests/test_boundary_continuation.py",
+      "bytes": 2150,
+      "sha256": "c2799e90716320e47631f9857b0fd37767612bab811a9cf1b0d753189e633eee"
+    },
+    {
+      "path": "v2/tests/test_boundary_review.py",
+      "bytes": 3645,
+      "sha256": "1df4cf172d276fc53081c462f78379c78d55d7d6d7e3e19fbbd99d352369a20d"
+    },
+    {
+      "path": "v2/tests/test_boundary_scale_reference.py",
+      "bytes": 7942,
+      "sha256": "5b6e89a68bde2a6b2a7e8e4cda1bfbbf72a23dcdedf662d9c076b0445b1a7861"
+    },
+    {
+      "path": "v2/tests/test_budgeted_outer_search.py",
+      "bytes": 3562,
+      "sha256": "db99b402e7de326023e6bb35526b5cda482e2e8709238768a914388242f08f37"
+    },
+    {
+      "path": "v2/tests/test_calibration_residual_audit.py",
+      "bytes": 1695,
+      "sha256": "35a21443c2fd9cdb2ee3ccb1e8ce6564078c9d08cc2a0340cb26c30cb6437e14"
+    },
+    {
+      "path": "v2/tests/test_camera_controls.py",
+      "bytes": 2559,
+      "sha256": "8ea8a9b1b60d47d2465302d126d7b27e51a6eff24f648883668960e3f8534315"
+    },
+    {
+      "path": "v2/tests/test_camera_gain_and_counts.py",
+      "bytes": 3733,
+      "sha256": "58abf2959d1809b45c4857a7e614b40b2982b79a9f28d1e3ea1843f222cf4ade"
+    },
+    {
+      "path": "v2/tests/test_camera_pair_probe.py",
+      "bytes": 2921,
+      "sha256": "6ed2d3a2b412fb44a99a5e17b18d86d5207ba2b7319a1bc122e674da14159880"
+    },
+    {
+      "path": "v2/tests/test_camera_view_comparison.py",
+      "bytes": 749,
+      "sha256": "41f6b7256e6e628260ded8da2bbd5bc48bd8fbe56535ddabd5f953317fbfbe90"
+    },
+    {
+      "path": "v2/tests/test_candidate_bearing.py",
+      "bytes": 2784,
+      "sha256": "c825ed105158ce88b00a455c1ac18ff70c0cc977facd21927f4e3710a87a3ad3"
+    },
+    {
+      "path": "v2/tests/test_candidate_model_pin.py",
+      "bytes": 1063,
+      "sha256": "afde5a7ad447e54230d7b8a1bcaf4e6e809fdfc2bc56e86f3c13471ab0e6e62e"
+    },
+    {
+      "path": "v2/tests/test_capture_decimation.py",
+      "bytes": 9476,
+      "sha256": "e0b2b5684c3e1c063cdea3d73d15e9a1e30c389e2ab4616a8fa38d14b95cd016"
+    },
+    {
+      "path": "v2/tests/test_capture_preview_geometry.py",
+      "bytes": 4146,
+      "sha256": "e1d2cf64d2c021e8694eeea5cd5bbdc3e4e8ceeddbe799a45324adf009357727"
+    },
+    {
+      "path": "v2/tests/test_capture_rr_scope.py",
+      "bytes": 2119,
+      "sha256": "c7d5ec2a784252ab2cefbe1c463320ce582ac3c2d337575a5e85c0d8e4b7ae39"
+    },
+    {
+      "path": "v2/tests/test_centerline_glint_prior.py",
+      "bytes": 1525,
+      "sha256": "2bab87cc3e90d51394b5312838d6ad0cdf08bfc9655c316a068b7f6589d38595"
+    },
+    {
+      "path": "v2/tests/test_checkerboard_observations.py",
+      "bytes": 2070,
+      "sha256": "2bdcaed444e8919e8ebff86e6d646b7169d5c2848798ab6b3b1a656ae50a83d0"
+    },
+    {
+      "path": "v2/tests/test_checkerboard_support.py",
+      "bytes": 1487,
+      "sha256": "f484ee7523e4be295f7fe7c2de6635af8c925ea2bfcbc037db7aebb71866f45c"
+    },
+    {
+      "path": "v2/tests/test_color_anchor_reference.py",
+      "bytes": 4058,
+      "sha256": "23d29a0d0c4984c4bf9f3732ad6f056544c69af01c6ab33bed512ccee7492b7e"
+    },
+    {
+      "path": "v2/tests/test_comparison_metrics.py",
+      "bytes": 1729,
+      "sha256": "163aca9118bcce750edf33cfb90bed7bb0fe1f2e0056cc358e353543c9fcbece"
+    },
+    {
+      "path": "v2/tests/test_continuous_trace.py",
+      "bytes": 8565,
+      "sha256": "2a5bb6c612163fb9485a2f559b15aa93c1225d26487c74d069192f8efc4dca98"
+    },
+    {
+      "path": "v2/tests/test_controller_pitch_reference.py",
+      "bytes": 2203,
+      "sha256": "19885c93c0e45fda4805a3289c6ae0c16befbb0f71d6b992d955c53c7f46f3c4"
+    },
+    {
+      "path": "v2/tests/test_direct_components.py",
+      "bytes": 5189,
+      "sha256": "2f629f2434730833eb2fbd3775aa347fb22ea17677c37575ace061eba7b7e835"
+    },
+    {
+      "path": "v2/tests/test_direct_white_glint.py",
+      "bytes": 2746,
+      "sha256": "aa7c99377ef39f730b1630498f743e9e71888dda244a21bdd26e2d65ca3a6ccb"
+    },
+    {
+      "path": "v2/tests/test_direct_white_native.py",
+      "bytes": 3928,
+      "sha256": "c13e549e0640a3276e82c3907a02bbedac74dcb40a3659296d1f63d9be0d633b"
+    },
+    {
+      "path": "v2/tests/test_direct_yolo_fallback.py",
+      "bytes": 4964,
+      "sha256": "5eb55138d52ed19459cc56cf13099d5fadbc8f903823a7ab4db7bfa6a1c76fa9"
+    },
+    {
+      "path": "v2/tests/test_dynamic_rail_framework.py",
+      "bytes": 10551,
+      "sha256": "c23cb01af5624f00bbbbbafc281db076b86d871e3542e2a2ad59dbd204bcb7fd"
+    },
+    {
+      "path": "v2/tests/test_edge_profile_polish.py",
+      "bytes": 4615,
+      "sha256": "5c2bcf4b17d2fdc4cd5666499822a7edbd6f8ff88cc34ad1343c984ee9e94664"
+    },
+    {
+      "path": "v2/tests/test_ellipse_numerics_native.py",
+      "bytes": 2560,
+      "sha256": "ea4baa6d7224caac8e8860ea7c432f5bbc6f24fcae7b1c6d7f0312fffc83dff9"
+    },
+    {
+      "path": "v2/tests/test_fixture_labels.py",
+      "bytes": 1443,
+      "sha256": "45f44709e00ef92107dfe23e5a5c85ff4d93a1e3dd8a631863ca6fc4cc51b874"
+    },
+    {
+      "path": "v2/tests/test_fov_assumptions.py",
+      "bytes": 1197,
+      "sha256": "626cbb05fb49b9a37ec1f631ee5850b6f91ddb176373a269a87a8390c3363c1b"
+    },
+    {
+      "path": "v2/tests/test_gc_pipeline_restore.py",
+      "bytes": 11984,
+      "sha256": "97c15025b76aecd14b33849a98cd9e939de314c770dd3783783f36caa1bcf7e2"
+    },
+    {
+      "path": "v2/tests/test_glint_app.py",
+      "bytes": 9924,
+      "sha256": "0feef52549c6eb6e960b172f0173893e3bcfc20bb47521ffb2fe9f2848d72137"
+    },
+    {
+      "path": "v2/tests/test_glint_buffer_benchmark.py",
+      "bytes": 2057,
+      "sha256": "0a9b6484b6adb544e6dde4f328b32d2611f58b0564871c9b3de1192037cd0ea8"
+    },
+    {
+      "path": "v2/tests/test_glint_candidate_gate.py",
+      "bytes": 5165,
+      "sha256": "f27e26fe5731f8d9e5ae74597f98209f5c525affa5e4a5143cdf7eb1681b74ee"
+    },
+    {
+      "path": "v2/tests/test_glint_identity_tracker.py",
+      "bytes": 7083,
+      "sha256": "99398b2f359c10f9f3bdb58fc46f689405402f017429a845ae4f661d0df301f6"
+    },
+    {
+      "path": "v2/tests/test_glint_morphology_experiment.py",
+      "bytes": 4136,
+      "sha256": "155e18fca5277efa56a75577f4eb9069bc720c88ea0cc6a2aeb92e9b475e56f2"
+    },
+    {
+      "path": "v2/tests/test_glint_pipeline_post.py",
+      "bytes": 7812,
+      "sha256": "b94953c3ccbe264ed159206ce0e3e77e897337d98673fd87591d465d274754b3"
+    },
+    {
+      "path": "v2/tests/test_glint_priority_tracker.py",
+      "bytes": 4859,
+      "sha256": "428a425aa5665941a755f335ae0e08d5650251bfc7bd9818362380da070159ff"
+    },
+    {
+      "path": "v2/tests/test_glint_roi_editor.py",
+      "bytes": 2911,
+      "sha256": "ed4ac2eec12cce019baf533324b34b2dc68a6bf92b9d5b9541d0ef2424746f63"
+    },
+    {
+      "path": "v2/tests/test_glint_support_quality.py",
+      "bytes": 1993,
+      "sha256": "41028e7da92d152ca6e7f0535287b63d9debf95c9c2e1319fba0aa2bb418ba38"
+    },
+    {
+      "path": "v2/tests/test_image_chart_coverage.py",
+      "bytes": 4192,
+      "sha256": "2843e5e3e511084b78b2d62c41ee2fc025aae58ef814c0e54d39ef4f51993eeb"
+    },
+    {
+      "path": "v2/tests/test_intrinsics_sanity.py",
+      "bytes": 902,
+      "sha256": "8047f97f2c028b003f52d87b21aa53709d889874eb498ef0dd956fc32e9b2b72"
+    },
+    {
+      "path": "v2/tests/test_ivps_front_native.py",
+      "bytes": 2745,
+      "sha256": "d6ecf704db0370c4b7a8d505ade9acad7ede3fa3e08f6c2a0ece1f88d83cd0d8"
+    },
+    {
+      "path": "v2/tests/test_launcher_service.py",
+      "bytes": 1925,
+      "sha256": "3cd28d416c3877bfe1a851174fad7396b9382c5eee583b7654f45c2539f8f6e7"
+    },
+    {
+      "path": "v2/tests/test_light_schedule.py",
+      "bytes": 6939,
+      "sha256": "dace30d0900583781196dfe1d7901fda6017c8bd3abe944ecbf0015ad64a7cc7"
+    },
+    {
+      "path": "v2/tests/test_local_frame_pool.py",
+      "bytes": 2210,
+      "sha256": "05d02eb2fae9ebb4a56ec2cd7e363f6ae7a37b9a3514b9121563639d17deff89"
+    },
+    {
+      "path": "v2/tests/test_mandatory_numerics_native.py",
+      "bytes": 3488,
+      "sha256": "9c3d828b069afcd06b4b1887e66a039a13a9135833ab606d3a0250d67ea4f8e7"
+    },
+    {
+      "path": "v2/tests/test_manual_checkerboard_import.py",
+      "bytes": 2111,
+      "sha256": "c1a171b24c8c36297163fa0b16c02b35ea8171e68cb21dc19530e6230a0022ee"
+    },
+    {
+      "path": "v2/tests/test_material_capture.py",
+      "bytes": 19240,
+      "sha256": "975802ba7687603274050d1c8a4b4f741771dec3e6dd22ac7b31838f69d1e0e9"
+    },
+    {
+      "path": "v2/tests/test_moving_white_trough.py",
+      "bytes": 1847,
+      "sha256": "fdcab1bbfee5a3d571648bad008c370efb430feb95d2c84017872250e0ce727c"
+    },
+    {
+      "path": "v2/tests/test_nv21_front_native.py",
+      "bytes": 6339,
+      "sha256": "bdb99c6961c2f5e400173a876be32b68a6aa81e94be90e510704285b29e46578"
+    },
+    {
+      "path": "v2/tests/test_nv21_roi_shared.py",
+      "bytes": 1416,
+      "sha256": "6db50798a175f5112baf982aa4a10be9ae1f900d51c961defaf782ab1d2b93af"
+    },
+    {
+      "path": "v2/tests/test_observation_association.py",
+      "bytes": 3196,
+      "sha256": "e7bd98b9bda9d5287a1e27acc74bf9654ec2526fcae2336b0207cd824b046d99"
+    },
+    {
+      "path": "v2/tests/test_observation_timing.py",
+      "bytes": 5073,
+      "sha256": "7613c7b55e7e6241748d9da7d21b85a8f0b73a6da9c3fbd465153085579fce1b"
+    },
+    {
+      "path": "v2/tests/test_outer_first_tracking.py",
+      "bytes": 18276,
+      "sha256": "7cc3563c2eb37169e1487ea13e934def65c12582d3352b7e375a2ee51b757b01"
+    },
+    {
+      "path": "v2/tests/test_outward_circle.py",
+      "bytes": 3867,
+      "sha256": "ec60802d8dd49704f66d02acd759b2e5a651425170ba3a47da71568fc67f5f3d"
+    },
+    {
+      "path": "v2/tests/test_owned_frame_copy.py",
+      "bytes": 1417,
+      "sha256": "04c0f2b2090d72cd3a39e6a44835228b45dcf64974f1e3bf573661c94aaedfce"
+    },
+    {
+      "path": "v2/tests/test_paired_boundary_calibration.py",
+      "bytes": 5411,
+      "sha256": "443cccb6413094e347a43dd86a4cc60b3a252411811d040268004c1d9ba1a12e"
+    },
+    {
+      "path": "v2/tests/test_parallel_app_baseline.py",
+      "bytes": 8303,
+      "sha256": "73fa5e785f1c6841ed45b5cb67e95fe8aa615c3b933353953e4ff198308d9a58"
+    },
+    {
+      "path": "v2/tests/test_parallel_circle_batches.py",
+      "bytes": 3431,
+      "sha256": "7107edb1a99141ddc8b16d59b29b32ee270bf2042ffb3ca72d597334a9e7da90"
+    },
+    {
+      "path": "v2/tests/test_parallel_glint_app.py",
+      "bytes": 16246,
+      "sha256": "305b344b0242e5e966bfde146f42a084ff954654219eb012c3880b02bffe27fd"
+    },
+    {
+      "path": "v2/tests/test_photometric_sweep.py",
+      "bytes": 2438,
+      "sha256": "cae9c7bff1708d4ea766c4ba0a5c28f73a4c6225cb6a1b6cdbdd202aac262250"
+    },
+    {
+      "path": "v2/tests/test_pixel_bearing.py",
+      "bytes": 3809,
+      "sha256": "bde9aa3bf643b74b8d7e86b7b711b2eef190045486eda955707451272b109083"
+    },
+    {
+      "path": "v2/tests/test_prepare_yolo_sample_pool.py",
+      "bytes": 3691,
+      "sha256": "ea36007d00baef001b10dbcf16b18441a38770c8599f7831b7a2056445823f9f"
+    },
+    {
+      "path": "v2/tests/test_profile_boundary_continuation.py",
+      "bytes": 2742,
+      "sha256": "b18d50aac2d23cbb75944e69a7a5d922f6f0112b046d91c0f0c336d9193c8c8a"
+    },
+    {
+      "path": "v2/tests/test_pseudo_continuation.py",
+      "bytes": 2369,
+      "sha256": "47b987400fb6d7cc71ec4fba6000a983bd345968daa464a8542c66232caf8648"
+    },
+    {
+      "path": "v2/tests/test_pseudo_outer_mapping.py",
+      "bytes": 2187,
+      "sha256": "190a4144c26711e3e484f078ab8f47d5930c6eacb16857d110d9851c8adf2704"
+    },
+    {
+      "path": "v2/tests/test_rail_spatial.py",
+      "bytes": 9212,
+      "sha256": "09dc39d7cbf8957e46f6798d55a77cdf7321a1dc41fb07179b040aaf7162c3ab"
+    },
+    {
+      "path": "v2/tests/test_receiver_runtime.py",
+      "bytes": 16598,
+      "sha256": "5a431607bbb06d4a2643d5bb0cc4435231eb3fec1aed6c3950a8ea083fa70d2f"
+    },
+    {
+      "path": "v2/tests/test_rect_yolo26.py",
+      "bytes": 1902,
+      "sha256": "b7c7dd448b62875d9a4c2729c59212a32161af21fe11c07fbe4e1bb1cd5d358d"
+    },
+    {
+      "path": "v2/tests/test_replay_observation_timing.py",
+      "bytes": 2125,
+      "sha256": "900357eda453280587766cf9716d6b8ce93c77f5ac0cafcb1df1aa2139b403be"
+    },
+    {
+      "path": "v2/tests/test_result_handoff.py",
+      "bytes": 7506,
+      "sha256": "58e1723c43b13450294ea5396bb2cfc8d5ddcc2bae324e9c54896faea1e2b70f"
+    },
+    {
+      "path": "v2/tests/test_result_latency.py",
+      "bytes": 1758,
+      "sha256": "c24573b6de6fc0c97a6e452b0f8ca15c0ac9dcfcd5fcea7094858adce8e92421"
+    },
+    {
+      "path": "v2/tests/test_result_sender_schedule.py",
+      "bytes": 2872,
+      "sha256": "7963214329ffc7aeaab4b241cf3ee0130acb1bac895c28bce966abb30e37c28a"
+    },
+    {
+      "path": "v2/tests/test_reusable_yolo_input.py",
+      "bytes": 2484,
+      "sha256": "b5cc52c35c1ed2cf30f324da912158a7e97e0ec9d38413918c5ab4188ce9b33e"
+    },
+    {
+      "path": "v2/tests/test_rig_geometry_v1.py",
+      "bytes": 7504,
+      "sha256": "2a808bab347837333574283a265612521f920d17b4f8e4ed3da8255acacd90ec"
+    },
+    {
+      "path": "v2/tests/test_rig_observation_joiner.py",
+      "bytes": 2472,
+      "sha256": "78594f59ca527c3ca4b0d4a19ef83b148a59669116f22547b5d19005f8d1fdb2"
+    },
+    {
+      "path": "v2/tests/test_rig_result_processor.py",
+      "bytes": 3483,
+      "sha256": "777224259fa8da44244ec864f14f3d33de0998cb2a8e99b94ba402f38c6e3252"
+    },
+    {
+      "path": "v2/tests/test_roi_stream_protocol.py",
+      "bytes": 3744,
+      "sha256": "db2f32628516db287e188542fae8c5bce564b73c5cc4118e85c0852addecc9e2"
+    },
+    {
+      "path": "v2/tests/test_sample_box_review.py",
+      "bytes": 5747,
+      "sha256": "90b5e304c0cffc6d97fa0c6244b27a69cc41e640aea82658ecbcd7b99ef3bdce"
+    },
+    {
+      "path": "v2/tests/test_saved_glint_yolo.py",
+      "bytes": 1785,
+      "sha256": "e861554dcb66de5b58f9ae1aaf98fca1daa0acc21ebc8b8a6323c6bb7b149e15"
+    },
+    {
+      "path": "v2/tests/test_scale_guided_boundary.py",
+      "bytes": 3047,
+      "sha256": "b6a3221301f2f5e453e8d1a092194d57b52523bdcb645f54e5de28e1e998ea7c"
+    },
+    {
+      "path": "v2/tests/test_scale_projection.py",
+      "bytes": 1437,
+      "sha256": "e1294c91002cfb9306a1756f08ad58170037b324115801c8777f2574e35ff529"
+    },
+    {
+      "path": "v2/tests/test_scene_coarse_association.py",
+      "bytes": 2341,
+      "sha256": "1d3e8133da3f4a0d19c03a4dcc598e52201be1b00fcc37ce8fe89e65e33fdc7f"
+    },
+    {
+      "path": "v2/tests/test_sender_timing.py",
+      "bytes": 7069,
+      "sha256": "6488cd46b326e12a39a116a272ba62f0ed366e72b43aef5dcd172823862ae416"
+    },
+    {
+      "path": "v2/tests/test_shared_stage_mailbox.py",
+      "bytes": 5798,
+      "sha256": "bea563d1a5b939f83d2c79e3716f4d096d4b4123c08eff14dd98d90748404c96"
+    },
+    {
+      "path": "v2/tests/test_slot_preview.py",
+      "bytes": 4082,
+      "sha256": "96a9c44aad837122a9dabf97fb3b0521abc4e2734b041145585914065fbb30e8"
+    },
+    {
+      "path": "v2/tests/test_stage_metrics.py",
+      "bytes": 2571,
+      "sha256": "a83b236205d70480826c190eb1857b0d9af0f6bbacd69af02318d2adeb3a5b44"
+    },
+    {
+      "path": "v2/tests/test_stage_profile.py",
+      "bytes": 1436,
+      "sha256": "16a3121ebb7089ed60da19baa4b6cf292e0cbe80a6bc23fd53206c64047dc10a"
+    },
+    {
+      "path": "v2/tests/test_static_glint_rig_candidate.py",
+      "bytes": 1818,
+      "sha256": "2f59abe592dd0f5eb7719dae1644900f3934748497b0820754300d883692b9a6"
+    },
+    {
+      "path": "v2/tests/test_support_boundary.py",
+      "bytes": 9583,
+      "sha256": "01055e0e30c3af96fdef31313b6ace16b351d9efff380eaeab9be2eeb1869111"
+    },
+    {
+      "path": "v2/tests/test_target_lock.py",
+      "bytes": 3361,
+      "sha256": "ebc0521e0c34f9b730da61a714882b2f06ab56bb626647c902ad4043c635a884"
+    },
+    {
+      "path": "v2/tests/test_tracking_cpu_native.py",
+      "bytes": 7431,
+      "sha256": "2abdc9f1d98eee3c78ec0e705029f9d21ce54212f0cef609b79d0bc1c2d1d06f"
+    },
+    {
+      "path": "v2/tests/test_tracking_metrics.py",
+      "bytes": 3717,
+      "sha256": "aeb20cc71cf0ea53bcc04ae47f053cf76a4de3115716a33cf67efb5c0b46f6e5"
+    },
+    {
+      "path": "v2/tests/test_tracking_native_frame.py",
+      "bytes": 4481,
+      "sha256": "7ba27ac37af46858856b276d144462761ce4a193f8fab128dbee166664c4be73"
+    },
+    {
+      "path": "v2/tests/test_tracking_replay.py",
+      "bytes": 12365,
+      "sha256": "8f22b900de25a92099f7db6b0043a1dce465333d9c8757d72ddc46c03db7ffcd"
+    },
+    {
+      "path": "v2/tests/test_tracking_runtime.py",
+      "bytes": 3575,
+      "sha256": "4d41741975e15ddab0d4aa7a5b4b9e10eed2b845beee3b957d0336fcd729874f"
+    },
+    {
+      "path": "v2/tests/test_triggered_nv21_evidence.py",
+      "bytes": 3331,
+      "sha256": "c8f4e7bd3cf36980bb8b130a786a65c5fdae6afa2492804b2c706ca68b3be6e7"
+    },
+    {
+      "path": "v2/tests/test_trough_end_reference.py",
+      "bytes": 6572,
+      "sha256": "0ca8a71454b2a51dc340ad7907d7c0401192ff80ff1c817d6076b705c83f4209"
+    },
+    {
+      "path": "v2/tests/test_trough_reference_batch.py",
+      "bytes": 1036,
+      "sha256": "346482e15c49c93536c8a5bd08b6596077ac45116b8c4b5c8c010da76ddc4f5a"
+    },
+    {
+      "path": "v2/tests/test_trough_strip_reference.py",
+      "bytes": 2223,
+      "sha256": "d680298da4cd1333135c300f223f53a3ca6678a331ad02b846e96f177e203626"
+    },
+    {
+      "path": "v2/tests/test_usb_clock_benchmark.py",
+      "bytes": 4841,
+      "sha256": "0ea540cf57d88dc7fa7e2fedb4ea1426635b3c487473cd6446683fdf1771d725"
+    },
+    {
+      "path": "v2/tests/test_viewfinder.py",
+      "bytes": 3748,
+      "sha256": "ed50882938f5f0540d7445068444bb3b3d15f5bc6098f9b3a3202778ef568829"
+    },
+    {
+      "path": "v2/tests/test_white_glint.py",
+      "bytes": 2238,
+      "sha256": "b3b8a3048c3aa7e19c13dd904609c470d7f7e1bf9c0c2bf083151d21c8872b0a"
+    },
+    {
+      "path": "v2/tests/test_white_glint_native.py",
+      "bytes": 4159,
+      "sha256": "f5242747c37ce1f682cf3b0fd2c7803f37f99ee43deaa6c00750b2ffc1868ae8"
+    },
+    {
+      "path": "v2/tests/test_white_trough_region.py",
+      "bytes": 1323,
+      "sha256": "cee336d4a21118ee77de93ca8f52373a20a1e19418abfc7706d7347c54e2464f"
+    },
+    {
+      "path": "v2/tests/test_yolo26_head_decode.py",
+      "bytes": 2401,
+      "sha256": "02424a1ace59b0f1968052e2a4315702c0aafa9b0d82e6364b1edf73aba5fc48"
+    },
+    {
+      "path": "v2/tests/test_yolo_roi_input.py",
+      "bytes": 1631,
+      "sha256": "b2318b27f21783a43041bc82806220af5a4a6755d4cb0cee3c802803ffe74d62"
+    },
+    {
+      "path": "v2/tools/analyze_balanced_pipeline.py",
+      "bytes": 4921,
+      "sha256": "375840c2b8f8dff9b66d80ef65734029f7d4921786ed401bc6712705cc9005ac"
+    },
+    {
+      "path": "v2/tools/analyze_cam2_reference_batch.py",
+      "bytes": 6313,
+      "sha256": "4a45e92de0946b834f7673a9d5e40467fef33cc5c83aee9a123fa890643287cf"
+    },
+    {
+      "path": "v2/tools/analyze_direct_pseudo.py",
+      "bytes": 7339,
+      "sha256": "1b2e613cc8e5063cc26a1a8869e1ec78859326502438348877004a5fc2bc93cf"
+    },
+    {
+      "path": "v2/tools/analyze_glint_sensitivity.py",
+      "bytes": 1865,
+      "sha256": "9453fe02a7e30b9eb43b368d08669449bb57a5e934fd0246ae21f18bc7270e93"
+    },
+    {
+      "path": "v2/tools/analyze_pseudo_first_yolo.py",
+      "bytes": 7637,
+      "sha256": "ef9e9b70f970a1ce11aa79668418c1c39714f83ff7e2fa7b51c569830dc03229"
+    },
+    {
+      "path": "v2/tools/analyze_quality_latency.py",
+      "bytes": 8189,
+      "sha256": "c7b22e7a23099667aba180bf9be4300b07dff4592e3cb2ce826f1d68fba763aa"
+    },
+    {
+      "path": "v2/tools/analyze_search_budget.py",
+      "bytes": 4946,
+      "sha256": "f575fb8be5ded8196fc16ae3340c4ed89d17bc86de8bdd6d0294e2798ad1f7e3"
+    },
+    {
+      "path": "v2/tools/annotate_glint_quality.py",
+      "bytes": 1922,
+      "sha256": "d46baa9e603e5172beaef7ecd9ae51f37d0a0e8761415286f2009e958d8d21e2"
+    },
+    {
+      "path": "v2/tools/apply_bearing_track.py",
+      "bytes": 3175,
+      "sha256": "0dc1d5afa91fdcb4d7f37d1f47563e278bf4cc1980ca839fc926684f52246d10"
+    },
+    {
+      "path": "v2/tools/async_yolo.py",
+      "bytes": 10378,
+      "sha256": "ed5a06705c57ade399b4ab76fb9d80daca8b1fe21b68450a590f71efb35d9f69"
+    },
+    {
+      "path": "v2/tools/audit_active_glints.py",
+      "bytes": 3875,
+      "sha256": "f7f9b7e3f0a33dd6fae541ebdd8bd832d6a9186a74a45687b8f26e26e0c21da0"
+    },
+    {
+      "path": "v2/tools/audit_calibration_residuals.py",
+      "bytes": 7163,
+      "sha256": "7504e46f3bcfa02d8cabafec2223caa6cb8faced1b3b15963e7e4e4723ef36bf"
+    },
+    {
+      "path": "v2/tools/audit_coarse_association.py",
+      "bytes": 4110,
+      "sha256": "8d5d150431f4796b011758cf7cbe585d6f716584abfb7bbe7f7dec50eb604ed7"
+    },
+    {
+      "path": "v2/tools/audit_edge_profile_polish.py",
+      "bytes": 4718,
+      "sha256": "33d53a3cab264d7d1692da872c750701af627a4ca3f7c838323ae98bf5cff186"
+    },
+    {
+      "path": "v2/tools/audit_glint_size_sensitivity.py",
+      "bytes": 8620,
+      "sha256": "98a9c9c855cdeb634609456957204a8a8719e97c0c7b93df141364a4c53940d6"
+    },
+    {
+      "path": "v2/tools/audit_ivps_glint.py",
+      "bytes": 5203,
+      "sha256": "4115768abe66dd3fc652b4065ab1cee68ce6537445ddf3654be62c58e9d1e511"
+    },
+    {
+      "path": "v2/tools/audit_local_gates.py",
+      "bytes": 3654,
+      "sha256": "80a9478e7bb1bd42f004caf3d5fe539ece9ab85bc2d64ada7995896cd1085a98"
+    },
+    {
+      "path": "v2/tools/audit_onboard_glint.py",
+      "bytes": 11495,
+      "sha256": "c9b431a4c6124541802040b070eb23c0b546579dbf7175c8b03b2db9a012b28f"
+    },
+    {
+      "path": "v2/tools/audit_polar_boundary.py",
+      "bytes": 4559,
+      "sha256": "527e35289e64e52ad276acb85996fc507f8db965f467d0531c67d201e5de60d0"
+    },
+    {
+      "path": "v2/tools/audit_pseudo_continuation.py",
+      "bytes": 10154,
+      "sha256": "cb3f2d40c828877691d326dc8ad66d71960c3edd568556e04dbd4cb994c4a096"
+    },
+    {
+      "path": "v2/tools/audit_pseudo_detector.py",
+      "bytes": 4160,
+      "sha256": "177fcd47897df957cfb77c200fbfc7110575f349ff7fc633052daae7e83c7ad4"
+    },
+    {
+      "path": "v2/tools/audit_radial_bank.py",
+      "bytes": 3430,
+      "sha256": "ca95506b25a13b42aaab5a4c374cb0fb8c2591f3f0ce612ee81c5ca29ec3dad0"
+    },
+    {
+      "path": "v2/tools/audit_receiver_replay.py",
+      "bytes": 3656,
+      "sha256": "198fcaa7e4dd0d26cbb1621f555b98d35f5e33f16ddfdb04b5c1572a7f288e15"
+    },
+    {
+      "path": "v2/tools/audit_recovery_reference.py",
+      "bytes": 3487,
+      "sha256": "87e0fb5025e1c0ad576a5f160f92aabc3c44fa5211e166e34892219c91a9665f"
+    },
+    {
+      "path": "v2/tools/audit_reviewed_ball_boxes.py",
+      "bytes": 8773,
+      "sha256": "86b78a6be5601ca0b34c5d0214ab87481ecc708689666bc559162c5b247e3514"
+    },
+    {
+      "path": "v2/tools/audit_scale_dropouts.py",
+      "bytes": 5261,
+      "sha256": "7bcf8987ee9b6c45d38b958ea65e5def3c26b873d399cccc8dc2f06d3f65cd95"
+    },
+    {
+      "path": "v2/tools/audit_trace_memory.py",
+      "bytes": 1952,
+      "sha256": "38487755a6d0cdebe75215cbe6e1edd167e8deaa96308c63aadf48a67d486665"
+    },
+    {
+      "path": "v2/tools/audit_tracking_lattice.py",
+      "bytes": 7466,
+      "sha256": "a3f33c48f210bf3eaca3568e6f35f64bdef845c5588909b76ba4a3cb05a21fc8"
+    },
+    {
+      "path": "v2/tools/audit_tracking_native.py",
+      "bytes": 7411,
+      "sha256": "1bb7bf059e7193cc299c95d18f7d233f7bd384ace44ae8e9f2e1545cb7379ada"
+    },
+    {
+      "path": "v2/tools/audit_tracking_polarity.py",
+      "bytes": 9074,
+      "sha256": "56bfc8980b63cceac760cbb2f51e76072881ccc5c542fd5111ffeeb926810cbb"
+    },
+    {
+      "path": "v2/tools/audit_tracking_review.py",
+      "bytes": 6553,
+      "sha256": "c4171d9728c42063176d0ed4478261e6555280e32d5dc68e7738b0b95ec1edf6"
+    },
+    {
+      "path": "v2/tools/audit_trough_ends.py",
+      "bytes": 4033,
+      "sha256": "747778138550d1b175d5cbd0838b8e8fa250a3c36f9bc4be247e79dff7fd1637"
+    },
+    {
+      "path": "v2/tools/bearing_output.py",
+      "bytes": 5434,
+      "sha256": "04e240ea2e581df99992cf5115192416cb00e062d9481d67979259369e7c34ed"
+    },
+    {
+      "path": "v2/tools/bearing_track_geometry.py",
+      "bytes": 2584,
+      "sha256": "87719278b1fb1681cd32f64a530a9153e71d6c0982e2389a801689a39268d5a7"
+    },
+    {
+      "path": "v2/tools/benchmark_active_glints.py",
+      "bytes": 3745,
+      "sha256": "4e3a3f569bf657d3c8ccc80acae59a9456347b8ec99b2eab4aec8dc733b1bb12"
+    },
+    {
+      "path": "v2/tools/benchmark_baseline_outline.py",
+      "bytes": 3207,
+      "sha256": "8188db1213366e0b644ac5d2820303bdbc2139715bcf4a23c6869dced4b4428d"
+    },
+    {
+      "path": "v2/tools/benchmark_blender_controls.py",
+      "bytes": 1320,
+      "sha256": "34e5f64f91898142b589dd5d313636dd1c316940419eb8bd7ad21c08a983d271"
+    },
+    {
+      "path": "v2/tools/benchmark_body_glint.py",
+      "bytes": 8527,
+      "sha256": "b737c6134b9ec950ca544be9ea20d746a30d8d2750bd3945d3a1a114e3a0cec1"
+    },
+    {
+      "path": "v2/tools/benchmark_cboard_poll.ps1",
+      "bytes": 5746,
+      "sha256": "d3a3f48bfb3c0c507a83aaadd71fdf1803abcbb7a9b40a7252f170493a833e6e"
+    },
+    {
+      "path": "v2/tools/benchmark_color_anchor_reference.py",
+      "bytes": 5124,
+      "sha256": "a42a279d3c2b501686c26b21fcd34e95f99fa6aa054f3a247c6d950a18ad47b8"
+    },
+    {
+      "path": "v2/tools/benchmark_convergence_velocity.py",
+      "bytes": 18757,
+      "sha256": "6903c5c045523476dc5079cca71dacbe18356063057f5c34039161013c4e64b1"
+    },
+    {
+      "path": "v2/tools/benchmark_direct_components.py",
+      "bytes": 6371,
+      "sha256": "decb702f50b3452ea5b5c0228b32374cb660bf9f528a29e8e8b2fa39bb668b8d"
+    },
+    {
+      "path": "v2/tools/benchmark_direct_white_board.py",
+      "bytes": 8606,
+      "sha256": "80cfdd68883f5cc98816c2e9757a4b121ae0c62eca9cf90df7875d8c82fb7a24"
+    },
+    {
+      "path": "v2/tools/benchmark_direct_white_native.py",
+      "bytes": 4784,
+      "sha256": "4ecbf7f15e95a64a5e9dc44cffbec886c48aa5a21777635bef21daa9b5f035ef"
+    },
+    {
+      "path": "v2/tools/benchmark_family_static.py",
+      "bytes": 2317,
+      "sha256": "83262e2b6f3fda8421979973e81f20b899c192dbbc7aff8a9ed702ebd5d52d0c"
+    },
+    {
+      "path": "v2/tools/benchmark_full_outline.py",
+      "bytes": 6034,
+      "sha256": "216075598702293b1667886b95d31b3206fe4d15245ea49baacf89c0502eb048"
+    },
+    {
+      "path": "v2/tools/benchmark_glint_buffers.py",
+      "bytes": 8966,
+      "sha256": "90c434bcad1625cff7c00d5a9dd53e422241191f3290a6911c9cb9d326d951db"
+    },
+    {
+      "path": "v2/tools/benchmark_glint_native.py",
+      "bytes": 4665,
+      "sha256": "9c6e98f13f41038cef7b530662a6954c576f9918d96c54c64e4f1f05f2ddabad"
+    },
+    {
+      "path": "v2/tools/benchmark_glint_pipeline.py",
+      "bytes": 29876,
+      "sha256": "cb4733b546636943bafd45ec3901dafde42421b5abf430029a96c22f4aa93584"
+    },
+    {
+      "path": "v2/tools/benchmark_guarded_static.py",
+      "bytes": 3390,
+      "sha256": "9dca0a6e759f916090f31e4dcbd396c48a5140ffc31261b69f228e97e521a7c2"
+    },
+    {
+      "path": "v2/tools/benchmark_light_matrix.py",
+      "bytes": 5593,
+      "sha256": "1f5b158b2d340a50bd1360852b633cc6aaa27fff9d54937ec5e1528d00723fbc"
+    },
+    {
+      "path": "v2/tools/benchmark_local_edges.py",
+      "bytes": 5890,
+      "sha256": "9813dd38cb058ed52022b2bef80609edf63ff70567c8a7916e2ef9eb1cb6f083"
+    },
+    {
+      "path": "v2/tools/benchmark_local_gate_runtime.py",
+      "bytes": 3118,
+      "sha256": "80a2ea130e87a8d4209b5681058413f50678edd806968038d4a125896933b33a"
+    },
+    {
+      "path": "v2/tools/benchmark_local_gates.py",
+      "bytes": 10231,
+      "sha256": "fd46c111cab0e1adcc550d3a5ce1f7b4fd966323dc8e5b02c025de4d67de7aa9"
+    },
+    {
+      "path": "v2/tools/benchmark_local_pipeline.py",
+      "bytes": 20462,
+      "sha256": "481512b634fe4eae68bae0c6d062e511cbd0f8a433eb9851edbe6303bc83e7f7"
+    },
+    {
+      "path": "v2/tools/benchmark_mandatory_numerics.py",
+      "bytes": 5294,
+      "sha256": "93242a38ab1351fdc897b33f30c9431e4dcaaed7ee6559b84ef36b67f4dd48bb"
+    },
+    {
+      "path": "v2/tools/benchmark_outer_first.py",
+      "bytes": 5105,
+      "sha256": "66c55ef79e1ef7cc444080e8264c120f761c8dfec536623abe6a4ad9b1a104dc"
+    },
+    {
+      "path": "v2/tools/benchmark_outline_1080p.py",
+      "bytes": 8126,
+      "sha256": "e1bc4363649c2fc2da39bbe2ca0d398ee5dbe5d2b55d991ed537ff1e4d6df168"
+    },
+    {
+      "path": "v2/tools/benchmark_outline_fallback.py",
+      "bytes": 6808,
+      "sha256": "655ed9749d3782ffa3698a49567f8164eebe0817154e90a538ce98441b92b58f"
+    },
+    {
+      "path": "v2/tools/benchmark_outline_radius_limit.py",
+      "bytes": 11360,
+      "sha256": "19095580ffd61a9d7b182311fa6fe11be56347f5a591c5956d01fbaf16bc8d0d"
+    },
+    {
+      "path": "v2/tools/benchmark_profile_cases.py",
+      "bytes": 3632,
+      "sha256": "ebf4cb56d83a464e5041149ccf58924185566ff7c1c929eeef4c6e129fe3a823"
+    },
+    {
+      "path": "v2/tools/benchmark_pseudo_continuation.py",
+      "bytes": 3887,
+      "sha256": "b1b1191bc8d6bc13314ffb7ebaec2f488c4778c3afe51cd0b76982eeed802386"
+    },
+    {
+      "path": "v2/tools/benchmark_pseudo_runtime.py",
+      "bytes": 9008,
+      "sha256": "76f64f58660c5553c722503725f2b9f050c5785345669dee2e459a5ef95a3276"
+    },
+    {
+      "path": "v2/tools/benchmark_rail_recovery.py",
+      "bytes": 8103,
+      "sha256": "c93ba497e8ccbbaa4307887ebcd98a53c0d0f326ccb70dc784f9dc4d1daf87dd"
+    },
+    {
+      "path": "v2/tools/benchmark_reference_capture_cpu.py",
+      "bytes": 3214,
+      "sha256": "6a2abf75fb83083ee883bfa5bedf9d21599d72662edd9ac89d67207e8500cfaf"
+    },
+    {
+      "path": "v2/tools/benchmark_scale.py",
+      "bytes": 3266,
+      "sha256": "a3a00763ec542283e06f51f9a3d631d22c1f260f2753afc213007a843c1cefb7"
+    },
+    {
+      "path": "v2/tools/benchmark_sphere.py",
+      "bytes": 7253,
+      "sha256": "28808e73b384cddfb850e1400cbc07c292109900f6dee80c9353d2d6f31251c7"
+    },
+    {
+      "path": "v2/tools/benchmark_standalone_outline.py",
+      "bytes": 6874,
+      "sha256": "639bdc99562b4953c849e1db02bae04d2a74f134e6d489eb80264d34378bbb52"
+    },
+    {
+      "path": "v2/tools/benchmark_support_circle.py",
+      "bytes": 6428,
+      "sha256": "73cb563b16b8c07c588724a69d562bcfa88f00a56f519912b4fa9d4daf69c82a"
+    },
+    {
+      "path": "v2/tools/benchmark_support_targets.py",
+      "bytes": 8186,
+      "sha256": "370d8666ab8ba5cc0fd68da6073915d847d08b287903cf369a19684df833f84d"
+    },
+    {
+      "path": "v2/tools/benchmark_tracking.py",
+      "bytes": 4403,
+      "sha256": "45497acfdddda9cbc996f8046c77c9b369b3f03b6a36634427827c77504b18f6"
+    },
+    {
+      "path": "v2/tools/benchmark_usb_clock.py",
+      "bytes": 4788,
+      "sha256": "43c1f351c468d20b589c99fd393a5e94ec04b1222f50fabe72127c2cb85f5a9f"
+    },
+    {
+      "path": "v2/tools/benchmark_velocity_quality.py",
+      "bytes": 5946,
+      "sha256": "b64c4dca10dc28280a06be2ef9bb674a9dad0a9fbebe3755bc41d77c5d5b54a4"
+    },
+    {
+      "path": "v2/tools/benchmark_white_glint.py",
+      "bytes": 5273,
+      "sha256": "ea45c3396b551e0c73a9fbf571bf34d349d31752c38ec57a8992a71cf2684425"
+    },
+    {
+      "path": "v2/tools/benchmark_yolo_roi_pc.py",
+      "bytes": 6961,
+      "sha256": "ece9385e0331024dcb21836b47676f1b34357cbfdc0e28dc47e64b1a0c7f3d01"
+    },
+    {
+      "path": "v2/tools/blender_light_matrix.py",
+      "bytes": 5347,
+      "sha256": "a84e2bbf6cb7b53577bfcae2ff7cf6bb1d1e1e15f38cf9520d344a231ad8a9e1"
+    },
+    {
+      "path": "v2/tools/blender_make_fixture.py",
+      "bytes": 11825,
+      "sha256": "f3825587117cc3337845ac90c296e45447429d4a2dcac249c4b932c5cfbb0a7a"
+    },
+    {
+      "path": "v2/tools/blender_render_control.py",
+      "bytes": 2843,
+      "sha256": "420fbc415df4e6220d1df9b4e333c113bdd48ec4f3926cbff6b326ef5bcd28da"
+    },
+    {
+      "path": "v2/tools/blender_replay.py",
+      "bytes": 5128,
+      "sha256": "b1f983ee616cc60bc82f9505efa5fc63d028f0cdc6acac57dd8040049b987dea"
+    },
+    {
+      "path": "v2/tools/borrowed_nv21.py",
+      "bytes": 1032,
+      "sha256": "728076c91f9e0a2aaf7a81f3c736c085acb2b7018e02121fe9fc2645bd19fb90"
+    },
+    {
+      "path": "v2/tools/boundary_continuation.py",
+      "bytes": 5291,
+      "sha256": "725844cf1379727031b2a58d5cdf0ac49f8d76f73818ca3ff2d728ded18eb603"
+    },
+    {
+      "path": "v2/tools/boundary_family_tracker.py",
+      "bytes": 6733,
+      "sha256": "c45c867fb734b7b218aceec8a36bab5a8cb372e589b4d0ea1d647bb34b4f8e64"
+    },
+    {
+      "path": "v2/tools/boundary_review.html",
+      "bytes": 12853,
+      "sha256": "44109d89d88a011c062b6eafc55182e0296845b9bcb49e5d1422b456186d618c"
+    },
+    {
+      "path": "v2/tools/boundary_scale_reference.py",
+      "bytes": 6698,
+      "sha256": "4d7963a2b9953b78f75e2c15d3f5a8d91b3b53eb7a94a3c170db67d621b9c705"
+    },
+    {
+      "path": "v2/tools/budgeted_outer_search.py",
+      "bytes": 4269,
+      "sha256": "072757c5f8e8483f82fd6c935b825d1bb3edcbfc6b514ac9badd604751f378d8"
+    },
+    {
+      "path": "v2/tools/build_maixcam2_axmodels.sh",
+      "bytes": 2084,
+      "sha256": "c2b351347bd11f33cb7cbb9f737f5ebe1ae5afa7d9460761b5f081caff28a840"
+    },
+    {
+      "path": "v2/tools/build_maixcam2_yolo26.sh",
+      "bytes": 1552,
+      "sha256": "c886932e1dbff23438e06cce39f994e980ad49adc90de951ae04bc5f426ced6d"
+    },
+    {
+      "path": "v2/tools/build_reviewed_yolo26.sh",
+      "bytes": 1194,
+      "sha256": "2bf19f303fdd12b005adf540f01bc5566d5c1b68088e07a77cb8f5ff1f99a4fd"
+    },
+    {
+      "path": "v2/tools/build_tracking_regression_cases.py",
+      "bytes": 7184,
+      "sha256": "57b3410bd6c00dde949f4d832ff8dd0973f1ad434b562484a926d2b6822fedc1"
+    },
+    {
+      "path": "v2/tools/calibrate_maixcam2.py",
+      "bytes": 5662,
+      "sha256": "b52e61cb9e2a6725c804b31e4d15779c23dda20840b87b93d6488e38a14f7206"
+    },
+    {
+      "path": "v2/tools/calibrate_visible_grids.py",
+      "bytes": 8975,
+      "sha256": "7164650922eb014ab238e9f93e97c1ee2d78d1db815b3efd779b51756c33ddaf"
+    },
+    {
+      "path": "v2/tools/calibration_inputs.py",
+      "bytes": 565,
+      "sha256": "e1607a285d3ba06b7cd568fa81cd0bd51015f2f5d4e8d65132bd380288b86a19"
+    },
+    {
+      "path": "v2/tools/cam2_async_yolo.py",
+      "bytes": 2483,
+      "sha256": "8b542c8323e1d873cd0a8a708f11ab4e4f7b4dda7f1d7bdfd874592b7cb7e73c"
+    },
+    {
+      "path": "v2/tools/camera_controls.py",
+      "bytes": 1575,
+      "sha256": "4823e0a27e7d216ae7f05cc15b7fed30d5620adbc53655091f78f4a78d8870f7"
+    },
+    {
+      "path": "v2/tools/camera_gain_control.py",
+      "bytes": 4302,
+      "sha256": "a4aa0051ca16ab4fc8fd61fe97fa8fea23eee2e440716d94bc8a6432b8bfa0d6"
+    },
+    {
+      "path": "v2/tools/camera_light.py",
+      "bytes": 1134,
+      "sha256": "dc499c20f9e2c57c40b2f03769c87358ca6f490ecd03dc330ba8ee4de8e44606"
+    },
+    {
+      "path": "v2/tools/camera_pair_probe.py",
+      "bytes": 6189,
+      "sha256": "0e2be839f2051a08ee91f60ca971ef7478660fe3308c3344842fbad7577599f5"
+    },
+    {
+      "path": "v2/tools/candidate_bearing_config.py",
+      "bytes": 2209,
+      "sha256": "414355bcad13c39964649d1cbc016aa55dbc1c40f0e1fb855a8d2ab353e05e0a"
+    },
+    {
+      "path": "v2/tools/capture_maixcam2_calibration.py",
+      "bytes": 8095,
+      "sha256": "94c0742deea39d52ff994aed52bc81291f7392f724cc20631748ea215896a041"
+    },
+    {
+      "path": "v2/tools/capture_maixcam2_static.py",
+      "bytes": 4977,
+      "sha256": "dcc75b58b67e6efa4ef1f61e7d8e485cd8e982264dd250a64e03e04264f4b84a"
+    },
+    {
+      "path": "v2/tools/capture_rr_scope.py",
+      "bytes": 2670,
+      "sha256": "a22fdffa0a5d4bb96f514c2a73a6bac5d94bf6f677e5cbd65d7c08ddab35dbfe"
+    },
+    {
+      "path": "v2/tools/centerline_glint_prior.py",
+      "bytes": 4433,
+      "sha256": "05e525d3f54b11c9f60b6b614bdcf498eb11c18471713828b8ad8edc65675282"
+    },
+    {
+      "path": "v2/tools/check_bearing_track_geometry.py",
+      "bytes": 3935,
+      "sha256": "6db41c6f4ca12d7a6096fa3164c78efbd57dfd7bbc35fe89e5b21a59392a6a1b"
+    },
+    {
+      "path": "v2/tools/check_exposure_quadrature.py",
+      "bytes": 3824,
+      "sha256": "2453acc268c087023c206521932f2f994b116d8b1c8ca2334a50ce6e987ad0f0"
+    },
+    {
+      "path": "v2/tools/check_glint_geometry.py",
+      "bytes": 2505,
+      "sha256": "785d0d72885d336a4414364b09929f9f2b4d4f53af6141c41708eb50acd1bf05"
+    },
+    {
+      "path": "v2/tools/check_mitsuba_polarization.py",
+      "bytes": 4075,
+      "sha256": "ceae3823545d00346e16c15877c35d8b4265559ed60d65a619bb3d9295ff85d1"
+    },
+    {
+      "path": "v2/tools/checkerboard_observations.py",
+      "bytes": 3058,
+      "sha256": "0842cf1f5594399b252c33e7f64d1fa4a6a63a9e40f65dd1d4aba221cb713621"
+    },
+    {
+      "path": "v2/tools/checkerboard_support.py",
+      "bytes": 1841,
+      "sha256": "ede9abca7091c958cfa1236cfcca362c9c013a4fe7e65aad34fb1ce74af7552c"
+    },
+    {
+      "path": "v2/tools/color_anchor_continuation.py",
+      "bytes": 3248,
+      "sha256": "a5564f463badae1d781d73118b65e02757ea9e5aa9cd30c6daa55a7e06bf4f37"
+    },
+    {
+      "path": "v2/tools/color_anchor_reference.py",
+      "bytes": 9518,
+      "sha256": "f1232ca9667ac02f236312325815717cc51eb4ee51555148db55c6ae5ff85dc5"
+    },
+    {
+      "path": "v2/tools/compare_bearing_models.py",
+      "bytes": 10855,
+      "sha256": "1a6338c5ce888a3594febc83b9e458fa068943bcbc572b60c7f9e360f0e913aa"
+    },
+    {
+      "path": "v2/tools/compare_camera_views.py",
+      "bytes": 4943,
+      "sha256": "d668da846d846e19a3b27ea25eae67bc94f39c8da5b2d6977c30208fd9d4f1f5"
+    },
+    {
+      "path": "v2/tools/compare_edge_and_glint.py",
+      "bytes": 11467,
+      "sha256": "6877329b24e22c6410e5544932215d44bdedf335915bedfc4fe5c50640cd6304"
+    },
+    {
+      "path": "v2/tools/compare_filter_reference.py",
+      "bytes": 4267,
+      "sha256": "125cf441d043b46e72a9d7dadaa6e7279f238458ab47904147707de38835b653"
+    },
+    {
+      "path": "v2/tools/compare_yolo_outline.py",
+      "bytes": 4570,
+      "sha256": "623a65eaebe54ff4c36faa48b6f007302e1b8cfc189922d2a673a9d8c460c313"
+    },
+    {
+      "path": "v2/tools/comparison_metrics.py",
+      "bytes": 2992,
+      "sha256": "308275df20090d89b31f5aa9434a9c554813bddcd9b0b8947ea21552f662f2bd"
+    },
+    {
+      "path": "v2/tools/continuous_trace.py",
+      "bytes": 7519,
+      "sha256": "334b32b5c834cdf2cc09b61ed973326f5c2907f6a539859e0344e5ed051288e7"
+    },
+    {
+      "path": "v2/tools/controller_pitch_reference.py",
+      "bytes": 2160,
+      "sha256": "59e7d58ce57863974e11224d4d6216ab3702290a40ab0724a099e006eb784fda"
+    },
+    {
+      "path": "v2/tools/demo_rail_spatial.py",
+      "bytes": 2794,
+      "sha256": "aa09cc7e50918b6a754d173aa418bc84ad07675b54ba992701159d774b48dd5e"
+    },
+    {
+      "path": "v2/tools/diagnose_boundary_support.py",
+      "bytes": 4193,
+      "sha256": "56c440c851fae5abfd115a301364ffea8dbcf5840eb58e79dc7270a4f9fbe191"
+    },
+    {
+      "path": "v2/tools/direct_glint_nv21.py",
+      "bytes": 1517,
+      "sha256": "52e6e9d14159237b93c9e2dbc4a39320b10a8609a0f74814def4cf76fcea4527"
+    },
+    {
+      "path": "v2/tools/direct_white_glint.py",
+      "bytes": 6166,
+      "sha256": "ff784aa22466c29a98211f5137c203a13014be1edcbc17b5272ad4507dcdb3c4"
+    },
+    {
+      "path": "v2/tools/direct_white_native.py",
+      "bytes": 5080,
+      "sha256": "4548002095fb3465deda3102a89abcc763fb899846ab2e52ab79fde2b60564c5"
+    },
+    {
+      "path": "v2/tools/direct_yolo_fallback.py",
+      "bytes": 2091,
+      "sha256": "d469c5fd45ce2108a6e40c01ef4a611595c2abe3fd3dbe3de5a5812bac1fefa5"
+    },
+    {
+      "path": "v2/tools/distort_fixture.cpp",
+      "bytes": 2008,
+      "sha256": "70a916c0522ba9c74780deb988fa0a2cceeef51fecea2b934a223a40c8985ca9"
+    },
+    {
+      "path": "v2/tools/download_maixcam2_manual.py",
+      "bytes": 2993,
+      "sha256": "8ad541c75296238edf12382c4bee1e2bee48fa8a8267f0f4c27836c68df0fbc9"
+    },
+    {
+      "path": "v2/tools/dynamic_scale_reference.py",
+      "bytes": 6558,
+      "sha256": "2bb87b34d93d4926b7a117f07a0279f7432bb2b8fd28373c2dd08b4206d2c7bb"
+    },
+    {
+      "path": "v2/tools/edge_profile_polish.py",
+      "bytes": 6843,
+      "sha256": "e30420162f65bba6027e485a90e6df7036b0486fcf40cdc34133f33e25121a4c"
+    },
+    {
+      "path": "v2/tools/ellipse_numerics_native.py",
+      "bytes": 2820,
+      "sha256": "ee8b805f989ae596f8a091258d2f11bba45b607dbe6f7f7b396f33e5867f66b3"
+    },
+    {
+      "path": "v2/tools/encoder_quantization_budget.py",
+      "bytes": 2487,
+      "sha256": "0efc77298c36bc43bf6de55fc996f290d5f45a22a3f8d625024da762522b00c5"
+    },
+    {
+      "path": "v2/tools/evaluate_color_anchor_continuation.py",
+      "bytes": 4255,
+      "sha256": "91e4fa0fa34b09fdc454dc2a0ffcf356cfa869ee5b7bae103bbfeaa4af1c1421"
+    },
+    {
+      "path": "v2/tools/evaluate_color_reference_batch.py",
+      "bytes": 8660,
+      "sha256": "f058ade2ef592ce5e69f9f85fb220d2690cb03bd60f6a03fe4fb7b4ab035dc7b"
+    },
+    {
+      "path": "v2/tools/evaluate_mitsuba_study.py",
+      "bytes": 6134,
+      "sha256": "9b1292967725fb9dd79a503e6fdecaeae443913043e3ab94e771f6f45600b04c"
+    },
+    {
+      "path": "v2/tools/evaluate_outline_lighting.py",
+      "bytes": 9806,
+      "sha256": "230fb84e341be3b9f4ec043ebf7b252156988218fd3113068e4a79c1f14a97d6"
+    },
+    {
+      "path": "v2/tools/evaluate_reviewed_scale.py",
+      "bytes": 4629,
+      "sha256": "f7055604c98f7ff4a5e4005965f40471f576c43f28c1e371859ef9a42aaf70db"
+    },
+    {
+      "path": "v2/tools/evaluate_reviewed_scene_pilot.py",
+      "bytes": 5015,
+      "sha256": "b2b7d81b93abddcc7aaa711914f630c17bef7c5b71bb50e1d6f29331059be472"
+    },
+    {
+      "path": "v2/tools/evaluate_scene_yolo.py",
+      "bytes": 4289,
+      "sha256": "3e496138dbf09167b10e9d77cb1bad5222620ea4a1d9c7c903d8416c948c16f5"
+    },
+    {
+      "path": "v2/tools/evaluate_sphere_stages.py",
+      "bytes": 10381,
+      "sha256": "a61c7aa86ed965e28a41086a137201b2118bdfd9631eac9ec9bd8e8b02f65b0c"
+    },
+    {
+      "path": "v2/tools/evaluate_tracking.py",
+      "bytes": 7554,
+      "sha256": "ef0926e4e2b7c006f82a4357aeb985784f88d2e15f2a9e21fd3a34da20653c21"
+    },
+    {
+      "path": "v2/tools/evaluate_yolo26_pilot.py",
+      "bytes": 4167,
+      "sha256": "92219ef93105367c0f12e7b3ceb2a8eba4a0495c7e8b02d64eab3a2bcb0f0063"
+    },
+    {
+      "path": "v2/tools/evaluate_yolo_matte_holdout.py",
+      "bytes": 2142,
+      "sha256": "f5810bdba71db0476f63defd4340254a16e06ba52976ef36f7df03c46693e037"
+    },
+    {
+      "path": "v2/tools/evaluate_yolo_sphere_range.py",
+      "bytes": 9099,
+      "sha256": "48990c4de0976c645500ea00fd1850e1375208403afc0967c1194b5298c0d68d"
+    },
+    {
+      "path": "v2/tools/experiment_white_glint.py",
+      "bytes": 11930,
+      "sha256": "01fce57288b8951ab35ec4a73964807460f06544c4f4fc6a1fbe4f82d7420001"
+    },
+    {
+      "path": "v2/tools/export_reviewed_yolo26.py",
+      "bytes": 5537,
+      "sha256": "eb46d8025351a076035b3bdf2787f9f1b1c35dce5d9758df68533b26a1cc3b5b"
+    },
+    {
+      "path": "v2/tools/fit_boundary_review.py",
+      "bytes": 5121,
+      "sha256": "b2a14a0d8101e8d3011d59df5096b1c80cb87afbf6e2b538c3efa2e58f8f772a"
+    },
+    {
+      "path": "v2/tools/fit_paired_boundary_review.py",
+      "bytes": 1342,
+      "sha256": "42cfc3ad2e08175626a0f9a527af8674b64d6a650819323ac68d4919152f1735"
+    },
+    {
+      "path": "v2/tools/fit_pseudo_outer_mapping.py",
+      "bytes": 8358,
+      "sha256": "def07a96fea34e271adb722a047b60fd90fde763e77cab36ee27d066b4f7c4b5"
+    },
+    {
+      "path": "v2/tools/fit_yolo_bearing_bias.py",
+      "bytes": 7938,
+      "sha256": "c71445a10f74ce934a444c1e2caa2776353d46e18de5b1d8ecc67cd3ec5c8271"
+    },
+    {
+      "path": "v2/tools/frozen_glint_replay.py",
+      "bytes": 4314,
+      "sha256": "c320c86c257c433939b7ac6d58f92a87753c04059c7454a96047ed65d0600dad"
+    },
+    {
+      "path": "v2/tools/gc_timing_probe.py",
+      "bytes": 1673,
+      "sha256": "243bf11cd881e5157f81e4ec0bce522e7384ef7a84b7a2ea03bd9574fdff98c6"
+    },
+    {
+      "path": "v2/tools/generate_color_reference_batch.py",
+      "bytes": 6562,
+      "sha256": "6624c7d25e6539cc1eca8ab9148c6069a5941aaadca819fc79fd8dee0aea3745"
+    },
+    {
+      "path": "v2/tools/glint_candidate_gate.py",
+      "bytes": 4216,
+      "sha256": "a00bbfe0cab6bc64ad12082b74c9dbf279fb1d92cdd5f9812d8e192bbb18577a"
+    },
+    {
+      "path": "v2/tools/glint_geometry.py",
+      "bytes": 5173,
+      "sha256": "885ce664c631bd6251635054a873a57fceb2d120a10f0bcf66b7c2ffbf31b5c9"
+    },
+    {
+      "path": "v2/tools/glint_identity_tracker.py",
+      "bytes": 16775,
+      "sha256": "a3f23d78d7c21bfdf3cc90a82dd188c79f4a29f1a3395f80be1e79c4190df89d"
+    },
+    {
+      "path": "v2/tools/glint_morphology_experiment.py",
+      "bytes": 3351,
+      "sha256": "bb09ce376d71b9d963da885cf628fa23118cf27188429401591476692edee194"
+    },
+    {
+      "path": "v2/tools/glint_priority_tracker.py",
+      "bytes": 15121,
+      "sha256": "efcbfdbf145555426d531b694ba885395664b4b60e01daee577527f520312536"
+    },
+    {
+      "path": "v2/tools/glint_result_protocol.py",
+      "bytes": 7429,
+      "sha256": "e4cc92a7b7bd16fe33103e75621eed3b99dff1387d0e284d48f7749884d5a680"
+    },
+    {
+      "path": "v2/tools/glint_result_stream.py",
+      "bytes": 22850,
+      "sha256": "a81d9225cfe5e79fe63d6e6479986263a0c28546ae4e5d31b1d62f5eed4b5447"
+    },
+    {
+      "path": "v2/tools/glint_support_quality.py",
+      "bytes": 2341,
+      "sha256": "d94bb59820171a030a200a930c4f98f10fc969739d8faa6aefbc4d88590f129c"
+    },
+    {
+      "path": "v2/tools/hough_boundary_recovery.py",
+      "bytes": 2604,
+      "sha256": "425851d926a08da84edc0d668510f00402af7871d3e2f946f01b07bd92a4e5fa"
+    },
+    {
+      "path": "v2/tools/image_chart_coverage.py",
+      "bytes": 3801,
+      "sha256": "f907c53cd6bbb90677d7118aaea4b4698c9febae7a664609af43581d210f66dc"
+    },
+    {
+      "path": "v2/tools/import_manual_checkerboard.py",
+      "bytes": 4238,
+      "sha256": "3ba9566525b6c43addfb0accd5cf7540066feb64c626decbe52bb41554187cf8"
+    },
+    {
+      "path": "v2/tools/inspect_cam2_real_ball.py",
+      "bytes": 5323,
+      "sha256": "7e273d8fd47e8f07262d6ea250c2d4a4f4569f7b4c5ffa2b847e3c281d8ac306"
+    },
+    {
+      "path": "v2/tools/inspect_motion_batch.py",
+      "bytes": 1947,
+      "sha256": "c55aa842d1514687152e4d9c7d2feee4cdda761c48504646c82e5bb45536b7a5"
+    },
+    {
+      "path": "v2/tools/inspect_trough_scale.py",
+      "bytes": 3425,
+      "sha256": "5a0dbf48e4da407b0a1b84b0cc4fc08636177c194e10bca4603b9f711fea46a6"
+    },
+    {
+      "path": "v2/tools/intrinsics_sanity.py",
+      "bytes": 1329,
+      "sha256": "a5ec15c59b7e55192def4553347375c8bb345df518098afd4b189af60da7e09a"
+    },
+    {
+      "path": "v2/tools/ivps_front_native.py",
+      "bytes": 3796,
+      "sha256": "c30e17ead0f549dfb702dfbace08c4d42848c5e7964a38c49372cb66b0904cb6"
+    },
+    {
+      "path": "v2/tools/launcher_service.py",
+      "bytes": 1689,
+      "sha256": "46736aedf60ebc62468c3590e6aca29c514bcd72d0ff9a8a42e427b2941b486d"
+    },
+    {
+      "path": "v2/tools/light_schedule.py",
+      "bytes": 6788,
+      "sha256": "f08377d29c4491013aeb8b972239809ef47cc7ad0d0e2340a656bac3cd05cf52"
+    },
+    {
+      "path": "v2/tools/live_glint_pipeline.py",
+      "bytes": 43768,
+      "sha256": "611f1b8a7417c5a1a2f4050522a376a16e270e1b6b1281bc18fca0b6911ac587"
+    },
+    {
+      "path": "v2/tools/local_frame_pool.py",
+      "bytes": 5809,
+      "sha256": "157cb45f7ebb293e0b42c5ca7088709d14b9d512a9b6a235150391c724d1fe1a"
+    },
+    {
+      "path": "v2/tools/maixcam2_cadence_probe.py",
+      "bytes": 4189,
+      "sha256": "fd5fba42588249edb891ec5aa83b9e1d29286fea150c0cf637410dcda8977d5b"
+    },
+    {
+      "path": "v2/tools/maixcam2_capture.py",
+      "bytes": 7061,
+      "sha256": "a053edeac670423e319e96eaa8ef2736f577b36821d263fe9de3fb2e4005bc44"
+    },
+    {
+      "path": "v2/tools/maixcam2_roi_stream.py",
+      "bytes": 7754,
+      "sha256": "23543e56976fd33e6d2dae9d38ce4131796251bf41127173bf36605c793e85b9"
+    },
+    {
+      "path": "v2/tools/maixcam2_switch_probe.py",
+      "bytes": 4458,
+      "sha256": "c8bec844524a8bbd6c9c3e984b25045959319194914781b4b574670b69ee4116"
+    },
+    {
+      "path": "v2/tools/maixcam2_yolo_raw.py",
+      "bytes": 3581,
+      "sha256": "e5b585b9e62847b3d56279d9a771b03515430bae3650ffb971fc77c860cbe794"
+    },
+    {
+      "path": "v2/tools/make_arc_fixtures.py",
+      "bytes": 2244,
+      "sha256": "0707374942c58a4afc7ea73f5fd21bb41b92fa5b9f2e1567fe1a56c850313801"
+    },
+    {
+      "path": "v2/tools/make_scale_fixtures.py",
+      "bytes": 4103,
+      "sha256": "b69570d806965f7d435e7a48896a9dc6839c2a59022637941c63f5632fdc3081"
+    },
+    {
+      "path": "v2/tools/make_sphere_fixtures.py",
+      "bytes": 7780,
+      "sha256": "7c1c6dd87e55cf652ff886daf234e3eab24f988837cf22df73a9739a909ba087"
+    },
+    {
+      "path": "v2/tools/make_timing_fixture.py",
+      "bytes": 1527,
+      "sha256": "ab346e4accd12773447a01d62fed7b0faa4fc9db7c8d94f8a01de5e89d0ac61c"
+    },
+    {
+      "path": "v2/tools/make_tracking_benchmark.py",
+      "bytes": 5540,
+      "sha256": "fba3c7f4d68912349e2d3ddf8003b70cb4f90e082976ab0a4fa47d3418fa5ad6"
+    },
+    {
+      "path": "v2/tools/mandatory_numerics_native.py",
+      "bytes": 3718,
+      "sha256": "73df72f0976b7d1b7a20aa6d8aa6d0e256de6bd371757547dd1ea5a169da9835"
+    },
+    {
+      "path": "v2/tools/material_dataset.py",
+      "bytes": 7043,
+      "sha256": "b431a2b2fe2d54b27eb921db28ebf2dcc3f2694eaf2101a36bcb8c52cd5cb311"
+    },
+    {
+      "path": "v2/tools/materialize_continuous_capture.py",
+      "bytes": 3219,
+      "sha256": "b1f7d3351136c7f9f0971c61d9e2821ec85b982d19166788d7607b85a53e986d"
+    },
+    {
+      "path": "v2/tools/mitsuba_polarization_study.py",
+      "bytes": 6442,
+      "sha256": "9400150c5737e1ec2bd7f31d0ae8198a3ac1d0f7fa7918e0c700e8709ab52b59"
+    },
+    {
+      "path": "v2/tools/mitsuba_scene.py",
+      "bytes": 6766,
+      "sha256": "8e5f3c43d52ce7d29b47eb07de38842770ee94da8e7f91f1222de1b4a82dacd6"
+    },
+    {
+      "path": "v2/tools/moving_white_trough.py",
+      "bytes": 2276,
+      "sha256": "637797cdc067ad9ce0cb941df1142021ca0371e2e7a35773917094d81552ba3b"
+    },
+    {
+      "path": "v2/tools/nv21_front_native.py",
+      "bytes": 6011,
+      "sha256": "c01fc06a9b5129ca06a1ea40f0d42503b801502fdfdf77e4a4a95480469796a3"
+    },
+    {
+      "path": "v2/tools/nv21_roi_shared.py",
+      "bytes": 1766,
+      "sha256": "f1685942314175bca25f40fbb842e671c4cff0c242e9f5d919da07903bca01fe"
+    },
+    {
+      "path": "v2/tools/observation_association.py",
+      "bytes": 2092,
+      "sha256": "01a2958ae6c9af75c45f144cec30d62edde75ecacda7b5d98c999cb5ec84b8a9"
+    },
+    {
+      "path": "v2/tools/observation_timing.py",
+      "bytes": 6278,
+      "sha256": "d974a241c53aab0077bb4039e504e0a00120f7c92fb8bc46114b2d9cfaa8cef5"
+    },
+    {
+      "path": "v2/tools/outer_first_tracking.py",
+      "bytes": 17752,
+      "sha256": "82ee658c6ba59ceae0f13281004de9fc4035ede0a2d4e422ee9ce03c4fd0ace7"
+    },
+    {
+      "path": "v2/tools/outline_radius_probe.cpp",
+      "bytes": 3492,
+      "sha256": "3bd0cbec4ac235957f55f8cf467d49b46670f7d80e0f4036f624f69eb0b82cdb"
+    },
+    {
+      "path": "v2/tools/outline_resolution_probe.cpp",
+      "bytes": 4968,
+      "sha256": "339b78e559a197c99487be92fbcc451099a90acc20ade3399854fd59262cf2bc"
+    },
+    {
+      "path": "v2/tools/owned_frame_copy.py",
+      "bytes": 1585,
+      "sha256": "2dc1c74b47d17be098c9e77eb1705669bc11886af2249822bd03e717d717ae8d"
+    },
+    {
+      "path": "v2/tools/paired_boundary_calibration.py",
+      "bytes": 11021,
+      "sha256": "ae890fcb96df78d451ecd624735fe10f316e14c7e13607431ffc27b226146338"
+    },
+    {
+      "path": "v2/tools/paired_boundary_review.html",
+      "bytes": 16188,
+      "sha256": "2e0d7127cfd84654d31fc021a8da36272980cb796fbabbe9c8c7885ec56f20f8"
+    },
+    {
+      "path": "v2/tools/parallel_circle_batches.py",
+      "bytes": 3741,
+      "sha256": "271d4b549629ce8e694e3616826b7dce0623db19cd97383ab638b0aaadb98f26"
+    },
+    {
+      "path": "v2/tools/parallel_glint_app_baseline.py",
+      "bytes": 8740,
+      "sha256": "4e033f7bd93d2990edef00d4fc7b9d668f009c5ac05978261d50e4457ccaf495"
+    },
+    {
+      "path": "v2/tools/parallel_glint_pipeline.py",
+      "bytes": 19895,
+      "sha256": "3583586cd523bc72181b513f03360b1e07ec608eebe7129cc21793b69009fbf8"
+    },
+    {
+      "path": "v2/tools/parallel_glint_runtime.py",
+      "bytes": 2406,
+      "sha256": "a0b07054cfc0fb7aa7a6a56a61a2d2f581e8dff3b7d09eef5f22119849b5811e"
+    },
+    {
+      "path": "v2/tools/pc_yolo26_backend.py",
+      "bytes": 3737,
+      "sha256": "9f5dbd9293be9d46db1f45cd3ee4f1a81a4c0abbdd6af4fedd1cffdb294e3637"
+    },
+    {
+      "path": "v2/tools/perf_switch_recorder.c",
+      "bytes": 6227,
+      "sha256": "bc922b04cf4b3e86c466684810a4b71affac9cf0961ccddd5c6f8062defdc56b"
+    },
+    {
+      "path": "v2/tools/pixel_bearing.py",
+      "bytes": 3153,
+      "sha256": "8f67cb546f3c19b282bd852f8fa955981c40e748c0fe6450164f1abb6130dd25"
+    },
+    {
+      "path": "v2/tools/plot_reviewed_pseudo_mapping.py",
+      "bytes": 5964,
+      "sha256": "90d4404503a581514394235b155e0eb88c8786e0b4aba85f9a66466afb8c3c3c"
+    },
+    {
+      "path": "v2/tools/plot_yolo_bearing_control.py",
+      "bytes": 4202,
+      "sha256": "f673d3e275d4c64dad215c1406fee0647ce79735d2421855f0a5223ee1850fd2"
+    },
+    {
+      "path": "v2/tools/polar_boundary_proposals.py",
+      "bytes": 5883,
+      "sha256": "815df2973ab4435843c2bac11c19b3f7f3e8136d47d2ab1178ccb2cd1f1a86be"
+    },
+    {
+      "path": "v2/tools/prepare_body_glint_benchmark.py",
+      "bytes": 5843,
+      "sha256": "8ab3e85273cb2fc0449c164748b5450216bf68c0fa7f4c9b9639d0efe06328a1"
+    },
+    {
+      "path": "v2/tools/prepare_boundary_review.py",
+      "bytes": 10776,
+      "sha256": "62023dceccefc962e632dac8fd0a8113a2aa6e02762d0f49bffca126b3449b92"
+    },
+    {
+      "path": "v2/tools/prepare_cam2_real_replay.py",
+      "bytes": 1880,
+      "sha256": "7d51a60e9617ccb680b9b0dc30ef21eee63eefd120e25a97665ad37198690732"
+    },
+    {
+      "path": "v2/tools/prepare_cam2_scene_yolo.py",
+      "bytes": 4694,
+      "sha256": "5c5780385afcc0781a7bb46bd3d50ff41d24c1c65a073402a58e31d8068f3042"
+    },
+    {
+      "path": "v2/tools/prepare_capture_app.py",
+      "bytes": 2105,
+      "sha256": "89e73560c40bb5c4989553a77607f4e946e8d6c0bd9eae585f2fb959603c7eb1"
+    },
+    {
+      "path": "v2/tools/prepare_endpoint_review.py",
+      "bytes": 6264,
+      "sha256": "a7ab77efe1330eb3868f60a28b4951981d4380e9af46529151cc08d91191cb21"
+    },
+    {
+      "path": "v2/tools/prepare_fixtures.py",
+      "bytes": 2727,
+      "sha256": "fd057a879ae3a99754aa0b7607ed40ffaae6618a7a5d1d77e153474266a031ae"
+    },
+    {
+      "path": "v2/tools/prepare_glint_app.py",
+      "bytes": 2883,
+      "sha256": "40cc20ade4cadc11d26281a53f5a3a311a48b5e44804dbcc6c0cf543953961ad"
+    },
+    {
+      "path": "v2/tools/prepare_glint_native_fixture.py",
+      "bytes": 4111,
+      "sha256": "1f5f840cf6c4ea96a300872b9474c71e7a358fcdb2443f0ef6841e422888ed2b"
+    },
+    {
+      "path": "v2/tools/prepare_image_chart_calibration.py",
+      "bytes": 3002,
+      "sha256": "a4aa73cc1d07a0fe7b855baf983ba7217c319056407e53abd38aa7d6675f68f2"
+    },
+    {
+      "path": "v2/tools/prepare_local_pipeline.py",
+      "bytes": 4216,
+      "sha256": "ac0467964a305cbaafc80800ce2af62bb8ff1cb4ef14a4b684caa8803a1e1c79"
+    },
+    {
+      "path": "v2/tools/prepare_maixcam2_yolo.py",
+      "bytes": 6297,
+      "sha256": "a01a0fced8e365bcee48e08e86a768832ba33d597507597fb6cb2278e29d245d"
+    },
+    {
+      "path": "v2/tools/prepare_maixcam2_yolo26.py",
+      "bytes": 6849,
+      "sha256": "f67f507e9ff468743a72563ef6139bd6c0a749d6b8763392799b791aa204f7f6"
+    },
+    {
+      "path": "v2/tools/prepare_paired_boundary_review.py",
+      "bytes": 10611,
+      "sha256": "a9fa608a7dba80b30b7f99a8a7d1015ff43606c8c47f8e3ff41dad1db0df7a50"
+    },
+    {
+      "path": "v2/tools/prepare_parallel_glint_app.py",
+      "bytes": 3994,
+      "sha256": "817bc15aa5ee6c5e431305e9a149242a18fbd4335157cb238ed7d125822c0d40"
+    },
+    {
+      "path": "v2/tools/prepare_pseudo_runtime_benchmark.py",
+      "bytes": 2369,
+      "sha256": "1db35a8e78ce68e09398335d2268cdd961be532c1b9180b6f0c0b489cda4928b"
+    },
+    {
+      "path": "v2/tools/prepare_refinement_capture.py",
+      "bytes": 2211,
+      "sha256": "24b3ecc86994f782c19346031df5a086d7cbf65f977d5a7d232395bf0d32d7de"
+    },
+    {
+      "path": "v2/tools/prepare_reviewed_scene_pilot.py",
+      "bytes": 6838,
+      "sha256": "8c6140ee839a34a506d5e347dea46f79f6d3576d35f1a7f674999a0290ed1eab"
+    },
+    {
+      "path": "v2/tools/prepare_scene_candidate_coarse.py",
+      "bytes": 3374,
+      "sha256": "089baa29a132fdcbf3f9af45760da6d648f791a9d933c45eabe0facae15f3b45"
+    },
+    {
+      "path": "v2/tools/prepare_scene_tiles.py",
+      "bytes": 3257,
+      "sha256": "710d273e8ad41363354f3601e9856359d39ac7fe2c53528fc2936e36055e5463"
+    },
+    {
+      "path": "v2/tools/prepare_support_target_rois.py",
+      "bytes": 3657,
+      "sha256": "9771e290524fac755a0fd4ffff2da403dea91b595f54bf21c5a6b63cf42a602e"
+    },
+    {
+      "path": "v2/tools/prepare_video_coarse.py",
+      "bytes": 4430,
+      "sha256": "7ff5c2e8ea59bd0c4894d90510603d81173606d3e1280497873d77064fe42c21"
+    },
+    {
+      "path": "v2/tools/prepare_viewfinder_app.py",
+      "bytes": 1881,
+      "sha256": "de45d2201d4cbc34d091f46e2ac7820c6a98e933dfe324836475ee9805dac696"
+    },
+    {
+      "path": "v2/tools/prepare_yolo_hard_negatives.py",
+      "bytes": 5514,
+      "sha256": "1609b50c166b10bff4fd7a86b9442ca8891d10eaeedffcb6d78f392d8288ba3d"
+    },
+    {
+      "path": "v2/tools/prepare_yolo_roboflow_steelballs.py",
+      "bytes": 5122,
+      "sha256": "363872832c4f445009149bebba0ae4d4f48ae9001d7b76d64349089bac238f15"
+    },
+    {
+      "path": "v2/tools/prepare_yolo_sample_pool.py",
+      "bytes": 7307,
+      "sha256": "b643a4ff5decf3b19f6375878a93755a3ec743dfd784d7dcfeb00664d69ffd27"
+    },
+    {
+      "path": "v2/tools/prepare_yolo_steelball_tiles.py",
+      "bytes": 2481,
+      "sha256": "06f976a283c51c54a562400209305e90ecda939fd4caf88191f71627022b2c17"
+    },
+    {
+      "path": "v2/tools/preview_geometry.py",
+      "bytes": 1771,
+      "sha256": "e6edc7f2b79df871fac6bd94635333307f78d2e1041d6875f0b60c915cedd521"
+    },
+    {
+      "path": "v2/tools/probe_aiisp_capture.py",
+      "bytes": 4388,
+      "sha256": "73a0c7b5f3d7587d3d680f2db9d7b95ebbf2f8e8f21072a45c5813dd2582eb8d"
+    },
+    {
+      "path": "v2/tools/probe_glint_renderer.py",
+      "bytes": 3179,
+      "sha256": "783339c7291132275b6eff66058217d020a8d60c598dadcd84c215e15add5c56"
+    },
+    {
+      "path": "v2/tools/probe_ivps_native.py",
+      "bytes": 2568,
+      "sha256": "d3bee99d669a7ecd83d1ccdea7fb3aa2b681289a7751ce49a296c26c9ee76b87"
+    },
+    {
+      "path": "v2/tools/probe_ivps_rgb.py",
+      "bytes": 2923,
+      "sha256": "481e966e56f5b129587afa5deb44ad55885bfb0de5f1ac9a8990908b0893a463"
+    },
+    {
+      "path": "v2/tools/probe_outer_circle.py",
+      "bytes": 4060,
+      "sha256": "513df7036c52487271fcbe0403e79d4bda2963a312cb0a2ee8d44ddae5e8733e"
+    },
+    {
+      "path": "v2/tools/profile_boundary_continuation.py",
+      "bytes": 6686,
+      "sha256": "8e105e212784c43e0fd7c75918b9767d2624ac6e7554c69107cb444030b0479f"
+    },
+    {
+      "path": "v2/tools/profile_direct_white_board.py",
+      "bytes": 2545,
+      "sha256": "ccaa839b0cccc46470b60620ac57f464c735c1f6392a8ce092875da5835a52a7"
+    },
+    {
+      "path": "v2/tools/profile_polish_pipeline.py",
+      "bytes": 3070,
+      "sha256": "1b25172dafd0fffb014f2025ebf96e3013a6d717bca6536383c6ff914299dc16"
+    },
+    {
+      "path": "v2/tools/pseudo_boundary_continuation.py",
+      "bytes": 4385,
+      "sha256": "be4dd4cd1ada142c1f942fdeffdea602ee2d214e05e94dbd18db2c78671b8c74"
+    },
+    {
+      "path": "v2/tools/pseudo_boundary_detector.py",
+      "bytes": 3693,
+      "sha256": "3fcfb264f5bf3aa1dda77d7b1a1d36ba657852fd460437788e8f1a213582bf1d"
+    },
+    {
+      "path": "v2/tools/radial_boundary_bank.py",
+      "bytes": 6410,
+      "sha256": "3fc00b9eae4fad231deeb630d4b7201c28db0380ea21421bbb7bd481b01f4cfa"
+    },
+    {
+      "path": "v2/tools/rail_filter_replay.cpp",
+      "bytes": 3308,
+      "sha256": "4ab308c903b03880b7556c81012416993bc3aecca038032dd8b03c0efe00ceb3"
+    },
+    {
+      "path": "v2/tools/rail_observation_pipeline.py",
+      "bytes": 4480,
+      "sha256": "aa76ca36d5f1dcec32478809d22c3f5c0f2e5921938fc4d85cdea5c15c445a4e"
+    },
+    {
+      "path": "v2/tools/rail_spatial.py",
+      "bytes": 14603,
+      "sha256": "bcb7a377f74695b2402da5e94c580e7ca270de2784c8a57a9adbe7c6da253a46"
+    },
+    {
+      "path": "v2/tools/receive_glint_results.py",
+      "bytes": 5834,
+      "sha256": "591fcf2b1c2f7a047699ca456eca8d86c25db9fe914fd95d5ebf7c0816543ff9"
+    },
+    {
+      "path": "v2/tools/receive_glint_service.py",
+      "bytes": 6916,
+      "sha256": "76917e2ac7f2a2405f7728cc507e45394466c68dbbacc58936d377d7d16c57e7"
+    },
+    {
+      "path": "v2/tools/receive_roi_stream.py",
+      "bytes": 8181,
+      "sha256": "46fe99c51a6746ddd61103aaecf12e0afdb76e96470af17aa11ddc84769bb0be"
+    },
+    {
+      "path": "v2/tools/rect_yolo26.py",
+      "bytes": 5387,
+      "sha256": "f0d1ffcafa80af5ad3060e79212a555f372ece69dd7014fa00975aa128460d27"
+    },
+    {
+      "path": "v2/tools/refine_support_boundary.py",
+      "bytes": 2711,
+      "sha256": "0c1ca83ac0e6dc2151addc2ff724794b39a82bb81115276cd85045c0ecbeeb6f"
+    },
+    {
+      "path": "v2/tools/refine_support_circle.py",
+      "bytes": 8376,
+      "sha256": "b7a6cf6b0fab6c681a00c6529feae686e86e3390be2920499ad1d1c0bbbd2251"
+    },
+    {
+      "path": "v2/tools/refine_support_ellipse.py",
+      "bytes": 12672,
+      "sha256": "1369afe049979547dba3f0d6bed1de928a70ed51968f833301b200fe959f4f0a"
+    },
+    {
+      "path": "v2/tools/render_bearing_reference.py",
+      "bytes": 11909,
+      "sha256": "538d34e56fdb519056d8bfd7d2474b033c26bb0bcbf31eaa00251223f2a6bf54"
+    },
+    {
+      "path": "v2/tools/render_boundary_comparisons.py",
+      "bytes": 12590,
+      "sha256": "660ffd2925fd9c3a84798f2aa014bfa6044ed41c8aca8751256c714347298f11"
+    },
+    {
+      "path": "v2/tools/render_color_reference_status.py",
+      "bytes": 5530,
+      "sha256": "62f446fc3d47aa46ae9fdbfff686991aaf86dd7e14507c2f4094921dde6ab779"
+    },
+    {
+      "path": "v2/tools/render_direct_pseudo_comparison.py",
+      "bytes": 6651,
+      "sha256": "8a856daadb77b4f0c05346a97854c15fa7d35f3802fef20613501bb4f8b0ef9b"
+    },
+    {
+      "path": "v2/tools/render_gc_latency.py",
+      "bytes": 6528,
+      "sha256": "34e9bb314e63e89efc123c66fe13db97b8bafe664ce97e1ce8d7d217638fbb4c"
+    },
+    {
+      "path": "v2/tools/render_ivps_audit.py",
+      "bytes": 3968,
+      "sha256": "c7fe1aa05c09587207b6306bb8326f4e15188c7a1ca8f905509e7d03afc3e095"
+    },
+    {
+      "path": "v2/tools/render_live_glint.py",
+      "bytes": 6400,
+      "sha256": "0d79adb18163b30f5053504bd035c3bbf24f7fedce0dc4442f085b463cbfa06b"
+    },
+    {
+      "path": "v2/tools/render_onboard_glint.py",
+      "bytes": 6845,
+      "sha256": "520f1fb5d9d3570b801c10e33ef56a7bb530d01b4c15a5c1aee8c4f4f352878d"
+    },
+    {
+      "path": "v2/tools/render_outer_first.py",
+      "bytes": 6411,
+      "sha256": "38e2e539279fde7f67d700fa3f0c03c041aa327295f3109781ebc06a84dad9d9"
+    },
+    {
+      "path": "v2/tools/render_outline_lighting.py",
+      "bytes": 6416,
+      "sha256": "b16979d61656b256d9035b845892feba21173c99d37403a0b7419cfba64a200b"
+    },
+    {
+      "path": "v2/tools/render_pseudo_continuation.py",
+      "bytes": 5911,
+      "sha256": "05a28cce87dddfa70e06031bb185de2b67c9abb6e28f661cd8ed440bf1013b97"
+    },
+    {
+      "path": "v2/tools/render_pseudo_mapping_audit.py",
+      "bytes": 2170,
+      "sha256": "44e4a49df53cd9a26ed4d1fca29bf80966098fde154c629f4d6cc752c8457a2e"
+    },
+    {
+      "path": "v2/tools/render_recovery_audit.py",
+      "bytes": 3858,
+      "sha256": "e10f38b3090fb37cedb2b26017c0a3f8a02fbd2279b815b1e8aa4f97b8a2945f"
+    },
+    {
+      "path": "v2/tools/render_roi_outline_comparison.py",
+      "bytes": 5841,
+      "sha256": "a6f7e7cf5c1c3e1b60ef64088330629e43985cf4752b336c60b9a53d00d9f60a"
+    },
+    {
+      "path": "v2/tools/render_tracking_replay.py",
+      "bytes": 11572,
+      "sha256": "c67dddbdb5c40e5df9031edbdb5ea7d83c4e1278593fd5a3c4742056255f0e20"
+    },
+    {
+      "path": "v2/tools/render_white_glint.py",
+      "bytes": 5938,
+      "sha256": "79dc8be5fe2af60ed2a75aad22190c97e3a73d42634e4d66c790d63b1e2d9630"
+    },
+    {
+      "path": "v2/tools/render_yolo_roi_comparison.py",
+      "bytes": 7060,
+      "sha256": "d39c04e9c7bdb2c9a54f135794fe71e7743a94086c90fbd562fd7bb34679bf9d"
+    },
+    {
+      "path": "v2/tools/render_yolo_steel3mm.py",
+      "bytes": 7673,
+      "sha256": "b8deb2c67167de3b6eeed8f0b186d47e27ed10f08c22a8ffdca772f38e57a86a"
+    },
+    {
+      "path": "v2/tools/repair_active_glint_fixture.py",
+      "bytes": 4755,
+      "sha256": "4ec708dbcb6bc27bd7b2271767ad02e647b128aefac78d222f3e7fc8b000309e"
+    },
+    {
+      "path": "v2/tools/replay_bearing_output.py",
+      "bytes": 3675,
+      "sha256": "94429b99b59e31b31d36fce2c01088d4aac3414a28808faad2fc6360b174d505"
+    },
+    {
+      "path": "v2/tools/replay_boundary_patches.py",
+      "bytes": 1786,
+      "sha256": "507ddba54d3acd938bd7e7a75dd8c852a95de361dd57d29eef169796f8ee1acd"
+    },
+    {
+      "path": "v2/tools/replay_boundary_recovery.py",
+      "bytes": 8102,
+      "sha256": "6a9dbcbf1c131cd09dfa1eff88beaa54ee90a68933761e4fc4eb88fcc1e06886"
+    },
+    {
+      "path": "v2/tools/replay_cam2_spatial.py",
+      "bytes": 5319,
+      "sha256": "e3e13b1c2b1c88137b47f50259ba4b693e387c0f3524b9f143f689ffb841e6e6"
+    },
+    {
+      "path": "v2/tools/replay_dataset.py",
+      "bytes": 8129,
+      "sha256": "a2bbc1ced040e63f9032a2dcd5fb671a37dcd63f4e9482f693390b2f85497076"
+    },
+    {
+      "path": "v2/tools/replay_dynamic_rail.py",
+      "bytes": 3879,
+      "sha256": "d196c798fe892293f0ba13146543702c263f8d044483aead9858e53a4537b447"
+    },
+    {
+      "path": "v2/tools/replay_glint_identity.py",
+      "bytes": 7193,
+      "sha256": "8638e1be72dbe4da98b9a61655fa61e681618542c6e5b685518239555fdb0c33"
+    },
+    {
+      "path": "v2/tools/replay_image_chart_recovery.py",
+      "bytes": 7435,
+      "sha256": "66b3ea0c6f8b85c31103ebacaf353d8d16ce034e9aeeacd683b152ca18b66d90"
+    },
+    {
+      "path": "v2/tools/replay_lock_recovery.py",
+      "bytes": 7061,
+      "sha256": "0184a80d624746bd83ec1c65d32884d57121e240ac56d9825e796116c1209c18"
+    },
+    {
+      "path": "v2/tools/replay_maixcam2_detector.py",
+      "bytes": 4126,
+      "sha256": "f6d83ede2a4f4081dd6f52497eca1ca2b9350b6a7ca456aa30ad76ff87d3547d"
+    },
+    {
+      "path": "v2/tools/replay_observation_timing.py",
+      "bytes": 5766,
+      "sha256": "7f2dec0726d789f1954f27d4b7a45ebe25e638e7ea9410eddbe20fe8e1299fc1"
+    },
+    {
+      "path": "v2/tools/replay_outer_first.py",
+      "bytes": 14354,
+      "sha256": "a143d50ad1303f91eb1b23591e2912f6aa1bdd8c3336d8db9d5b780494a3d8a9"
+    },
+    {
+      "path": "v2/tools/replay_profile_polish.py",
+      "bytes": 5171,
+      "sha256": "810ea65fc6e5ba27c526d04f3c1e6f5a3b99898ca852c6e70c811b66c5b394d3"
+    },
+    {
+      "path": "v2/tools/replay_pseudo_mapping.py",
+      "bytes": 11951,
+      "sha256": "21e39fe3a9bdcbf705b5a6d244dfd69606efa80e3273f2d4766e2f7db7a1a841"
+    },
+    {
+      "path": "v2/tools/replay_saved_glint_yolo.py",
+      "bytes": 10020,
+      "sha256": "76d8f026c44af7b58a4321e93dcb645727ba024dcd901c398ea545c320385a7b"
+    },
+    {
+      "path": "v2/tools/replay_scene_coarse.py",
+      "bytes": 6912,
+      "sha256": "91784f8e9a27a36c14ee3b9cb04393fe98323a08f814b0fa72e0b74a732162c0"
+    },
+    {
+      "path": "v2/tools/replay_trough_ends.py",
+      "bytes": 6398,
+      "sha256": "539e0041a19d276f9cfbc57bf21e9ae50fcd6f1aebeee8e1e9e95e1c19b6fbb7"
+    },
+    {
+      "path": "v2/tools/replay_trough_reference.py",
+      "bytes": 10225,
+      "sha256": "f0c408012ecfaaa535ee2506a5efa8c1b4c4932d685eb723c04ad0d54a6716a2"
+    },
+    {
+      "path": "v2/tools/replay_yolo_roi_outline.py",
+      "bytes": 7849,
+      "sha256": "c4f632a0166e5615344e0f6514686c9e6fdc190ff26802be6c37a4bacb3f22d3"
+    },
+    {
+      "path": "v2/tools/report_boundary_family.py",
+      "bytes": 7302,
+      "sha256": "f40994990e572840dd4e5ef7957064a275094c4e28ac5a7dbd6d75ef863b6a48"
+    },
+    {
+      "path": "v2/tools/report_boundary_recovery.py",
+      "bytes": 8223,
+      "sha256": "dbf57aa97dd51f34c3744245cd07f147e682a9a5a67614f18fa6169392ce4852"
+    },
+    {
+      "path": "v2/tools/report_reviewed_scale.py",
+      "bytes": 6024,
+      "sha256": "d85419388a40ceba2e787c438baddab2ebe9c930a72fbe586a9240d17d731a88"
+    },
+    {
+      "path": "v2/tools/report_video_bearing.py",
+      "bytes": 5373,
+      "sha256": "bf9ef74557367aee9a18fe52fad79b88983d55e881cb55c1059bcea114aedbdb"
+    },
+    {
+      "path": "v2/tools/result_latency.py",
+      "bytes": 2308,
+      "sha256": "e7f75d06a751570640aef38f06f3dd62b641c28cd46684d1e0e7130e7e830e05"
+    },
+    {
+      "path": "v2/tools/result_receiver_runtime.py",
+      "bytes": 13582,
+      "sha256": "b55bc2a9275a16e6233ae9ea0e923434939a60b7925d65ecd2d306fe772c0e3f"
+    },
+    {
+      "path": "v2/tools/reusable_yolo_input.py",
+      "bytes": 2158,
+      "sha256": "ca3ced5fc9ce6e2f5b335b3cf3160d648849ce337945bcf400f23d6d3e9b2537"
+    },
+    {
+      "path": "v2/tools/review_material_capture.py",
+      "bytes": 5018,
+      "sha256": "d3b4a386fd8b2def637b78328f69b69814af0735a39ddc080c491527f88662fe"
+    },
+    {
+      "path": "v2/tools/rig_geometry_v1.py",
+      "bytes": 7959,
+      "sha256": "8909920fc9783f6ee88124060137cb982b231e1c9b0b4043355b8a7a8926a9a9"
+    },
+    {
+      "path": "v2/tools/rig_observation_joiner.py",
+      "bytes": 3787,
+      "sha256": "dbbae48bc13c94d6cb560f9fda92485a4ca48d412a437a34a72ff9088c95b9e7"
+    },
+    {
+      "path": "v2/tools/rig_result_processor.py",
+      "bytes": 5366,
+      "sha256": "958ff2d2785324a9d771c8518796c774177b1706c1581ff6a7772cd240e2df8a"
+    },
+    {
+      "path": "v2/tools/roi_capture_process.py",
+      "bytes": 5497,
+      "sha256": "8eaf3f822e600a27b23fc937517312d045edd65745d34d18766dc5676415acd8"
+    },
+    {
+      "path": "v2/tools/roi_geometry.py",
+      "bytes": 2301,
+      "sha256": "7ca5c074aac31ecd2aa1dbe950f92e235fdea40480d884fbf8432934ff007850"
+    },
+    {
+      "path": "v2/tools/roi_screen_preview.py",
+      "bytes": 5100,
+      "sha256": "546c9850012287da703ac73bc307f09d2f0966da7c26ea8f0ece9309f7418b8c"
+    },
+    {
+      "path": "v2/tools/roi_stream_protocol.py",
+      "bytes": 3954,
+      "sha256": "6055364365adf4e7fd02e0be5d647a5712bbd05feb08b7bff72fdbeac7ddd10c"
+    },
+    {
+      "path": "v2/tools/run_aiisp_capture_ab.py",
+      "bytes": 3130,
+      "sha256": "325aa2e4923101b89af0d58c4de458a56dfd0ab57fc071c2b5463be753497096"
+    },
+    {
+      "path": "v2/tools/run_endurance_study.py",
+      "bytes": 22440,
+      "sha256": "0fb2754b18e6130e0a9e6d90719e399edcba532d34ec7fa41140502d0f0422d8"
+    },
+    {
+      "path": "v2/tools/run_gc_pipeline_ab.py",
+      "bytes": 8097,
+      "sha256": "eb01eff5bb3f0118222b4904263b2c66a19d04a939c52fc8a83ad5450f83346a"
+    },
+    {
+      "path": "v2/tools/run_maixcam2_yolo26_replay.py",
+      "bytes": 5483,
+      "sha256": "31f5d93179a0142ca9d7370c30b997c33609a70c83fa349ca0d0e3b1bcb08281"
+    },
+    {
+      "path": "v2/tools/run_support_circle_board.py",
+      "bytes": 4127,
+      "sha256": "1bff523a5732baa3cb74d42d7566d25e057110d3733cdc2e146747931240f30c"
+    },
+    {
+      "path": "v2/tools/run_tracking_replay.py",
+      "bytes": 12261,
+      "sha256": "fca91cf3e4d8f530361bce8f6823ae62dcd5ff769ef5d2e74e254b1b1fd12f4b"
+    },
+    {
+      "path": "v2/tools/run_v2_tests.py",
+      "bytes": 5773,
+      "sha256": "f3c95e2a62a36d2ec8aa5ca07c23e8dfff74d59c2f3f8d48f61478165944cad6"
+    },
+    {
+      "path": "v2/tools/sample_box_review.html",
+      "bytes": 12907,
+      "sha256": "bf2e99cbe59ed8dff02b52e354c88749604aa2dc1051f7edc8255ef9a2a8c042"
+    },
+    {
+      "path": "v2/tools/sample_box_review.py",
+      "bytes": 10545,
+      "sha256": "37de68fa4e44f383cc27ab7989d696bb9f96bccaf8444091fbcf493f2a515916"
+    },
+    {
+      "path": "v2/tools/scale_guided_boundary.py",
+      "bytes": 9445,
+      "sha256": "8b11d8f6603d0095ac1e5c519cbf2d8e0b4709b03540ad4cc725d7f57f43a7c4"
+    },
+    {
+      "path": "v2/tools/scene_coarse_association.py",
+      "bytes": 2797,
+      "sha256": "17ecdaa3424a3f12b5a4b53f1fc2f8a031fbe9488e024b9a50aafca791bbdd6c"
+    },
+    {
+      "path": "v2/tools/shared_stage_mailbox.py",
+      "bytes": 6152,
+      "sha256": "667dfe2982098870c1679d1e8bb3f8bb8349cfea38026c9fa23bb76bcbafb77a"
+    },
+    {
+      "path": "v2/tools/slot_preview.py",
+      "bytes": 4172,
+      "sha256": "8cc474716df3ba3d1e04880eca65048f8343e4cda198adc3a10de67d06d6bfa6"
+    },
+    {
+      "path": "v2/tools/sphere_cone_polish.py",
+      "bytes": 7257,
+      "sha256": "ee936b26a5840d3335f5c0e1ab84b64374968de86963fb513eb90e1af1180f33"
+    },
+    {
+      "path": "v2/tools/stage_profile.py",
+      "bytes": 2584,
+      "sha256": "4ff7c0251d8c95549b2104dad097c3dbc62d1d3da935d85e418989310154bb91"
+    },
+    {
+      "path": "v2/tools/static_glint_rig_candidate.py",
+      "bytes": 3895,
+      "sha256": "378bf320234d8bbf15227f625c9aff13dc76d4827b6240d15e5ee88968bb76b3"
+    },
+    {
+      "path": "v2/tools/study_rail_response.py",
+      "bytes": 11520,
+      "sha256": "07a610d5fa5a67f66ac967f110f0b1aa6e9e08c4b4ea1b5b90f0bb9ca714f9e4"
+    },
+    {
+      "path": "v2/tools/study_trough_coverage.py",
+      "bytes": 5097,
+      "sha256": "069ddb8e93ee8b117b43fd9b31c3d9b2dff15938ae68925825d809ca5a3c3e35"
+    },
+    {
+      "path": "v2/tools/summarize_maixcam2_replay.py",
+      "bytes": 3177,
+      "sha256": "4b264a7695e45d9abe104f358d2c09220a82161c633267c66ed142f6890ef927"
+    },
+    {
+      "path": "v2/tools/summarize_support_target_study.py",
+      "bytes": 8658,
+      "sha256": "36da5b78df4d0e8bd97915274a3708c12796181385e0681640bfe9c54ebf1458"
+    },
+    {
+      "path": "v2/tools/support_boundary_tracker.py",
+      "bytes": 5494,
+      "sha256": "4ab038993e418524e2d2a154a4eeb20c2f3535eb1a6b4f070eff9d751bea0913"
+    },
+    {
+      "path": "v2/tools/support_circle_native.cpp",
+      "bytes": 7921,
+      "sha256": "bb724b76f862f94c33e8db28a7317ea4d991fedd9f4c8d46d8260caffe6be367"
+    },
+    {
+      "path": "v2/tools/support_circle_native.py",
+      "bytes": 2871,
+      "sha256": "5b8b3bb7d0895b7d2d3a992fd8b983ce93f20a795fb181c19a70bb5a3721bbf8"
+    },
+    {
+      "path": "v2/tools/sweep_glint_morphology.py",
+      "bytes": 7956,
+      "sha256": "8dc02f165d2b0e4578aa03c641a0827018dbd08ca2be628e9931d93bda6414a5"
+    },
+    {
+      "path": "v2/tools/sweep_glint_photometry.py",
+      "bytes": 10545,
+      "sha256": "aa6243b765e9fbc8555c802498432f8a0097fb3f24a4d48c287c9f39f5e6eed9"
+    },
+    {
+      "path": "v2/tools/target_lock.py",
+      "bytes": 4360,
+      "sha256": "df85b85e83fe33fe431c3228d2d9a2946f33424ae30c5fd15212e4e611b311d4"
+    },
+    {
+      "path": "v2/tools/test_kinematics_replay.py",
+      "bytes": 5675,
+      "sha256": "c100d969caa5fab819b0d3691a4d9517cb77ad33a81c88338a062e4bcd903151"
+    },
+    {
+      "path": "v2/tools/test_sphere_guards.py",
+      "bytes": 3538,
+      "sha256": "7f4d2cd526ed6d4c636157c5f7b9bb8a87eb9293a4eaa0210677fe31584ff7e4"
+    },
+    {
+      "path": "v2/tools/test_sphere_stages.py",
+      "bytes": 13394,
+      "sha256": "89c1b24d00c97b04087c2b9bd87f4b8b63b14de48d57252af244f32700f787bc"
+    },
+    {
+      "path": "v2/tools/test_timing_replay.py",
+      "bytes": 6480,
+      "sha256": "76d9be1731332baa6fdfb5a57904e2f9e83e6651147544d9dbb4e2a77dfaf46f"
+    },
+    {
+      "path": "v2/tools/track_active_glints.py",
+      "bytes": 8829,
+      "sha256": "8b3ec38dd0b887e1c446ead3b3d7a3b67672ff3dc2f757273898504b19a3e677"
+    },
+    {
+      "path": "v2/tools/track_video_bearing.py",
+      "bytes": 16504,
+      "sha256": "92d8464493076c6e78e75c74f82b62455da04d61625651be37b334d378c5fdc6"
+    },
+    {
+      "path": "v2/tools/tracking_counts.py",
+      "bytes": 1119,
+      "sha256": "43e5cb12cbac1ede0b99f952681658fcbf438f677a7e22dcf8a7d93f51426a12"
+    },
+    {
+      "path": "v2/tools/tracking_cpu_native.py",
+      "bytes": 14253,
+      "sha256": "b8cfecb55eedd8c125139f882589d45ebf44fbe60c3b93543b4700e8aabe3fba"
+    },
+    {
+      "path": "v2/tools/tracking_replay_metrics.py",
+      "bytes": 5107,
+      "sha256": "86475b6e0bb3c2786f14e2cb5235ac28b10608242cab659e52af3b93482151fe"
+    },
+    {
+      "path": "v2/tools/tracking_runtime.py",
+      "bytes": 3734,
+      "sha256": "dc2df511da8fa6bb91b05ab5260c28bf6870d1552734a24121256dfb2f83b016"
+    },
+    {
+      "path": "v2/tools/tracking_status_dashboard.py",
+      "bytes": 5378,
+      "sha256": "fbd384f9111972e5a56cac2e563e79089cba37ae088b68a67963f50cb215ce84"
+    },
+    {
+      "path": "v2/tools/train_cam2_scene_yolo.py",
+      "bytes": 3107,
+      "sha256": "f7ce2baf7adb3501a727ca27385fd6287db606c7e1d30e05ad2d25fda848015b"
+    },
+    {
+      "path": "v2/tools/train_reviewed_scene_pilot.py",
+      "bytes": 4809,
+      "sha256": "e7841d2f96a17aefef5b5b5ab8c963d6adc3a29e6419b53c917365a8deb0e373"
+    },
+    {
+      "path": "v2/tools/train_yolo26_pilot.py",
+      "bytes": 3903,
+      "sha256": "759f59ce482c0c2b2e1497620d9c7b2f68b4f915cef01660120f530db52107b1"
+    },
+    {
+      "path": "v2/tools/train_yolo_steel3mm.py",
+      "bytes": 12557,
+      "sha256": "7206648d50b128f4c7a3e20e1f8e0a9d3db18c1e1b123c969a58d73dbca5adf9"
+    },
+    {
+      "path": "v2/tools/triggered_nv21_evidence.py",
+      "bytes": 7860,
+      "sha256": "47553a65000560f04fc799e7e23f64f3992f54ebbeae36a74f22a8add28816a5"
+    },
+    {
+      "path": "v2/tools/trough_end_reference.py",
+      "bytes": 8114,
+      "sha256": "b082ecf86abe35ad4256f38875a147af585514f9b4dffd0f39a2b21d721ef98f"
+    },
+    {
+      "path": "v2/tools/trough_reference_batch.py",
+      "bytes": 2853,
+      "sha256": "af2b6915b7f3223b8237d98e4bd2c05c1dbdd1b76572b4511d6debbe26220664"
+    },
+    {
+      "path": "v2/tools/trough_strip_reference.py",
+      "bytes": 3563,
+      "sha256": "a0b6074c6a2070a13cfe5e769105dab8555928797ab9150c92610c9c886fd2d3"
+    },
+    {
+      "path": "v2/tools/trough_width_reference.py",
+      "bytes": 4748,
+      "sha256": "9bd99a0393870f88b57cb3529627a47b3a1412adf3cf8406ffa8a2f0f250d923"
+    },
+    {
+      "path": "v2/tools/usb_clock_analysis.py",
+      "bytes": 4109,
+      "sha256": "616462947b51afa30ddccb356aff1a099fadaed2854c8ac0424d5c957639ef14"
+    },
+    {
+      "path": "v2/tools/usb_clock_trace.py",
+      "bytes": 2198,
+      "sha256": "35bf952da8429c79a82eb67691c2fbde0525d896e61b407fe24ade3752e4c3b8"
+    },
+    {
+      "path": "v2/tools/validate_baseline.py",
+      "bytes": 3545,
+      "sha256": "827a67ada2972ac85e9e146ff2e2acabe6fa0f3cc0009a9dc249ba87b59d21da"
+    },
+    {
+      "path": "v2/tools/validate_camera_xyz.py",
+      "bytes": 7716,
+      "sha256": "5870be17891c9675271c4f55df6f66ca4320fae7046d9de810c061ffca0d3d5b"
+    },
+    {
+      "path": "v2/tools/validate_dynamic_rail_framework.py",
+      "bytes": 5734,
+      "sha256": "b8f5fea1b20c5835c8db84435ab3b98abbd6bcdbcf2228d5d4329847ed3366af"
+    },
+    {
+      "path": "v2/tools/validate_native_rail.py",
+      "bytes": 10454,
+      "sha256": "277285184cb25f830e8c76616a1fdb3fd0190baf5d0e3a814a8d2a5766f310d3"
+    },
+    {
+      "path": "v2/tools/validate_support_boundary.py",
+      "bytes": 4091,
+      "sha256": "041d17d49a7ee883c880500f1987b6891d736d1659d9876c6966b644a5ec48ee"
+    },
+    {
+      "path": "v2/tools/validate_support_circle.py",
+      "bytes": 3145,
+      "sha256": "6f4897d30fce004316239e808153453956971ba4a4ed437949c823a5f685ddae"
+    },
+    {
+      "path": "v2/tools/verify_lock_recovery.py",
+      "bytes": 4252,
+      "sha256": "a533dc27dfe5b7e9c78714488bd100fac39322c8578560b27664cb75fd8e8816"
+    },
+    {
+      "path": "v2/tools/verify_scale_benchmark.py",
+      "bytes": 1287,
+      "sha256": "47fe0707d20313f39c0bbccaa67aa4c2615c55e2beee94f16096654287a2e9b3"
+    },
+    {
+      "path": "v2/tools/verify_sphere_benchmark.py",
+      "bytes": 1253,
+      "sha256": "6f76575f5fbe3f2f8101b746c1e0fa612cac5714cab5fafe62acf43616dd965b"
+    },
+    {
+      "path": "v2/tools/verify_tracking_benchmark.py",
+      "bytes": 1613,
+      "sha256": "8850a3d6f25834163f567481e1a0232e6b0b3cdc227e87981a7b1561bacdb3b9"
+    },
+    {
+      "path": "v2/tools/weak_boundary_recovery.py",
+      "bytes": 3573,
+      "sha256": "2b5e64f0c30592a8c30b373bef7ebe392caa9fb56116e2175f19243b88ab8946"
+    },
+    {
+      "path": "v2/tools/white_glint.py",
+      "bytes": 4442,
+      "sha256": "f50862450b57716bfa9514eff8bcc55b2a7a9e4e8adbf58644b8f107af382ec5"
+    },
+    {
+      "path": "v2/tools/white_glint_mapping.py",
+      "bytes": 1512,
+      "sha256": "affeba24cdd9898d8dd18bee98e54f5d252fe0117e02a9c25badf98487555d43"
+    },
+    {
+      "path": "v2/tools/white_glint_native.py",
+      "bytes": 5463,
+      "sha256": "994808c9aaae90e8e5cc6687b389beeee8692a1b0cf2be8f672200cf04d04200"
+    },
+    {
+      "path": "v2/tools/white_trough_region.py",
+      "bytes": 3310,
+      "sha256": "62f5db51be7d53fb4796a7015ad4c2e5eefebacf53d271f9eafcc17e6e379319"
+    },
+    {
+      "path": "v2/tools/write_active_glint_report.py",
+      "bytes": 20328,
+      "sha256": "f95a8afa0fb94e09577be2d18c12fdf6d4a4ce5b39662763d0f4065ce5c7994d"
+    },
+    {
+      "path": "v2/tools/write_edge_glint_comparison.py",
+      "bytes": 21546,
+      "sha256": "a63ae013bb77f99a3d07486e0ee6db062decab685cc68396336c8a936340495a"
+    },
+    {
+      "path": "v2/tools/write_lighting_report.py",
+      "bytes": 13293,
+      "sha256": "08c0d0aab6b79207984b183a472af4e55a094af7a7cedb5db1b238fcbfddef75"
+    },
+    {
+      "path": "v2/tools/write_local_edge_report.py",
+      "bytes": 9711,
+      "sha256": "857267eb6a35b67aed28118c40bfb64d37905b42e20efb978ffdeab3b346ebad"
+    },
+    {
+      "path": "v2/tools/write_stage_report.py",
+      "bytes": 21745,
+      "sha256": "5a610759a88f4460f9fe7e9f807522733fd509ee08d8fe16d7fa82e055c3f958"
+    },
+    {
+      "path": "v2/tools/write_z_index_response_report.py",
+      "bytes": 15570,
+      "sha256": "974a0feadb35412db8cb45377b3a08846e14031d7b18c992a71f90dc2fc98aed"
+    },
+    {
+      "path": "v2/tools/yolo26_head_decode.py",
+      "bytes": 1993,
+      "sha256": "81cd027bda0c573033d46f068f780f1b185e29736e7db4f8a5439caaab8235ed"
+    },
+    {
+      "path": "v2/tools/yolo_roi_input.py",
+      "bytes": 1102,
+      "sha256": "16114c7b1326c06c0b26461c1dc88a6c7356e0e8ec288ed3b3d0cace1ccb454a"
+    }
+  ],
+  "historical_original_hashes_are_not_public_file_hashes": true,
+  "validation": {
+    "privacy_scan_passed": true,
+    "python_files": 521,
+    "vision_tests": 726,
+    "vision_skipped": 46,
+    "receiver_tests": 33,
+    "receiver_skipped": 1,
+    "hardware_accessed": false
+  },
+  "hash_scope": "Git blob bytes; LF normalization applied by .gitattributes"
+}

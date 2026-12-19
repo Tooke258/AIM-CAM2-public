@@ -1,0 +1,22 @@
+{
+  "recorded_date": "2026-11-04",
+  "manufacturer": "Omron",
+  "family": "E6B2",
+  "full_model_suffix": "unconfirmed",
+  "pulses_per_revolution": 1000,
+  "connected_channels": ["A", "B"],
+  "encoder_revolutions_per_rail_revolution": 1.0,
+  "coupling": "direct_1_to_1",
+  "decode_multiplier_planned": 4,
+  "counts_per_rail_revolution_planned": 4000,
+  "quantization_step_deg_planned": 0.09,
+  "zero_angle_calibration": "pending",
+  "positive_count_sign_calibration": "pending",
+  "index_Z_available": true,
+  "index_Z_connection": "planned_for_reference_homing",
+  "index_period_encoder_revolutions": 1,
+  "index_angle_calibration": "pending",
+  "index_counter_policy_planned": "latch_reference_without_resetting_continuous_AB_count",
+  "electrical_output_variant": "unconfirmed",
+  "qualification": "User confirmed 1000P/R, A/B phases, 1:1 direct rail shaft coupling. x4 is a software/FPGA plan, not verified hardware. Incremental count is not absolute pitch; boot-time homing/zero registration is required."
+}

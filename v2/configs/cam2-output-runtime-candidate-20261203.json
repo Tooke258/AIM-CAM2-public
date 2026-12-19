@@ -1,0 +1,49 @@
+{
+  "schema": "aim-cam2-output-runtime-candidate-v1",
+  "status": "static observation transport candidate; not an installable App configuration",
+  "installed_app_updated": false,
+  "motor_commands_sent": false,
+  "camera": {
+    "source_size": [1920, 1080],
+    "source_fps": 60,
+    "reads_per_observation": 2,
+    "observation_fps": 30,
+    "software_roi_xywh": [300, 500, 1450, 160],
+    "exposure_request_us": 3000,
+    "gain_request": 1024,
+    "body_light": true,
+    "preview": false,
+    "scope": "current fixed installation; do not reuse the ROI or centerline as a general world-frame calibration"
+  },
+  "sender": {
+    "wakeup_mode": "socket",
+    "handoff_ms": 0,
+    "worker_nice": -10,
+    "timing_capacity": 0,
+    "notify_outside_publication_lock": true,
+    "status_writer_separate_thread": true,
+    "wire_protocol": "AIMO v1 raw white glint, 96-byte observation frame"
+  },
+  "receiver": {
+    "entrypoint": "v2/tools/receive_glint_service.py",
+    "compute_mode": "inline",
+    "worker_mode_available": true,
+    "max_age_ms": 100,
+    "max_age_policy": "configurable integration threshold; not an RL stability qualification",
+    "clock_exchange_interval_s": 0.2,
+    "clock_exchange_max_age_s": 3,
+    "log_queue_capacity": 256,
+    "log_file_mib": 8,
+    "log_files": 8,
+    "per_frame_logging_optional": true
+  },
+  "qualification": {
+    "metric_valid": false,
+    "ball_center_valid": false,
+    "exposure_timestamp_valid": false,
+    "hard_deadline_qualified": false,
+    "continuous_unlimited_run_qualified": false,
+    "static_test_endpoint": "raw-glint bearing computation return, not live millimeter position"
+  },
+  "report": "../docs/CAM2_SENDER_RECEIVER_AB_20261203.md"
+}

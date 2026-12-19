@@ -1,0 +1,78 @@
+{
+  "schema": "aim-beam-installation-worksheet-v1",
+  "kind": "measurement_worksheet_not_runtime_spatial_config",
+  "date": "2026-12-02",
+  "units": {
+    "length": "m",
+    "angle": "rad",
+    "time": "monotonic_ns_with_explicit_clock_mapping"
+  },
+  "model_assumptions": {
+    "camera_fixed_to_carrier_and_rail_rotates_independently": "working assumption from prior design; verify on installed rig",
+    "pivot_fixed_in_carrier": true,
+    "ball_center_path_is_straight_in_rail_frame": "to verify",
+    "camera_center_in_rail_motion_plane_confirmed": false,
+    "scalar_model_requires_camera_motion_plane_registration": true
+  },
+  "planar_installation": {
+    "camera_height_above_pivot_H_m": null,
+    "camera_horizontal_from_pivot_c_m": null,
+    "camera_optical_axis_tilt_gamma_rad": null,
+    "ball_center_line_normal_offset_b_m": null,
+    "position_zero_along_from_pivot_l0_m": null,
+    "effective_ball_center_s_limits_m": null
+  },
+  "mechanical_reference": {
+    "camera_housing_reference_description": null,
+    "camera_optical_center_from_housing_reference_m": null,
+    "pivot_axis_location_and_direction_description": null,
+    "position_zero_description": null,
+    "positive_s_direction_description": null,
+    "camera_out_of_motion_plane_offset_m": null,
+    "current_trough_outer_length_m": null,
+    "ball_measured_diameter_m": null
+  },
+  "controller_to_rail_angle": {
+    "observed_field": "C-board status Angle yaw (rad), not IMU Angle",
+    "model": "theta_horizontal = scale_signed * reported_angle + zero_offset_rad; beta_vertical = theta_horizontal + pi/2",
+    "scale_signed": null,
+    "zero_offset_rad": null,
+    "reference": "relative_to_configured_camera_rail_zero",
+    "source_tick_available": false,
+    "clock_mapping_qualified": false,
+    "positive_theta_definition": "positive rail direction rises relative to the carrier reference plane"
+  },
+  "reported_references_not_calibrated_geometry": {
+    "nominal_ball_diameter_m": 0.01,
+    "trough_inner_arc_radius_m": 0.0063,
+    "trough_outer_width_m": 0.018,
+    "project_target_trough_outer_length_m": 0.25,
+    "approx_lens_front_to_trough_bottom_m": 0.21,
+    "approx_body_lamp_offset_from_optical_axis_m": 0.02,
+    "light_position_camera_m": null,
+    "note": "These are operator design references. 0.21 is not H, 0.25 is not ball-center travel, and b must not be inferred from the groove radius alone."
+  },
+  "camera_reference": {
+    "device": "MaixCAM2 / SC850SL",
+    "source_size": [
+      1920,
+      1080
+    ],
+    "camera_fps_candidate": 60,
+    "roi_coordinates": "full-source XYWH; add ROI origin before calibrated pixel-ray conversion",
+    "intrinsics_reference_config": "cam2-bearing-brown4-baseline-20261129.json",
+    "current_focus_and_mode_equivalence_confirmed": false,
+    "bearing_input": "signed ball-center ray bearing, after distortion and glint-to-center treatment",
+    "glint_center_projection_qualified": false
+  },
+  "qualification": {
+    "installation_measured": false,
+    "intrinsics_current_mode_qualified": false,
+    "center_projection_qualified": false,
+    "pitch_reference_calibrated": false,
+    "frame_pitch_timing_calibrated": false,
+    "metric_output_enabled": false
+  },
+  "notes": "Historical measurement worksheet; latest user coarse measurements are in latest_coarse_calibration_reference. Unknown calibrated geometry stays null. Horizontal pitch theta and user vertical-reference beta differ by pi/2.",
+  "latest_coarse_calibration_reference": "tv-aim-rig-v1-coarse-20261202.json"
+}

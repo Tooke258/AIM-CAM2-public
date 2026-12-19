@@ -1,0 +1,18 @@
+{
+  "functional_checks": "PASS",
+  "ctest_cases": 5,
+  "metric_unit_cases": 4,
+  "profile_time_guard_cases": 9,
+  "diagnostics_non_timing_equivalence": "PASS",
+  "original_sphere_accuracy_cases": 7,
+  "maximum_accuracy_metric_delta": 0,
+  "fixture_fingerprints_verified": 61,
+  "pressure_cases": 21,
+  "exposure_probe_images": 30,
+  "performance_budget": "CONTENDED_RUN_ONLY: internal 10 ms P95 condition not met under game-saturated GPU; isolated PC compliance remains untested",
+  "isolated_pc_latency": "NOT_EVALUATED",
+  "shared_gpu_game_load_confirmed_by_user": true,
+  "image_formation_convergence": "NOT_FULLY_CONVERGED: 17 to 33 samples changes one acceptance decision; full-trajectory convergence remains required",
+  "system_acceptance": "NOT_COMPLETE: long exposure, wrong-object association and covariance inconsistencies remain measured failures",
+  "native_executable_sha256": "22e72a01c93c31e68ce9554ea1c1aaf4430075c21795de2b867237ad6c7c536a"
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "kind": "position_pitch_scale_grid",
+  "reference_id": "cam2-white-10mm-dynamic-pending",
+  "synthetic_only": false,
+  "edge_pair_id": "white_trough_outer_edges",
+  "context": {
+    "image_size": [1920, 1080],
+    "coordinate_space": "delivered_raw_pixels",
+    "optics_state_id": null,
+    "geometry_id": null,
+    "sensor_roi_px": null
+  },
+  "qualification": {
+    "outer_boundary_reviewed": false,
+    "independent_of_tracker": false,
+    "interpolation_validated": false,
+    "trough_edge_pair_reviewed": false,
+    "pose_coverage_validated": false
+  },
+  "s_m": [],
+  "pitch_rad": [],
+  "diameter_ratio_intervals": [],
+  "evidence": [],
+  "validated_cells": [],
+  "max_s_gap_m": null,
+  "max_pitch_gap_rad": null,
+  "notes": "Pending independent position-and-relative-pitch calibration. Axes are calibrated along-rail metres and relative radians, not image slope or world gravity pitch. Do not infer +/-125 mm travel from 250 mm project length. Never learn bounds from selected tracker rings. Existing horizontal 14-sample envelope is not a qualified dynamic grid."
+}

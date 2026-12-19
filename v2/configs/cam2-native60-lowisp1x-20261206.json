@@ -1,0 +1,136 @@
+{
+  "id": "cam2-native60-lowisp1x-20261206",
+  "date": "2026-12-06",
+  "status": "low ISP gain candidate; static optics verified, dynamic qualification pending",
+  "kind": "declarative experiment snapshot; not an App settings import or hardware runner",
+  "capture": {
+    "adapter": "CaptureCamera at native60; no reads discarded",
+    "source_fps": 60,
+    "result_hz": 60,
+    "reads_per_output": 1,
+    "source_size": [
+      1920,
+      1080
+    ],
+    "encoding": "NV21",
+    "ivps_extent": [
+      1920,
+      1080
+    ],
+    "buffer_count": 2,
+    "roi_crop": "software",
+    "roi_xywh": [
+      300,
+      500,
+      1450,
+      160
+    ],
+    "exposure_request_us": 2500,
+    "exposure_readback_us": null,
+    "analog_gain_request": 1024,
+    "system_total_gain_readback": null,
+    "analog_gain_equality_verified": false,
+    "awb": "SDK default, not locked or verified",
+    "body_light": "on during capture; restore previous state on exit",
+    "ai_isp": "disabled during capture; restore previous state on exit",
+    "timestamp_reference": "camera.read return, not exposure",
+    "isp_gain_request": 1024,
+    "isp_gain_settle_frames": 60
+  },
+  "tracking": {
+    "algorithm": "glint-first-v3+parallel-npu",
+    "recovery_policy": "full_search",
+    "direct_white_native": true,
+    "direct_component_backend": "cpp",
+    "batch_component_filter": true,
+    "batch_component_filter_min_count": 64,
+    "yolo_confidence": 0.35,
+    "npu_mode": "independent background process; current glint reacquired inside hints, not YOLO box center output",
+    "lane_roi": [
+      45,
+      29,
+      1439,
+      110
+    ],
+    "centerline_prior": {
+      "coefficients": [
+        -10.420161685394756,
+        -0.7866397870265551,
+        69.76514166505204
+      ],
+      "width": 1450,
+      "band_rows": [
+        19,
+        120
+      ],
+      "half_width_px": 20.200000000000003,
+      "fitted_columns": 28,
+      "fit_residual_p95_px": 2.1627885036090215,
+      "status": "frozen image prior, not a world-frame calibration",
+      "pixels_projected_onto_centerline": false
+    },
+    "initial_search_rect": null,
+    "startup_seed_scope": "scene-specific warmup initialization; validate current pose, do not reuse a parked/horizontal endpoint seed as universal calibration",
+    "nominal_frame_interval_s": 0.016666666666666666,
+    "minimum_mean_excess": 9.0
+  },
+  "scheduling": {
+    "main_cpu": 1,
+    "npu_owner_cpu": 0,
+    "sender_cpu": 1,
+    "sender_organization": "thread sharing Python process/interpreter with camera and glint main",
+    "producer_nice": -10,
+    "capture_nice": -10,
+    "result_nice": -10,
+    "app_policy": "SCHED_OTHER",
+    "sdk_realtime_callbacks": "unchanged; CPU0 npu_task_comple SCHED_FIFO priority 99 observed",
+    "opencv_threads": 1,
+    "result_wakeup": "socket",
+    "result_handoff_ms": 0,
+    "cooperative_publication_yield": true,
+    "result_timing_capacity": 0,
+    "gc_precollect": true,
+    "startup_gc_frozen": true,
+    "automatic_gc_enabled": true
+  },
+  "transport": {
+    "protocol": "existing TCP result stream and ACK over USB network",
+    "in_flight_capacity": 1,
+    "pending_capacity": 1,
+    "pending_policy": "replace with latest",
+    "max_observation_age_ms": 100,
+    "ack_timeout_ms": 250
+  },
+  "run": {
+    "warmup_frames": 8,
+    "warmup_state": "preserve",
+    "preview_hz": 0,
+    "raw_recording": false,
+    "duration_policy": "set per experiment; unlimited run not qualified"
+  },
+  "artifact_sha256": {
+    "candidate.axmodel": "6e70ff71c043817bff9637823d4fb0e6ed57550bb0c719168fd2d594c442d2be",
+    "libaim_nv21_front.so": "7b5106b55f183285f129a41363b0d791fcabba269d30a39720e1329d80ed80a5",
+    "libaim_direct_white.so": "eedd354e4c2d941ddd1fbf88a77464b5e73d9eb5243e8e9020b524870ea24f43"
+  },
+  "qualification": {
+    "absolute_ball_center_accuracy_verified": false,
+    "exposure_timestamp_verified": false,
+    "hard_realtime_qualified": false,
+    "unlimited_run_qualified": false,
+    "live_rl_closed_loop_qualified": false,
+    "note": "highlights and coarse PC geometry remain candidates; use existing validity fields, do not upgrade by this baseline selection",
+    "imaging_mode_intrinsics_qualified": false
+  },
+  "evidence": {
+    "first600_report": "v2/docs/CAM2_NATIVE60_DYNAMIC_600S_20261204.md",
+    "prior": "image prior inherited from native30, not a world or native60 camera calibration",
+    "repeat600_report": "v2/docs/CAM2_NATIVE60_APP_V030_600S_20261204.md"
+  },
+  "promotion": {
+    "user_requested": true,
+    "installed_app_updated": false,
+    "rollback_app_version": "0.2.1",
+    "qualification_record": "See external deployment and runtime provenance; this immutable profile does not certify installed/tested state"
+  }
+}

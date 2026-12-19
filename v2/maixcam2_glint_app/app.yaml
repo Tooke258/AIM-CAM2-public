@@ -1,0 +1,18 @@
+id: aim_glint_30
+name: AIM Low Latency
+name[zh]: AIM 低延迟
+version: 0.5.3
+icon: assets/icon.png
+author: AIM-CAM2
+desc: 30 FPS glint tracking, configurable ROI, manual light and USB observations
+desc[zh]: 30FPS高光跟踪、可变ROI、手动补光与USB观测输出
+files:
+  - main.py
+  - glint_settings.py
+  - glint_panel_view.py
+  - glint_panel.py
+  - assets
+  - runtime
+  - models
+  - lib
+  - manifest.json

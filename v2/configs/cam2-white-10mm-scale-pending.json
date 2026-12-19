@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "reference_id": "cam2-white-10mm-pending",
+  "scale_unit": "local_trough_width",
+  "edge_pair_id": "white_trough_outer_edges",
+  "physical_reference": {
+    "current_trough_outer_length_mm": 150.0,
+    "planned_project_length_mm": 250.0,
+    "planned_length_is_not_calibrated_ball_travel": true,
+    "planned_full_trough_in_frame": true,
+    "current_capture_both_ends_verified": false,
+    "trough_outer_width_mm": 18.0,
+    "inner_groove_arc_radius_mm": 6.3,
+    "ball_nominal_diameter_mm": 10.0,
+    "full_semicircle_cross_section_confirmed": false,
+    "ball_measured_diameter_mm": null,
+    "nominal_diameter_to_outer_width_ratio": 0.5555555555555556,
+    "ratio_is_not_a_pixel_acceptance_bound": true
+  },
+  "context": {
+    "image_size": [1920, 1080],
+    "coordinate_space": "delivered_raw_pixels",
+    "optics_state_id": null,
+    "rail_pose_id": null,
+    "sensor_roi_px": null
+  },
+  "planned_installation": {
+    "camera_rail_relative_pitch_varies": true,
+    "per_frame_relative_pose_required": true,
+    "static_pixel_to_metric_mapping_valid": false
+  },
+  "qualification": {
+    "outer_boundary_reviewed": false,
+    "independent_of_tracker": false,
+    "interpolation_validated": false,
+    "trough_edge_pair_reviewed": false
+  },
+  "rail_image": {
+    "origin_px": null,
+    "direction": null,
+    "perpendicular_interval_px": null
+  },
+  "max_interpolation_gap_px": null,
+  "knots": [],
+  "notes": "No measured silhouette scale is available. Nominal diameter 10 mm and approximately 14 cm from trough bottom to camera body do not establish a pixel-scale reference. Never populate knots automatically from a selected tracker ring."
+}

@@ -1,0 +1,19 @@
+id: aim_viewfinder
+name: AIM Viewfinder
+name[zh]: AIM 高帧取景
+version: 0.1.2
+icon: assets/icon.png
+author: AIM-CAM2
+desc: Fast camera preview, zoom, pan and shared tracking ROI editor
+desc[zh]: 高帧预览、放大平移、框选与共享ROI编辑，手动补光
+files:
+  - main.py
+  - preview_core.py
+  - preview_ui.py
+  - glint_settings.py
+  - glint_panel_view.py
+  - roi_geometry.py
+  - camera_light.py
+  - camera_controls.py
+  - assets
+  - manifest.json

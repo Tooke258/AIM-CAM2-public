@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "profile_id": "placeholder-800x600-front-plane",
+  "parameters_status": "placeholder",
+  "intrinsics_source": "auto",
+  "image_width": 800,
+  "image_height": 600,
+  "assumed_lens": {
+    "focal_length_mm": 4.0,
+    "sensor_width_mm": 4.0,
+    "sensor_height_mm": 3.0,
+    "principal_x_px": 400.0,
+    "principal_y_px": 300.0
+  },
+  "motion_plane": {
+    "origin_camera_m": [0.0, 0.0, 0.6],
+    "axis_x_camera": [1.0, 0.0, 0.0],
+    "axis_y_camera": [0.0, -1.0, 0.0]
+  },
+  "ball_diameter_m": 0.04,
+  "min_direction_speed_m_s": 0.005,
+  "min_incidence_cosine": 0.05
+}

@@ -1,0 +1,13 @@
+{
+  "format_version": 1,
+  "reference_only": true,
+  "camera_optical_axis_assumed_vertical_down": true,
+  "trough_assumed_horizontal": true,
+  "trough_pitch_assumed_rad": 0.0,
+  "positive_observation_axis": "camera +X; image right",
+  "angle_zero": "candidate lens optical axis, not image midpoint or trough midpoint",
+  "angle_kind": "signed planar bearing in camera XZ; cross-axis component retained in diagnostics",
+  "installation_verified": false,
+  "old_video_optics_match_verified": false,
+  "notes": "Operator-requested reference assumptions only. Does not certify actual camera attitude, motion-plane alignment or optics in historical recordings. Does not flatten the image, force ball y to the principal point, change intrinsics, compute metric position or qualify angles."
+}

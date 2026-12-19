@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "device": "NVIDIA Jetson Orin Nano Super",
+  "source": "user_reported",
+  "reported_on": "2026-10-31",
+  "verification_status": "not_inspected_on_device",
+  "jetpack": "7.2.1",
+  "jetson_linux": "39.2.1",
+  "ubuntu": "24.04.4 LTS",
+  "cuda_version": null,
+  "cudnn_version": null,
+  "tensorrt_version": null,
+  "opencv_version": null,
+  "opencv_cuda_enabled": null,
+  "notes": "Environment inventory only; not a runtime profile or a verified compatibility statement."
+}

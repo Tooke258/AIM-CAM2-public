@@ -1,0 +1,18 @@
+%YAML 1.2
+---
+image_width: 1920
+image_height: 1080
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 1255.936573334267, 0., 966.6384627736436, 0.,
+       1251.7605332382209, 609.55893911324301, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ -0.31521368695409169, 0.11042457111709951,
+       -0.00088316579812062253, 9.8213418462061338e-05, 0. ]
+distortion_model: brown_conrady
+intrinsics_qualified: 0
